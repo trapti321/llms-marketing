@@ -9,6 +9,10 @@ os.chdir(sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(o
 SERVICES = [
     ("/services/seo/", "SEO Services", "Full SEO program for Google and AI answers"),
     ("/services/local-seo/", "Local SEO", "Win the map pack and local AI answers"),
+    ("/services/seo-audit/", "SEO Audit", "A prioritized fix list for Google and AI"),
+    ("/services/technical-seo/", "Technical SEO", "Crawling, indexing, speed and schema fixed"),
+    ("/services/link-building/", "Link Building", "White-hat links, digital PR and mentions"),
+    ("/services/enterprise-seo/", "Enterprise SEO", "SEO for large sites and many teams"),
     ("/services/ai-search-visibility/", "AI Search Visibility", "Get mentioned and cited in AI answers"),
     ("/services/ai-seo/", "AI SEO & Content", "Rank on Google and get quoted by AI"),
     ("/services/ai-lead-agents/", "AI Lead Agents", "Answer and qualify inquiries 24/7"),

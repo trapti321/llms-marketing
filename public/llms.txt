@@ -11,6 +11,10 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - Brands investing in brand building for AI visibility
 
 ## Services
+- [SEO Audit Services](https://llmsmarketing.com/services/seo-audit/): SEO and AI search audits covering indexing, Core Web Vitals, on-page, content, links, structured data and AI visibility, delivered as a prioritized fix list
+- [Technical SEO Services](https://llmsmarketing.com/services/technical-seo/): hands-on technical SEO: crawling and indexing, JavaScript rendering, Core Web Vitals, structured data, hreflang, migrations and AI crawler access
+- [Link Building Services](https://llmsmarketing.com/services/link-building/): white-hat link building: linkable assets, digital PR, unlinked brand mentions and local citations, with no paid or private-network links
+- [Enterprise SEO](https://llmsmarketing.com/services/enterprise-seo/): SEO for large websites: crawl budget, templates, faceted navigation, international SEO, governance and reporting by page type
 - [Online Reputation Management](https://llmsmarketing.com/services/online-reputation-management/): honest reputation management: legitimate Google removal routes, review policy flagging, brand search results and what AI assistants say about your brand, with no fake reviews
 - [Real Estate SEO](https://llmsmarketing.com/seo-for-real-estate/): SEO for realtors, teams and brokerages: neighborhood pages, IDX duplicate content, agent Business Profiles, Fair Housing-safe content and AI answers
 - [Roofing SEO](https://llmsmarketing.com/seo-for-roofers/): SEO for roofing contractors: job-type service pages, service-area pages, storm demand, Local Services Ads and reviews
@@ -48,6 +52,9 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [Search Console impressions but no clicks: why it happens and how to raise CTR without ranking higher](https://llmsmarketing.com/blog/search-console-impressions-no-clicks/)
+- [Striking distance keywords: find and win keywords ranking on page 2 with a repeatable scoring workflow](https://llmsmarketing.com/blog/striking-distance-keywords/)
+- [E-E-A-T explained: what Google means by experience, expertise, authoritativeness and trust, and how it shapes AI search](https://llmsmarketing.com/blog/eeat-ai-search/)
 - [What is SEO? How search engine optimization works for your business, types of SEO, SEO vs PPC and SEO in AI search](https://llmsmarketing.com/blog/what-is-seo/)
 - [How to choose a digital marketing agency: questions to ask, scorecard, contract terms and red flags](https://llmsmarketing.com/blog/how-to-choose-a-digital-marketing-agency/)
 - [Google reviews vs Yelp: which matters more, platform policies and a decision framework by industry](https://llmsmarketing.com/blog/google-reviews-vs-yelp/)
