@@ -16,6 +16,8 @@ SERVICES = [
     ("/services/national-seo/", "National SEO", "Rank across the US, not just one city"),
     ("/services/youtube-seo/", "YouTube SEO", "Videos found on YouTube, Google and AI"),
     ("/services/fractional-cmo/", "Fractional CMO", "Senior marketing leadership, part time"),
+    ("/services/content-marketing/", "Content Marketing", "Content that ranks on Google and gets cited by AI"),
+    ("/services/social-media-marketing/", "Social Media Marketing", "Organic and paid social, tied to search"),
     ("/services/ai-search-visibility/", "AI Search Visibility", "Get mentioned and cited in AI answers"),
     ("/services/ai-seo/", "AI SEO & Content", "Rank on Google and get quoted by AI"),
     ("/services/ai-lead-agents/", "AI Lead Agents", "Answer and qualify inquiries 24/7"),
@@ -37,6 +39,7 @@ INDUSTRIES = [
     ("/seo-for-real-estate/", "Real Estate", "SEO for realtors, teams and brokerages"),
     ("/seo-for-roofers/", "Roofing Contractors", "SEO for roofing contractors"),
     ("/seo-for-contractors/", "Contractors", "SEO for remodelers, pool builders and GCs"),
+    ("/seo-for-plastic-surgeons/", "Plastic Surgeons", "SEO for plastic surgeons and med spas"),
     ("/seo-for-educational-institutions/", "Education", "SEO for schools, colleges and universities"),
 ]
 LOCATIONS = [
