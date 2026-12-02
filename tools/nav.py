@@ -18,6 +18,8 @@ SERVICES = [
     ("/services/fractional-cmo/", "Fractional CMO", "Senior marketing leadership, part time"),
     ("/services/content-marketing/", "Content Marketing", "Content that ranks on Google and gets cited by AI"),
     ("/services/social-media-marketing/", "Social Media Marketing", "Organic and paid social, tied to search"),
+    ("/services/white-label-seo/", "White Label SEO", "Resell SEO and AI search under your brand"),
+    ("/services/b2b-seo/", "B2B SEO", "SEO and AI shortlists for SaaS and services"),
     ("/services/ai-search-visibility/", "AI Search Visibility", "Get mentioned and cited in AI answers"),
     ("/services/ai-seo/", "AI SEO & Content", "Rank on Google and get quoted by AI"),
     ("/services/ai-lead-agents/", "AI Lead Agents", "Answer and qualify inquiries 24/7"),
@@ -40,6 +42,8 @@ INDUSTRIES = [
     ("/seo-for-roofers/", "Roofing Contractors", "SEO for roofing contractors"),
     ("/seo-for-contractors/", "Contractors", "SEO for remodelers, pool builders and GCs"),
     ("/seo-for-plastic-surgeons/", "Plastic Surgeons", "SEO for plastic surgeons and med spas"),
+    ("/seo-for-restaurants/", "Restaurants", "SEO for restaurants, groups and ghost kitchens"),
+    ("/seo-for-veterinarians/", "Veterinarians", "SEO for vet clinics and animal hospitals"),
     ("/seo-for-educational-institutions/", "Education", "SEO for schools, colleges and universities"),
 ]
 LOCATIONS = [
