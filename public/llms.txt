@@ -11,6 +11,10 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - Brands investing in brand building for AI visibility
 
 ## Services
+- [Conversion Rate Optimization Services](https://llmsmarketing.com/services/conversion-rate-optimization/): Conversion rate optimization services for lead-gen and ecommerce sites: GA4 and heatmap research, sized A/B tests, form fixes and qualified lead reporting.
+- [SaaS SEO Services](https://llmsmarketing.com/services/saas-seo/): SaaS SEO for software companies: use case, integration and comparison pages, docs SEO, safe programmatic templates and AI search visibility, tied to trials.
+- [International SEO Services](https://llmsmarketing.com/services/international-seo/): International SEO services for US companies entering new countries or languages: URL structure, hreflang, localized keywords, local links and AI search.
+- [SEO for Manufacturers](https://llmsmarketing.com/seo-for-manufacturers/): SEO for manufacturers and industrial suppliers in the US: capability, process and material pages, indexed spec sheets, RFQ tracking to CRM and AI visibility.
 - [White Label SEO Services](https://llmsmarketing.com/services/white-label-seo/): White label SEO services for US agencies: unbranded reports, NDA, white-hat links, local SEO and AI search visibility you resell under your own brand.
 - [B2B SEO Services](https://llmsmarketing.com/services/b2b-seo/): B2B SEO for SaaS and professional services: comparison and use case pages, a place on AI vendor shortlists, and organic pipeline tracked in your CRM.
 - [SEO for Restaurants](https://llmsmarketing.com/seo-for-restaurants/): Restaurant SEO for US restaurants: Google Business Profile menus and order links, crawlable HTML menus, Restaurant schema, honest reviews and AI visibility.
@@ -63,6 +67,10 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [Website Redesign SEO: A Checklist to Redesign Without Losing Rankings](https://llmsmarketing.com/blog/website-redesign-seo/)
+- [Types of Digital Marketing: 12 Channels Compared, and How to Pick Your First Two or Three](https://llmsmarketing.com/blog/types-of-digital-marketing/)
+- [Google Ads Audit: A Practical Checklist to Find Wasted Spend and Fix It](https://llmsmarketing.com/blog/google-ads-audit/)
+- [SEO Report: What a Useful Monthly SEO Report Should Include (With a One-Page Template)](https://llmsmarketing.com/blog/seo-report/)
 - [How Much Does Digital Marketing Cost? A Full-Funnel Budget Guide With Sourced Benchmarks](https://llmsmarketing.com/blog/how-much-does-digital-marketing-cost/)
 - [How Much Does a Website Cost in 2026? Real Prices by Build Type, Hidden Costs and a First-Year Budget](https://llmsmarketing.com/blog/how-much-does-a-website-cost/)
 - [Financial Services Marketing: A Compliance-Aware Digital Playbook for Advisors, Banks, Insurers and Fintech](https://llmsmarketing.com/blog/financial-services-marketing/)
