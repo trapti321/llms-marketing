@@ -27,6 +27,8 @@ SERVICES = [
     ("/services/shopify-seo/", "Shopify SEO", "SEO and AI shopping visibility for Shopify"),
     ("/services/answer-engine-optimization/", "Answer Engine Optimization", "AEO: be the answer in Google and ChatGPT"),
     ("/services/lead-generation/", "Lead Generation", "Inbound leads from search, ads and AI"),
+    ("/services/inbound-marketing/", "Inbound Marketing", "Content, SEO and nurture that bring buyers to you"),
+    ("/services/account-based-marketing/", "Account-Based Marketing", "ABM for B2B teams selling to named accounts"),
     ("/services/ai-search-visibility/", "AI Search Visibility", "Get mentioned and cited in AI answers"),
     ("/services/ai-seo/", "AI SEO & Content", "Rank on Google and get quoted by AI"),
     ("/services/ai-lead-agents/", "AI Lead Agents", "Answer and qualify inquiries 24/7"),

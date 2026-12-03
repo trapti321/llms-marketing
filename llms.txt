@@ -11,6 +11,8 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - Brands investing in brand building for AI visibility
 
 ## Services
+- [Inbound Marketing Services](https://llmsmarketing.com/services/inbound-marketing/): Inbound marketing agency for the AI search era: SEO, answer-ready content, AI visibility, lead capture and email nurture, measured by pipeline, not traffic.
+- [Account-Based Marketing Services](https://llmsmarketing.com/services/account-based-marketing/): Account based marketing agency for B2B, SaaS and professional services: target account lists, buying committee plays, LinkedIn ads and pipeline reporting.
 - [SEO Consulting Services](https://llmsmarketing.com/services/seo-consulting/): Hire a senior SEO consultant for audits, roadmaps, advisory retainers, team coaching, migration oversight and AI search strategy. No ranking guarantees.
 - [Shopify SEO Services](https://llmsmarketing.com/services/shopify-seo/): Shopify SEO agency for US stores: duplicate URLs, robots.txt.liquid, variants, app bloat, Markets and Merchant Center fixed for Google and AI shopping.
 - [Answer Engine Optimization Services](https://llmsmarketing.com/services/answer-engine-optimization/): Answer engine optimization (AEO) services: question research, answer-first content, featured snippets and schema so Google AI Overviews and ChatGPT cite you.
@@ -71,6 +73,8 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [MQL vs SQL: What Each Means, How They Differ and How to Hand Off](https://llmsmarketing.com/blog/mql-vs-sql/)
+- [Remarketing vs Retargeting: What's the Difference and How to Use Each](https://llmsmarketing.com/blog/remarketing-vs-retargeting/)
 - [On-Page SEO: A Page-Level Checklist Ordered by Impact](https://llmsmarketing.com/blog/on-page-seo/)
 - [Technical SEO Checklist for 2026: 40 Checks With the Tool and Priority for Each](https://llmsmarketing.com/blog/technical-seo-checklist/)
 - [Zero Click Searches: What the Research Shows and How to Win Without the Click](https://llmsmarketing.com/blog/zero-click-searches/)
