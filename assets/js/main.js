@@ -74,8 +74,6 @@ function initBlogLeadPopup() {
             <input id="lm-name" class="form-control" type="text" name="name" placeholder="Your name" autocomplete="name" required>
             <label class="lm-sr" for="lm-email">Work email</label>
             <input id="lm-email" class="form-control" type="email" name="email" placeholder="Work email" autocomplete="email" required>
-            <label class="lm-sr" for="lm-site">Website</label>
-            <input id="lm-site" class="form-control lm-full" type="text" name="website" placeholder="yourwebsite.com" autocomplete="url" required>
           </div>
           <button type="submit" class="btn btn-primary lm-submit">Get My Free Growth Plan</button>
           <p class="lm-note">Free, no obligation. Your details come straight to Adil and are never shared.</p>
