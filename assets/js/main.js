@@ -14,8 +14,124 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeroCanvas();
   initShareCopy();
   initReportTools();
+  initBlogLeadPopup(); // must run before initLeadTracking so its form gets bound
   initLeadTracking();
 });
+
+/* ==========================================================================
+   Blog Lead Magnet Popup
+   Shown once per visitor on /blog/ pages. Waits for real engagement (time on
+   page, scroll depth or exit intent) instead of firing on load, so it does
+   not count as an intrusive interstitial for mobile search visitors.
+   ========================================================================== */
+function initBlogLeadPopup() {
+  const path = window.location.pathname;
+  if (!path.startsWith('/blog/')) return;
+
+  const KEY = 'llmsm_blog_popup';
+  const DISMISS_DAYS = 30;
+  try {
+    const state = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (state?.submitted) return;
+    if (state?.dismissedAt && Date.now() - state.dismissedAt < DISMISS_DAYS * 864e5) return;
+  } catch (e) { /* storage blocked: still show, just once per page view */ }
+  const save = (state) => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+
+  const title = (document.querySelector('h1')?.textContent || document.title).trim().slice(0, 90);
+  const wrap = document.createElement('div');
+  wrap.className = 'lm-popup';
+  wrap.hidden = true;
+  wrap.innerHTML = `
+    <div class="lm-backdrop" data-lm-close></div>
+    <div class="lm-dialog" role="dialog" aria-modal="true" aria-labelledby="lm-title">
+      <button type="button" class="lm-close" aria-label="Close" data-lm-close>&times;</button>
+      <div class="lm-side" aria-hidden="true">
+        <div class="lm-chart">
+          <span style="height:28%"></span><span style="height:40%"></span><span style="height:52%"></span><span style="height:70%"></span><span style="height:92%"></span>
+        </div>
+        <p class="lm-side-stat">+ traffic<br>+ leads<br>+ AI mentions</p>
+      </div>
+      <div class="lm-body">
+        <p class="lm-eyebrow">Free growth plan</p>
+        <h2 id="lm-title" class="lm-title">Let us help you grow your business</h2>
+        <p class="lm-sub">Tell us where you want more traffic or leads. You get a short, personal plan showing what is holding your site back on Google and in AI answers like ChatGPT, and what to fix first.</p>
+        <form class="lm-form" method="post" action="https://formsubmit.co/digitalkazmi@gmail.com" data-form-name="blog_popup">
+          <input type="hidden" name="_subject" value="New blog popup lead: Free growth plan">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="${window.location.href.split('#')[0]}">
+          <input type="hidden" name="source_article" value="${title.replace(/"/g, '&quot;')}">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lm-goals" role="radiogroup" aria-label="What do you want to grow?">
+            <label><input type="radio" name="goal" value="More website traffic" checked><span>More traffic</span></label>
+            <label><input type="radio" name="goal" value="More leads and sales"><span>More leads</span></label>
+            <label><input type="radio" name="goal" value="Show up in ChatGPT and AI search"><span>AI search</span></label>
+            <label><input type="radio" name="goal" value="Rank on Google Maps / local"><span>Local rankings</span></label>
+          </div>
+          <div class="lm-fields">
+            <label class="lm-sr" for="lm-name">Name</label>
+            <input id="lm-name" class="form-control" type="text" name="name" placeholder="Your name" autocomplete="name" required>
+            <label class="lm-sr" for="lm-email">Work email</label>
+            <input id="lm-email" class="form-control" type="email" name="email" placeholder="Work email" autocomplete="email" required>
+            <label class="lm-sr" for="lm-site">Website</label>
+            <input id="lm-site" class="form-control lm-full" type="text" name="website" placeholder="yourwebsite.com" autocomplete="url" required>
+          </div>
+          <button type="submit" class="btn btn-primary lm-submit">Get My Free Growth Plan</button>
+          <p class="lm-note">Free, no obligation. Your details come straight to Adil and are never shared.</p>
+        </form>
+        <button type="button" class="lm-skip" data-lm-close>No thanks, I'm just reading</button>
+      </div>
+    </div>`;
+  document.body.appendChild(wrap);
+
+  let shown = false;
+  let lastFocus = null;
+  const triggers = [];
+  const open = () => {
+    if (shown) return;
+    if (document.querySelector('.lm-popup:not([hidden])')) return;
+    shown = true;
+    triggers.forEach(off => off());
+    lastFocus = document.activeElement;
+    wrap.hidden = false;
+    requestAnimationFrame(() => wrap.classList.add('is-open'));
+    document.documentElement.classList.add('lm-lock');
+    setTimeout(() => wrap.querySelector('#lm-name')?.focus({ preventScroll: true }), 250);
+    if (typeof window.gtag === 'function') window.gtag('event', 'lead_popup_view', { page_path: path });
+  };
+  const close = () => {
+    wrap.classList.remove('is-open');
+    document.documentElement.classList.remove('lm-lock');
+    save({ dismissedAt: Date.now() });
+    setTimeout(() => { wrap.hidden = true; lastFocus?.focus?.({ preventScroll: true }); }, 250);
+  };
+
+  wrap.querySelectorAll('[data-lm-close]').forEach(el => el.addEventListener('click', close));
+  wrap.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') return close();
+    if (e.key !== 'Tab') return;
+    const items = [...wrap.querySelectorAll('button, input:not([type="hidden"]):not(.form-honeypot), a[href]')].filter(el => el.offsetParent);
+    const first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  wrap.querySelector('form').addEventListener('submit', () => save({ submitted: true }));
+
+  // Triggers: 25s on page, 45% scroll depth, or desktop exit intent (after 8s).
+  const timer = setTimeout(open, 25000);
+  triggers.push(() => clearTimeout(timer));
+  const onScroll = () => {
+    const doc = document.documentElement;
+    const depth = (window.scrollY + window.innerHeight) / doc.scrollHeight;
+    if (depth > 0.45 && performance.now() > 6000) open();
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  triggers.push(() => window.removeEventListener('scroll', onScroll));
+  const onLeave = (e) => { if (!e.relatedTarget && e.clientY <= 0 && performance.now() > 8000) open(); };
+  document.addEventListener('mouseout', onLeave);
+  triggers.push(() => document.removeEventListener('mouseout', onLeave));
+}
 
 /* ==========================================================================
    GA4 Lead Tracking
