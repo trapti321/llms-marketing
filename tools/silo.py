@@ -75,6 +75,10 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "win-back-email",
+            "instant-quote-vs-quote-form",
+            "in-house-vs-agency-marketing",
+            "crm-for-small-business",
             "remarketing-vs-retargeting",
             "mql-vs-sql",
             "google-ads-audit",
@@ -108,6 +112,7 @@ SILOS = [
             "Each guide uses real search data and official guidelines. For hands-on help in a specific industry, see the <a href=\"/industries/\">industries we work with</a>.",
         ],
         "posts": [
+            "how-to-respond-to-negative-reviews",
             "financial-services-marketing",
             "google-business-profile-suspended",
             "how-to-rank-higher-on-google-maps",

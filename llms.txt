@@ -73,6 +73,11 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [How to Respond to Negative Reviews: A Framework, 6 Templates and the Removal Rules](https://llmsmarketing.com/blog/how-to-respond-to-negative-reviews/)
+- [CRM for Small Business: Do You Need One, What to Track and What to Ignore](https://llmsmarketing.com/blog/crm-for-small-business/)
+- [In-House Marketing vs Agency: A Real Cost Comparison and Decision Framework](https://llmsmarketing.com/blog/in-house-vs-agency-marketing/)
+- [Instant Quote vs Request a Quote Form: When Each Wins for Service Businesses](https://llmsmarketing.com/blog/instant-quote-vs-quote-form/)
+- [Win Back Email Guide: A 4-Email Sequence, 8 Templates and How to Measure It](https://llmsmarketing.com/blog/win-back-email/)
 - [MQL vs SQL: What Each Means, How They Differ and How to Hand Off](https://llmsmarketing.com/blog/mql-vs-sql/)
 - [Remarketing vs Retargeting: What's the Difference and How to Use Each](https://llmsmarketing.com/blog/remarketing-vs-retargeting/)
 - [On-Page SEO: A Page-Level Checklist Ordered by Impact](https://llmsmarketing.com/blog/on-page-seo/)
