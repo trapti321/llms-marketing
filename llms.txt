@@ -11,6 +11,9 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - Brands investing in brand building for AI visibility
 
 ## Services
+- [PPC Management Services](https://llmsmarketing.com/services/ppc-management/): PPC management services across Google Ads, Microsoft Advertising, Meta, LinkedIn, Amazon and AI answer ads, judged on cost per qualified lead and revenue.
+- [Geofencing Marketing Services](https://llmsmarketing.com/services/geofencing-marketing/): Geofencing marketing agency for US businesses: privacy-first geofence ads, FTC and state law limits, honest accuracy, lift testing and clear cost drivers.
+- [CTV and OTT Advertising Services](https://llmsmarketing.com/services/ctv-advertising/): CTV advertising for US small and mid-size businesses: streaming TV ads on YouTube, Prime Video, Roku and Hulu, targeted by zip code and measured by real lift.
 - [Inbound Marketing Services](https://llmsmarketing.com/services/inbound-marketing/): Inbound marketing agency for the AI search era: SEO, answer-ready content, AI visibility, lead capture and email nurture, measured by pipeline, not traffic.
 - [Account-Based Marketing Services](https://llmsmarketing.com/services/account-based-marketing/): Account based marketing agency for B2B, SaaS and professional services: target account lists, buying committee plays, LinkedIn ads and pipeline reporting.
 - [SEO Consulting Services](https://llmsmarketing.com/services/seo-consulting/): Hire a senior SEO consultant for audits, roadmaps, advisory retainers, team coaching, migration oversight and AI search strategy. No ranking guarantees.
@@ -73,6 +76,12 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [What's an Example of an Effective Callout Extension? 39 Callout Examples and the Rules Behind Them](https://llmsmarketing.com/blog/callout-extensions/)
+- [SEO Visibility Score: What It Is, What Counts as Good and How to Improve It](https://llmsmarketing.com/blog/seo-visibility-score/)
+- [How to Steal Traffic From Competitors (Ethically): A 9-Step Competitor Traffic Analysis Playbook](https://llmsmarketing.com/blog/competitor-traffic-analysis/)
+- [Local PPC Competitor Analysis: A 6-Step Workflow for Local Businesses](https://llmsmarketing.com/blog/local-ppc-competitor-analysis/)
+- [Does Ahrefs Pull Rankings With a Location? What It Tracks by Country, City and ZIP, and Where It Stops](https://llmsmarketing.com/blog/ahrefs-rankings-by-location/)
+- [How Long Does It Take for Medical SEO to Work? A Month-by-Month Timeline](https://llmsmarketing.com/blog/how-long-does-medical-seo-take/)
 - [How to Respond to Negative Reviews: A Framework, 6 Templates and the Removal Rules](https://llmsmarketing.com/blog/how-to-respond-to-negative-reviews/)
 - [CRM for Small Business: Do You Need One, What to Track and What to Ignore](https://llmsmarketing.com/blog/crm-for-small-business/)
 - [In-House Marketing vs Agency: A Real Cost Comparison and Decision Framework](https://llmsmarketing.com/blog/in-house-vs-agency-marketing/)
@@ -146,6 +155,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [SEO by City: local SEO programs for US businesses](https://llmsmarketing.com/seo-by-city/)
 - [SEO agency in Seattle, WA](https://llmsmarketing.com/seo-by-city/seattle-seo-agency/)
 - [SEO agency in Chicago, IL](https://llmsmarketing.com/seo-by-city/chicago-seo-agency/)
+- [SEO agency in West Palm Beach, FL](https://llmsmarketing.com/seo-by-city/west-palm-beach-seo-agency/)
 
 ## Company
 - [About](https://llmsmarketing.com/about-us/)

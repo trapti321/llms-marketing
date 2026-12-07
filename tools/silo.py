@@ -37,6 +37,9 @@ SILOS = [
             "Start with the pillar guide on LLM marketing, then go deeper into recommendations, AI search visibility, structured data and how search itself is changing. For done-for-you help, see our <a href=\"/services/ai-search-visibility/\">AI search visibility service</a>, and for the data behind these guides, read our <a href=\"/report/state-of-ai-search-llm-marketing-2026/\">State of AI Search 2026 report</a>.",
         ],
         "posts": [
+            "ahrefs-rankings-by-location",
+            "competitor-traffic-analysis",
+            "seo-visibility-score",
             "search-intent",
             "zero-click-searches",
             "technical-seo-checklist",
@@ -75,6 +78,8 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "local-ppc-competitor-analysis",
+            "callout-extensions",
             "win-back-email",
             "instant-quote-vs-quote-form",
             "in-house-vs-agency-marketing",
@@ -112,6 +117,7 @@ SILOS = [
             "Each guide uses real search data and official guidelines. For hands-on help in a specific industry, see the <a href=\"/industries/\">industries we work with</a>.",
         ],
         "posts": [
+            "how-long-does-medical-seo-take",
             "how-to-respond-to-negative-reviews",
             "financial-services-marketing",
             "google-business-profile-suspended",
@@ -168,6 +174,7 @@ PAGE_SILO = {
     "seo-by-city": "local-industry-seo",
     "seo-by-city/seattle-seo-agency": "local-industry-seo",
     "seo-by-city/chicago-seo-agency": "local-industry-seo",
+    "seo-by-city/west-palm-beach-seo-agency": "local-industry-seo",
 }
 
 esc = lambda s: html.escape(s, quote=True)

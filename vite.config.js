@@ -5,6 +5,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        city_west_palm_beach_seo_agency: resolve(__dirname, 'seo-by-city/west-palm-beach-seo-agency/index.html'),
         city_chicago_seo_agency: resolve(__dirname, 'seo-by-city/chicago-seo-agency/index.html'),
         city_seattle_seo_agency: resolve(__dirname, 'seo-by-city/seattle-seo-agency/index.html'),
         city_seo_by_city: resolve(__dirname, 'seo-by-city/index.html'),
@@ -91,6 +92,15 @@ export default defineConfig({
         blogPost67: resolve(__dirname, 'blog/in-house-vs-agency-marketing/index.html'),
         blogPost68: resolve(__dirname, 'blog/instant-quote-vs-quote-form/index.html'),
         blogPost69: resolve(__dirname, 'blog/win-back-email/index.html'),
+        blogPost70: resolve(__dirname, 'blog/callout-extensions/index.html'),
+        blogPost71: resolve(__dirname, 'blog/seo-visibility-score/index.html'),
+        blogPost72: resolve(__dirname, 'blog/competitor-traffic-analysis/index.html'),
+        blogPost73: resolve(__dirname, 'blog/local-ppc-competitor-analysis/index.html'),
+        blogPost74: resolve(__dirname, 'blog/ahrefs-rankings-by-location/index.html'),
+        blogPost75: resolve(__dirname, 'blog/how-long-does-medical-seo-take/index.html'),
+        Services_ppc_management: resolve(__dirname, 'services/ppc-management/index.html'),
+        Services_geofencing_marketing: resolve(__dirname, 'services/geofencing-marketing/index.html'),
+        Services_ctv_advertising: resolve(__dirname, 'services/ctv-advertising/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),
