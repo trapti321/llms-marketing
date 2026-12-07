@@ -37,6 +37,8 @@ SILOS = [
             "Start with the pillar guide on LLM marketing, then go deeper into recommendations, AI search visibility, structured data and how search itself is changing. For done-for-you help, see our <a href=\"/services/ai-search-visibility/\">AI search visibility service</a>, and for the data behind these guides, read our <a href=\"/report/state-of-ai-search-llm-marketing-2026/\">State of AI Search 2026 report</a>.",
         ],
         "posts": [
+            "how-long-does-saas-seo-take",
+            "how-long-does-seo-take",
             "ahrefs-rankings-by-location",
             "competitor-traffic-analysis",
             "seo-visibility-score",
@@ -78,6 +80,7 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "how-long-does-ecommerce-seo-take",
             "local-ppc-competitor-analysis",
             "callout-extensions",
             "win-back-email",
@@ -117,6 +120,10 @@ SILOS = [
             "Each guide uses real search data and official guidelines. For hands-on help in a specific industry, see the <a href=\"/industries/\">industries we work with</a>.",
         ],
         "posts": [
+            "how-long-does-law-firm-seo-take",
+            "how-long-does-education-seo-take",
+            "how-long-does-finance-seo-take",
+            "how-long-does-fitness-seo-take",
             "how-long-does-medical-seo-take",
             "how-to-respond-to-negative-reviews",
             "financial-services-marketing",
