@@ -11,6 +11,9 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - Brands investing in brand building for AI visibility
 
 ## Services
+- [SEO for MSPs and IT Companies](https://llmsmarketing.com/seo-for-msps/): MSP marketing and SEO for managed service providers, MSSPs and IT companies: service-area pages, Google Business Profile, AI search and booked assessments.
+- [SEO for Banks and Credit Unions](https://llmsmarketing.com/seo-for-banks/): SEO for banks and credit unions: branch Google Business Profiles, compliance-ready product pages and AI search visibility for community financial institutions.
+- [Programmatic Advertising Services](https://llmsmarketing.com/services/programmatic-advertising/): Programmatic advertising agency for US brands: display, native, video, CTV, audio and DOOH bought through DSPs, with brand safety, SPO and real lift tests.
 - [Copywriting Services](https://llmsmarketing.com/services/copywriting/): Copywriting services for websites, landing pages, ads and email: conversion-focused, SEO-ready copy with provable claims, written to be quoted by AI answers.
 - [Landing Page Design Services](https://llmsmarketing.com/services/landing-page-design/): Landing page design services for Google Ads, Meta and organic search: message match, fast Core Web Vitals, accessible forms, GA4 tracking and A/B testing.
 - [Digital PR Services](https://llmsmarketing.com/services/digital-pr/): Digital PR agency for US brands: data-led stories, expert commentary and newsjacking that earn editorial links, press coverage and mentions AI engines cite.
@@ -80,6 +83,11 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [SEO vs SEM: What's the Difference, and When Should You Use Each?](https://llmsmarketing.com/blog/seo-vs-sem/)
+- [Digital Marketing Audit: A 10-Area Checklist, Scoring Template and 30/60/90-Day Action Plan](https://llmsmarketing.com/blog/digital-marketing-audit/)
+- [Social Media Crisis Management: A Practical Playbook, Severity Matrix and Holding Statement Templates](https://llmsmarketing.com/blog/social-media-crisis-management/)
+- [Brand Storytelling: A 5-Part Framework, a Fill-In Template and Real Brand Story Examples](https://llmsmarketing.com/blog/brand-storytelling/)
+- [Content Repurposing: How to Turn One Pillar Asset Into Many Formats (Matrix, Workflow, Tools and SEO Rules)](https://llmsmarketing.com/blog/content-repurposing/)
 - [Word of Mouth Marketing in the AI Era: Types, Real Examples, Referral Programs and the FTC Rules](https://llmsmarketing.com/blog/word-of-mouth-marketing/)
 - [Why Is SEO Important in 2026? 9 Reasons It Still Pays for a Business](https://llmsmarketing.com/blog/why-is-seo-important/)
 - [How to Write a Press Release: Step-by-Step Guide With a Free Template and Examples](https://llmsmarketing.com/blog/how-to-write-a-press-release/)

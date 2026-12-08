@@ -36,6 +36,7 @@ SERVICES = [
     ("/services/landing-page-design/", "Landing Page Design", "Fast, focused pages built to convert"),
     ("/services/digital-pr/", "Digital PR", "Earned links and mentions AI engines cite"),
     ("/services/content-creation/", "Content Creation", "Video, photo and social content produced for you"),
+    ("/services/programmatic-advertising/", "Programmatic Advertising", "Display, video and CTV bought by audience"),
     ("/services/ai-search-visibility/", "AI Search Visibility", "Get mentioned and cited in AI answers"),
     ("/services/ai-seo/", "AI SEO & Content", "Rank on Google and get quoted by AI"),
     ("/services/ai-lead-agents/", "AI Lead Agents", "Answer and qualify inquiries 24/7"),
@@ -62,6 +63,8 @@ INDUSTRIES = [
     ("/seo-for-veterinarians/", "Veterinarians", "SEO for vet clinics and animal hospitals"),
     ("/seo-for-manufacturers/", "Manufacturers", "SEO for manufacturers and industrial suppliers"),
     ("/seo-for-educational-institutions/", "Education", "SEO for schools, colleges and universities"),
+    ("/seo-for-msps/", "MSPs and IT Companies", "SEO for managed service and IT providers"),
+    ("/seo-for-banks/", "Banks and Credit Unions", "SEO for community banks and credit unions"),
 ]
 LOCATIONS = [
     ("/seo-by-city/", "SEO by City", "Local SEO programs in US cities"),
