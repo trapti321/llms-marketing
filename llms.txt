@@ -11,6 +11,10 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - Brands investing in brand building for AI visibility
 
 ## Services
+- [Copywriting Services](https://llmsmarketing.com/services/copywriting/): Copywriting services for websites, landing pages, ads and email: conversion-focused, SEO-ready copy with provable claims, written to be quoted by AI answers.
+- [Landing Page Design Services](https://llmsmarketing.com/services/landing-page-design/): Landing page design services for Google Ads, Meta and organic search: message match, fast Core Web Vitals, accessible forms, GA4 tracking and A/B testing.
+- [Digital PR Services](https://llmsmarketing.com/services/digital-pr/): Digital PR agency for US brands: data-led stories, expert commentary and newsjacking that earn editorial links, press coverage and mentions AI engines cite.
+- [Content Creation Services](https://llmsmarketing.com/services/content-creation/): Content creation agency for short-form video, photos, graphics and UGC, made with AI help and human review, with FTC disclosures and platform specs built in.
 - [PPC Management Services](https://llmsmarketing.com/services/ppc-management/): PPC management services across Google Ads, Microsoft Advertising, Meta, LinkedIn, Amazon and AI answer ads, judged on cost per qualified lead and revenue.
 - [Geofencing Marketing Services](https://llmsmarketing.com/services/geofencing-marketing/): Geofencing marketing agency for US businesses: privacy-first geofence ads, FTC and state law limits, honest accuracy, lift testing and clear cost drivers.
 - [CTV and OTT Advertising Services](https://llmsmarketing.com/services/ctv-advertising/): CTV advertising for US small and mid-size businesses: streaming TV ads on YouTube, Prime Video, Roku and Hulu, targeted by zip code and measured by real lift.
@@ -76,6 +80,10 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [Word of Mouth Marketing in the AI Era: Types, Real Examples, Referral Programs and the FTC Rules](https://llmsmarketing.com/blog/word-of-mouth-marketing/)
+- [Why Is SEO Important in 2026? 9 Reasons It Still Pays for a Business](https://llmsmarketing.com/blog/why-is-seo-important/)
+- [How to Write a Press Release: Step-by-Step Guide With a Free Template and Examples](https://llmsmarketing.com/blog/how-to-write-a-press-release/)
+- [Landing Page Examples: 6 Real Pages by Goal and What Each Gets Right](https://llmsmarketing.com/blog/landing-page-examples/)
 - [How Long Does SEO Take to Work? A Realistic Timeline by Situation](https://llmsmarketing.com/blog/how-long-does-seo-take/)
 - [How Long Does Fitness SEO Take? A Month-by-Month Timeline for Gyms, Studios and Coaches](https://llmsmarketing.com/blog/how-long-does-fitness-seo-take/)
 - [How Long Does Finance SEO Take? A Month-by-Month Timeline for Financial Firms](https://llmsmarketing.com/blog/how-long-does-finance-seo-take/)
