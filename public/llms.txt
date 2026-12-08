@@ -83,6 +83,9 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [LLM Visibility: What It Is, How Tools Measure It and How to Improve It](https://llmsmarketing.com/blog/llm-visibility/)
+- [LLM Market Share in 2026: Who Leads by Users, Traffic, Enterprise Spend and Referrals](https://llmsmarketing.com/blog/llm-market-share/)
+- [LLM SEO: How to Get Your Pages Found and Cited by ChatGPT, Google AI Mode and Perplexity](https://llmsmarketing.com/blog/llm-seo/)
 - [SEO vs SEM: What's the Difference, and When Should You Use Each?](https://llmsmarketing.com/blog/seo-vs-sem/)
 - [Digital Marketing Audit: A 10-Area Checklist, Scoring Template and 30/60/90-Day Action Plan](https://llmsmarketing.com/blog/digital-marketing-audit/)
 - [Social Media Crisis Management: A Practical Playbook, Severity Matrix and Holding Statement Templates](https://llmsmarketing.com/blog/social-media-crisis-management/)
