@@ -10,7 +10,7 @@ Silo rules applied to each post:
   * visible breadcrumb Home / Blog / Silo and a matching BreadcrumbList schema
   * category label links to the silo hub
   * "Keep reading" rail lists three posts from the same silo
-  * a "More on <silo>" block links the hub, every sibling post, the silo's
+  * a "More on <silo>" block links the hub, the 6 most related sibling posts, the silo's
     service pages and the matching industry page
 Service and industry pages get a card linking to their silo hub, and the
 blog index sidebar lists the silos.
@@ -221,6 +221,25 @@ def post_info(slug):
             "date": date.group(1) if date else "", "image": og.group(1) if og else f"{SITE}/icon-512.png"}
 
 
+# ---------------------------------------------------------------- relatedness
+MORE_ON_LIMIT = 6
+STOP = set("a an and are as at be by can do does for from how in is it its of on or the to what when where which who why with you your vs 2026 guide".split())
+
+
+def _tokens(x):
+    words = re.findall(r"[a-z0-9]+", (x["slug"].replace("-", " ") + " " + x["h1"] + " " + x["desc"]).lower())
+    return {w[:-1] if w.endswith("s") and len(w) > 3 else w for w in words if w not in STOP and len(w) > 1}
+
+
+def rank_related(info, others):
+    """Order siblings by topical overlap with this post (slug, H1, description), newest first on ties."""
+    me = _tokens(info)
+    def score(x):
+        o = _tokens(x)
+        return len(me & o) / (len(me | o) or 1)
+    return sorted(others, key=lambda x: (-score(x), x["date"] and -int(x["date"].replace("-", "")) or 0))
+
+
 # ---------------------------------------------------------------- posts
 def wire_post(silo, info, siblings):
     p = f"blog/{info['slug']}/index.html"
@@ -277,7 +296,9 @@ def wire_post(silo, info, siblings):
     if info["slug"] in POST_INDUSTRY:
         u, t = POST_INDUSTRY[info["slug"]]
         links.append(f'<a href="{u}">{esc(t)}</a>')
-    items = "\n".join(f'          <li><a href="{x["url"]}">{esc(x["h1"])}</a></li>' for x in siblings)
+    # Only the most related posts (after the 3 already in the rail), not the whole silo:
+    # a long, identical list on every post is boilerplate that dilutes internal links.
+    items = "\n".join(f'          <li><a href="{x["url"]}">{esc(x["h1"])}</a></li>' for x in siblings[3:3 + MORE_ON_LIMIT])
     block = f'''<!-- silo:start -->
       <aside class="silo-nav" aria-labelledby="silo-nav-title">
         <p class="silo-eyebrow">Part of our {esc(silo["name"])} guides</p>
@@ -476,7 +497,7 @@ def main():
         infos = [post_info(x) for x in silo["posts"]]
         for info in infos:
             all_infos[info["slug"]] = info
-            siblings = [x for x in infos if x["slug"] != info["slug"]]
+            siblings = rank_related(info, [x for x in infos if x["slug"] != info["slug"]])
             wire_post(silo, info, siblings)
         build_hub(silo, infos, template)
     wire_blog_index(all_infos)
