@@ -5,6 +5,8 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        city_miami_seo_agency: resolve(__dirname, 'seo-by-city/miami-seo-agency/index.html'),
+        city_new_york_seo_agency: resolve(__dirname, 'seo-by-city/new-york-seo-agency/index.html'),
         city_west_palm_beach_seo_agency: resolve(__dirname, 'seo-by-city/west-palm-beach-seo-agency/index.html'),
         city_chicago_seo_agency: resolve(__dirname, 'seo-by-city/chicago-seo-agency/index.html'),
         city_seattle_seo_agency: resolve(__dirname, 'seo-by-city/seattle-seo-agency/index.html'),
@@ -127,6 +129,14 @@ export default defineConfig({
         blogPost92: resolve(__dirname, 'blog/llm-visibility/index.html'),
         blogPost93: resolve(__dirname, 'blog/llm-market-share/index.html'),
         blogPost94: resolve(__dirname, 'blog/llm-seo/index.html'),
+        blogPost95: resolve(__dirname, 'blog/about-us-page-examples/index.html'),
+        blogPost96: resolve(__dirname, 'blog/meet-the-team-page-examples/index.html'),
+        blogPost97: resolve(__dirname, 'blog/healthcare-content-marketing/index.html'),
+        blogPost98: resolve(__dirname, 'blog/google-ad-grants/index.html'),
+        blogPost99: resolve(__dirname, 'blog/free-backlink-checker/index.html'),
+        carDealershipsSeo: resolve(__dirname, 'seo-for-car-dealerships/index.html'),
+        hotelsSeo: resolve(__dirname, 'seo-for-hotels/index.html'),
+        nonprofitsSeo: resolve(__dirname, 'seo-for-nonprofits/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),

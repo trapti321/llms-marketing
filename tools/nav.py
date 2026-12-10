@@ -65,6 +65,9 @@ INDUSTRIES = [
     ("/seo-for-educational-institutions/", "Education", "SEO for schools, colleges and universities"),
     ("/seo-for-msps/", "MSPs and IT Companies", "SEO for managed service and IT providers"),
     ("/seo-for-banks/", "Banks and Credit Unions", "SEO for community banks and credit unions"),
+    ("/seo-for-car-dealerships/", "Car Dealerships", "SEO for franchise and independent auto dealers"),
+    ("/seo-for-hotels/", "Hotels and Resorts", "Hotel SEO that wins direct bookings"),
+    ("/seo-for-nonprofits/", "Nonprofits", "SEO for charities and foundations"),
 ]
 LOCATIONS = [
     ("/seo-by-city/", "SEO by City", "Local SEO programs in US cities"),
