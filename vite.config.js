@@ -137,6 +137,8 @@ export default defineConfig({
         carDealershipsSeo: resolve(__dirname, 'seo-for-car-dealerships/index.html'),
         hotelsSeo: resolve(__dirname, 'seo-for-hotels/index.html'),
         nonprofitsSeo: resolve(__dirname, 'seo-for-nonprofits/index.html'),
+        blogPost100: resolve(__dirname, 'blog/seo-content-writing/index.html'),
+        blogPost101: resolve(__dirname, 'blog/off-page-seo/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),
