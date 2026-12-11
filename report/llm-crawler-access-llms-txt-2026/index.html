@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Crawler Blocking &amp; llms.txt Adoption: Top 1,000 Sites</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/">
+  <meta name="description" content="Original study of AI crawler blocking and llms.txt adoption across the top 1,000 websites: 22.4% block GPTBot, 12.0% block OAI-SearchBot, 24.0% serve llms.txt.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/">
+  <meta property="og:title" content="AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)">
+  <meta property="og:description" content="We checked robots.txt and llms.txt on the top 1,000 websites. Which sites block GPTBot, ClaudeBot and PerplexityBot, and who publishes llms.txt. Dataset included.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/reports/llm-crawler-access-llms-txt-2026.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration of a robots.txt file at the center with AI crawler robots around it, some allowed with green checks and some blocked with orange crosses">
+  <meta property="article:published_time" content="2026-12-11">
+  <meta property="article:modified_time" content="2026-12-11">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)">
+  <meta name="twitter:description" content="We checked robots.txt and llms.txt on the top 1,000 websites. Which sites block GPTBot, ClaudeBot and PerplexityBot, and who publishes llms.txt. Dataset included.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/reports/llm-crawler-access-llms-txt-2026.jpg">
+  <meta name="twitter:image:alt" content="Illustration of a robots.txt file at the center with AI crawler robots around it, some allowed with green checks and some blocked with orange crosses">
+  <link rel="preload" as="image" href="/assets/images/reports/llm-crawler-access-llms-txt-2026.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Report",
+      "@id": "https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/#report",
+      "headline": "AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)",
+      "name": "AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)",
+      "alternativeHeadline": "Which websites block GPTBot, ClaudeBot and PerplexityBot, which allow AI search, and who publishes llms.txt",
+      "description": "Original study of AI crawler blocking and llms.txt adoption across the top 1,000 websites: 22.4% block GPTBot, 12.0% block OAI-SearchBot, 24.0% serve llms.txt.",
+      "abstract": "AI companies now run separate crawlers for model training, AI search and user-triggered retrieval, and website owners use robots.txt to decide which ones may access their content. This report presents original data on how the world's most popular websites make that choice. On December 11, 2026, we fetched robots.txt and llms.txt from the top 1,000 domains in the Tranco list (ID 8PNVV) and tested whether each of 15 AI agents, plus Googlebot and bingbot as controls, may fetch the site root. Of the 459 domains that returned a valid robots.txt, 31.6% block at least one AI agent and 68.4% block none. Training crawlers are blocked most often: Bytespider (25.7%), CCBot (24.6%), GPTBot (22.4%) and ClaudeBot (22.2%), against 2.0% for Googlebot. AI search agents are blocked less often, with OAI-SearchBot lowest at 12.0%. Forty-eight sites block GPTBot while allowing OAI-SearchBot, and 81 block Google-Extended but not Googlebot, which indicates a deliberate \"block training, allow search\" policy. A valid llms.txt file is served by 24.0% of sites, concentrated among developer, SaaS and infrastructure brands. We discuss what these results mean for visibility in ChatGPT, Claude, Perplexity, Gemini and Google AI Mode, set out a practical robots.txt policy for brands, and release the site-level dataset under a CC BY 4.0 license.",
+      "reportNumber": "LLMM-RR-2026-02",
+      "genre": "Original research",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-crawler-access-llms-txt-2026.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-crawler-access-llms-txt-2026-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-crawler-access-llms-txt-2026-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/ai-crawler-blocking-by-agent-2026.jpg",
+          "width": 1600,
+          "height": 1100
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/ai-crawler-policy-patterns-llms-txt-2026.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/ai-crawler-blocking-by-rank-tier-2026.jpg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "wordCount": 4354,
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/"
+      },
+      "isPartOf": {
+        "@id": "https://llmsmarketing.com/report/#webpage"
+      },
+      "keywords": [
+        "AI crawler blocking",
+        "llms.txt adoption",
+        "which websites block GPTBot",
+        "robots.txt AI crawlers",
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended",
+        "AI search visibility"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "robots.txt"
+        },
+        {
+          "@type": "Thing",
+          "name": "Web crawler"
+        },
+        {
+          "@type": "Thing",
+          "name": "llms.txt"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative engine optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "ChatGPT search"
+        }
+      ],
+      "isBasedOn": {
+        "@id": "https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/#dataset"
+      },
+      "citation": [
+        "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+        "https://support.apple.com/en-us/119829",
+        "https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/",
+        "https://commoncrawl.org/ccbot",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.google.com/crawling/docs/google-extended",
+        "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+        "https://llmstxt.org/",
+        "https://www.rfc-editor.org/rfc/rfc9309.html",
+        "https://www.ndss-symposium.org/ndss-paper/tranco-a-research-oriented-top-sites-ranking-hardened-against-manipulation/",
+        "https://developers.openai.com/api/docs/bots",
+        "https://docs.perplexity.ai/guides/bots",
+        "https://docs.python.org/3/library/urllib.robotparser.html",
+        "https://tranco-list.eu/list/8PNVV"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "affiliation": {
+          "@id": "https://llmsmarketing.com/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/#dataset",
+      "name": "AI crawler access and llms.txt adoption, Tranco top 1,000 websites (December 2026)",
+      "description": "Site-level dataset for the top 1,000 domains in Tranco list 8PNVV, collected December 11, 2026: Tranco rank, domain, whether a valid robots.txt was returned, whether each of 15 AI agents plus Googlebot and bingbot is blocked from the site root, and whether a valid llms.txt file is served.",
+      "url": "https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/"
+      },
+      "datePublished": "2026-12-11",
+      "temporalCoverage": "2026-12-11",
+      "inLanguage": "en-US",
+      "keywords": [
+        "robots.txt",
+        "AI crawlers",
+        "GPTBot",
+        "llms.txt",
+        "Tranco"
+      ],
+      "variableMeasured": [
+        "rank",
+        "domain",
+        "robots_txt_valid",
+        "blocked_at_root per agent",
+        "llms_txt_valid"
+      ],
+      "isBasedOn": "https://tranco-list.eu/list/8PNVV",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://llmsmarketing.com/assets/data/llm-crawler-access-2026.csv"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://llmsmarketing.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reports",
+          "item": "https://llmsmarketing.com/report/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Crawler Access and llms.txt Adoption 2026",
+          "item": "https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which websites block GPTBot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In our December 2026 crawl, 103 of 459 top-1,000 websites with a valid robots.txt (22.4%) blocked GPTBot at the site root. In the top 100 they include facebook.com, linkedin.com, x.com, amazon.com, pinterest.com, yahoo.com, baidu.com and whatsapp.com. News sites such as nytimes.com, cnn.com, bbc.com and reuters.com block at least 12 of the 15 AI agents we tested."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What percentage of top websites block AI crawlers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "31.6% of the 459 top-1,000 websites with a valid robots.txt block at least one of 15 AI agents at the site root, and 68.4% block none. The most blocked are Bytespider (25.7%), CCBot (24.6%), GPTBot (22.4%) and ClaudeBot (22.2%). Only 2.0% block Googlebot, so AI crawlers are blocked about ten times as often as Google Search."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does blocking GPTBot remove my site from ChatGPT search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. OpenAI documents GPTBot as its training crawler and OAI-SearchBot as the crawler that surfaces sites in ChatGPT search. OpenAI says sites that opt out of OAI-SearchBot will not be shown in ChatGPT search answers. In our data, 48 sites block GPTBot but allow OAI-SearchBot, including linkedin.com, ebay.com, reuters.com and bloomberg.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does blocking Google-Extended affect Google rankings or AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google says Google-Extended does not affect a site's inclusion in Google Search and is not used as a ranking signal. It controls use of content for Gemini training and grounding outside Search. For grounding in AI Overviews and AI Mode, Google points site owners to a Search Console control instead. In our data, 81 sites block Google-Extended but not Googlebot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many websites have an llms.txt file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In our December 2026 crawl, 110 of 459 top-1,000 websites with a valid robots.txt (24.0%) served a valid llms.txt file, and 103 started with the Markdown H1 the specification requires. The median file was 12.8 KB. Adopters skew toward developer, SaaS and infrastructure brands such as cloudflare.com, github.com, stripe.com, shopify.com and nvidia.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is robots.txt enough to stop AI crawlers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. RFC 9309 states that robots.txt rules are not a form of access authorization, and user-triggered agents may not follow them: OpenAI says robots.txt may not apply to ChatGPT-User, and Perplexity says Perplexity-User generally ignores it. Brands that need firm control should also use CDN or WAF rules, such as Cloudflare's AI crawler access policies."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-services"><div class="nav-dropdown-inner"><a href="/services/seo/" class="nav-dd-link"><strong>SEO Services</strong><span>Full SEO program for Google and AI answers</span></a><a href="/services/local-seo/" class="nav-dd-link"><strong>Local SEO</strong><span>Win the map pack and local AI answers</span></a><a href="/services/seo-audit/" class="nav-dd-link"><strong>SEO Audit</strong><span>A prioritized fix list for Google and AI</span></a><a href="/services/technical-seo/" class="nav-dd-link"><strong>Technical SEO</strong><span>Crawling, indexing, speed and schema fixed</span></a><a href="/services/link-building/" class="nav-dd-link"><strong>Link Building</strong><span>White-hat links, digital PR and mentions</span></a><a href="/services/enterprise-seo/" class="nav-dd-link"><strong>Enterprise SEO</strong><span>SEO for large sites and many teams</span></a><a href="/services/national-seo/" class="nav-dd-link"><strong>National SEO</strong><span>Rank across the US, not just one city</span></a><a href="/services/youtube-seo/" class="nav-dd-link"><strong>YouTube SEO</strong><span>Videos found on YouTube, Google and AI</span></a><a href="/services/fractional-cmo/" class="nav-dd-link"><strong>Fractional CMO</strong><span>Senior marketing leadership, part time</span></a><a href="/services/content-marketing/" class="nav-dd-link"><strong>Content Marketing</strong><span>Content that ranks on Google and gets cited by AI</span></a><a href="/services/social-media-marketing/" class="nav-dd-link"><strong>Social Media Marketing</strong><span>Organic and paid social, tied to search</span></a><a href="/services/white-label-seo/" class="nav-dd-link"><strong>White Label SEO</strong><span>Resell SEO and AI search under your brand</span></a><a href="/services/b2b-seo/" class="nav-dd-link"><strong>B2B SEO</strong><span>SEO and AI shortlists for SaaS and services</span></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link"><strong>Conversion Rate Optimization</strong><span>CRO testing that turns traffic into leads</span></a><a href="/services/saas-seo/" class="nav-dd-link"><strong>SaaS SEO</strong><span>Organic and AI search growth for software</span></a><a href="/services/international-seo/" class="nav-dd-link"><strong>International SEO</strong><span>Multilingual SEO and hreflang done right</span></a><a href="/services/seo-consulting/" class="nav-dd-link"><strong>SEO Consulting</strong><span>Senior SEO and AI search advice, hands-on</span></a><a href="/services/shopify-seo/" class="nav-dd-link"><strong>Shopify SEO</strong><span>SEO and AI shopping visibility for Shopify</span></a><a href="/services/answer-engine-optimization/" class="nav-dd-link"><strong>Answer Engine Optimization</strong><span>AEO: be the answer in Google and ChatGPT</span></a><a href="/services/lead-generation/" class="nav-dd-link"><strong>Lead Generation</strong><span>Inbound leads from search, ads and AI</span></a><a href="/services/inbound-marketing/" class="nav-dd-link"><strong>Inbound Marketing</strong><span>Content, SEO and nurture that bring buyers to you</span></a><a href="/services/account-based-marketing/" class="nav-dd-link"><strong>Account-Based Marketing</strong><span>ABM for B2B teams selling to named accounts</span></a><a href="/services/ppc-management/" class="nav-dd-link"><strong>PPC Management</strong><span>Paid search and social across every platform</span></a><a href="/services/geofencing-marketing/" class="nav-dd-link"><strong>Geofencing Marketing</strong><span>Location-based mobile ads, privacy first</span></a><a href="/services/ctv-advertising/" class="nav-dd-link"><strong>CTV Advertising</strong><span>Streaming TV ads for local and national brands</span></a><a href="/services/copywriting/" class="nav-dd-link"><strong>Copywriting</strong><span>Website, ad and email copy that converts</span></a><a href="/services/landing-page-design/" class="nav-dd-link"><strong>Landing Page Design</strong><span>Fast, focused pages built to convert</span></a><a href="/services/digital-pr/" class="nav-dd-link"><strong>Digital PR</strong><span>Earned links and mentions AI engines cite</span></a><a href="/services/content-creation/" class="nav-dd-link"><strong>Content Creation</strong><span>Video, photo and social content produced for you</span></a><a href="/services/programmatic-advertising/" class="nav-dd-link"><strong>Programmatic Advertising</strong><span>Display, video and CTV bought by audience</span></a><a href="/services/ai-search-visibility/" class="nav-dd-link"><strong>AI Search Visibility</strong><span>Get mentioned and cited in AI answers</span></a><a href="/services/ai-seo/" class="nav-dd-link"><strong>AI SEO &amp; Content</strong><span>Rank on Google and get quoted by AI</span></a><a href="/services/ai-lead-agents/" class="nav-dd-link"><strong>AI Lead Agents</strong><span>Answer and qualify inquiries 24/7</span></a><a href="/services/marketing-automation/" class="nav-dd-link"><strong>Marketing Automation</strong><span>Forms, CRM and follow-up connected</span></a><a href="/services/email-marketing/" class="nav-dd-link"><strong>Email Marketing</strong><span>Sequences that turn leads into calls</span></a><a href="/services/google-ads-management/" class="nav-dd-link"><strong>Google Ads Management</strong><span>PPC judged on cost per lead</span></a><a href="/services/ecommerce-seo/" class="nav-dd-link"><strong>Ecommerce SEO</strong><span>Category, product and feed SEO for stores</span></a><a href="/services/franchise-seo/" class="nav-dd-link"><strong>Franchise SEO</strong><span>SEO for franchise brands and every location</span></a><a href="/services/online-reputation-management/" class="nav-dd-link"><strong>Reputation Management</strong><span>Honest review, search and AI answer work</span></a><a href="/our-services/" class="nav-dd-all">All services →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--wide" id="dd-industries"><div class="nav-dropdown-inner"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link"><strong>Healthcare</strong><span>SEO for medical practices, clinics and hospitals</span></a><a href="/personal-injury-seo/" class="nav-dd-link"><strong>Personal Injury Law Firms</strong><span>SEO and AI visibility for injury lawyers</span></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link"><strong>Dental Practices</strong><span>Dental SEO for Cypress, TX practices</span></a><a href="/seo-for-investment-firms/" class="nav-dd-link"><strong>Investment Firms</strong><span>SEO for RIAs, funds and real estate firms</span></a><a href="/seo-for-electricians/" class="nav-dd-link"><strong>Electricians</strong><span>SEO for electrical contractors</span></a><a href="/seo-for-orthodontists/" class="nav-dd-link"><strong>Orthodontists</strong><span>SEO for orthodontic practices</span></a><a href="/seo-for-hvac/" class="nav-dd-link"><strong>HVAC Companies</strong><span>SEO for heating and cooling contractors</span></a><a href="/seo-for-real-estate/" class="nav-dd-link"><strong>Real Estate</strong><span>SEO for realtors, teams and brokerages</span></a><a href="/seo-for-roofers/" class="nav-dd-link"><strong>Roofing Contractors</strong><span>SEO for roofing contractors</span></a><a href="/seo-for-contractors/" class="nav-dd-link"><strong>Contractors</strong><span>SEO for remodelers, pool builders and GCs</span></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link"><strong>Plastic Surgeons</strong><span>SEO for plastic surgeons and med spas</span></a><a href="/seo-for-restaurants/" class="nav-dd-link"><strong>Restaurants</strong><span>SEO for restaurants, groups and ghost kitchens</span></a><a href="/seo-for-veterinarians/" class="nav-dd-link"><strong>Veterinarians</strong><span>SEO for vet clinics and animal hospitals</span></a><a href="/seo-for-manufacturers/" class="nav-dd-link"><strong>Manufacturers</strong><span>SEO for manufacturers and industrial suppliers</span></a><a href="/seo-for-educational-institutions/" class="nav-dd-link"><strong>Education</strong><span>SEO for schools, colleges and universities</span></a><a href="/seo-for-msps/" class="nav-dd-link"><strong>MSPs and IT Companies</strong><span>SEO for managed service and IT providers</span></a><a href="/seo-for-banks/" class="nav-dd-link"><strong>Banks and Credit Unions</strong><span>SEO for community banks and credit unions</span></a><a href="/seo-for-car-dealerships/" class="nav-dd-link"><strong>Car Dealerships</strong><span>SEO for franchise and independent auto dealers</span></a><a href="/seo-for-hotels/" class="nav-dd-link"><strong>Hotels and Resorts</strong><span>Hotel SEO that wins direct bookings</span></a><a href="/seo-for-nonprofits/" class="nav-dd-link"><strong>Nonprofits</strong><span>SEO for charities and foundations</span></a><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link"><strong>SEO by City</strong><span>Local SEO programs in US cities</span></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link"><strong>Seattle, WA</strong><span>Local SEO for Seattle and the Eastside</span></a><a href="/seo-company-cypress-tx/" class="nav-dd-link"><strong>Cypress, TX</strong><span>Local SEO for Cypress businesses</span></a><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Blog</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Blog menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="post-detail-container report-page">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/report/">Reports</a> <span aria-hidden="true">/</span> <span aria-current="page">AI Crawler Access and llms.txt Adoption 2026</span></nav>
+      <span class="report-type">Original research · No. 02</span>
+      <h1>AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)</h1>
+      <p class="report-subtitle">Which websites block GPTBot, ClaudeBot and PerplexityBot, which allow AI search, and who publishes llms.txt</p>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-11">December 11, 2026</time></span> <span class="pd-item"><b>Last update:</b> <time datetime="2026-12-11">December 11, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">19 min read</span>
+      </div>
+      <p class="report-affil">LLM's Marketing, New York, NY, United States · Correspondence: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+      <dl class="report-info">
+        <div><dt>Report type</dt><dd>Original research</dd></div>
+        <div><dt>Sample</dt><dd>Tranco top 1,000 domains</dd></div>
+        <div><dt>Data collected</dt><dd>December 11, 2026</dd></div>
+        <div><dt>Report no.</dt><dd>LLMM-RR-2026-02</dd></div>
+      </dl>
+      <div class="report-actions">
+        <a href="#cite-this-report" class="btn btn-secondary">Cite this report</a>
+        <button type="button" class="btn btn-secondary report-print">Download PDF</button>
+        <a href="#references" class="btn btn-secondary">References (14)</a>
+        <a href="/assets/data/llm-crawler-access-2026.csv" class="btn btn-secondary" download>Download dataset (CSV)</a>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-crawler-access-llms-txt-2026%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-crawler-access-llms-txt-2026%2F&amp;text=AI%20Crawler%20Access%20and%20llms.txt%20Adoption%20Across%20the%20Top%201%2C000%20Websites%20(2026)" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-crawler-access-llms-txt-2026%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=AI%20Crawler%20Access%20and%20llms.txt%20Adoption%20Across%20the%20Top%201%2C000%20Websites%20(2026)&amp;body=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-crawler-access-llms-txt-2026%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture>
+          <source srcset="/assets/images/reports/llm-crawler-access-llms-txt-2026.webp" type="image/webp">
+          <img src="/assets/images/reports/llm-crawler-access-llms-txt-2026.jpg" alt="Illustration of a robots.txt file at the center with AI crawler robots around it, some allowed with green checks and some blocked with orange crosses" width="1600" height="900" fetchpriority="high" decoding="async" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border);">
+        </picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Contents</summary>
+          <ol class="toc-plain">
+          <li><a href="#introduction">1. Introduction</a></li>
+          <li><a href="#background">2. Background</a></li>
+          <li><a href="#methodology">3. Methodology</a></li>
+          <li><a href="#findings">4. Findings</a></li>
+          <li><a href="#discussion">5. Discussion</a></li>
+          <li><a href="#recommendations">6. Recommendations for brands</a></li>
+          <li><a href="#limitations">7. Limitations</a></li>
+          <li><a href="#conclusion">8. Conclusion</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#declarations">Declarations</a></li>
+          <li><a href="#references">References</a></li>
+          <li><a href="#cite-this-report">Cite this report</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free review and more research">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free AI crawler check</span>
+            <p class="rail-title">Is your robots.txt hiding you from AI search?</p>
+            <p class="rail-text">We will check which AI crawlers your robots.txt and CDN allow, and whether that matches your visibility goals.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-report" class="rail-link">Or get a written review <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Related reading</p>
+            <ul class="rail-list">
+            <li><a href="/report/">All reports, trends and insights</a></li>
+            <li><a href="/blog/llm-seo/">LLM SEO: How to Optimize for AI Answers</a></li>
+            <li><a href="/blog/llm-visibility/">LLM Visibility: How to Measure and Improve It</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <p class="define-answer"><strong>Short answer:</strong> In our December 2026 crawl of the top 1,000 websites (459 with a valid robots.txt), 31.6% block at least one AI crawler at the site root. GPTBot is blocked by 22.4%, but OpenAI's search crawler OAI-SearchBot by only 12.0%. Googlebot is blocked by 2.0%. And 24.0% of sites serve a valid llms.txt file.</p>
+
+      <section class="report-abstract" aria-labelledby="abstract">
+        <h2 id="abstract">Abstract</h2>
+        <p>AI companies now run separate crawlers for model training, AI search and user-triggered retrieval, and website owners use robots.txt to decide which ones may access their content. This report presents original data on how the world's most popular websites make that choice. On December 11, 2026, we fetched robots.txt and llms.txt from the top 1,000 domains in the Tranco list (ID 8PNVV) and tested whether each of 15 AI agents, plus Googlebot and bingbot as controls, may fetch the site root. Of the 459 domains that returned a valid robots.txt, 31.6% block at least one AI agent and 68.4% block none. Training crawlers are blocked most often: Bytespider (25.7%), CCBot (24.6%), GPTBot (22.4%) and ClaudeBot (22.2%), against 2.0% for Googlebot. AI search agents are blocked less often, with OAI-SearchBot lowest at 12.0%. Forty-eight sites block GPTBot while allowing OAI-SearchBot, and 81 block Google-Extended but not Googlebot, which indicates a deliberate "block training, allow search" policy. A valid llms.txt file is served by 24.0% of sites, concentrated among developer, SaaS and infrastructure brands. We discuss what these results mean for visibility in ChatGPT, Claude, Perplexity, Gemini and Google AI Mode, set out a practical robots.txt policy for brands, and release the site-level dataset under a CC BY 4.0 license.</p>
+      </section>
+
+      <div class="report-keywords">
+        <span class="report-keywords-label">Keywords</span>
+        <ul>
+          <li>AI crawler blocking</li>
+          <li>llms.txt adoption</li>
+          <li>robots.txt</li>
+          <li>GPTBot</li>
+          <li>OAI-SearchBot</li>
+          <li>Google-Extended</li>
+          <li>AI search visibility</li>
+        </ul>
+      </div>
+
+      <section class="report-highlights" aria-labelledby="key-findings">
+        <h2 id="key-findings">Key findings</h2>
+        <ol>
+          <li><strong>Most top sites block nothing:</strong> 314 of 459 sites (68.4%) block none of the 15 AI agents we tested; 145 (31.6%) block at least one, and 28 block all 15.</li>
+          <li><strong>Training crawlers are blocked most:</strong> Bytespider (25.7%), CCBot (24.6%), GPTBot (22.4%) and ClaudeBot (22.2%) top the list, against 2.0% for Googlebot and 2.4% for bingbot.</li>
+          <li><strong>Search agents are blocked less:</strong> OAI-SearchBot (12.0%), ChatGPT-User (13.3%), Claude-SearchBot (13.9%) and PerplexityBot (17.9%) are blocked less often than training crawlers.</li>
+          <li><strong>"Block training, allow search" is a real pattern:</strong> 48 sites block GPTBot but allow OAI-SearchBot, including linkedin.com, ebay.com, reuters.com and bloomberg.com. 81 block Google-Extended but not Googlebot.</li>
+          <li><strong>llms.txt is more common than expected:</strong> 110 sites (24.0%) serve a valid llms.txt, skewed toward developer, SaaS and infrastructure brands. Only 6 of them also block GPTBot.</li>
+          <li><strong>Popularity barely matters:</strong> GPTBot blocking ranges from 20.5% to 25.5% across rank tiers.</li>
+        </ol>
+      </section>
+
+      <h2 id="introduction">1. Introduction</h2>
+
+      <p>AI crawler blocking has become one of the most consequential and least understood technical SEO decisions a brand makes. A single line in robots.txt can decide whether a page is used to train a model, whether it can be retrieved when someone asks ChatGPT or Perplexity a question, and whether it can be cited in an AI answer. Many sites added AI crawler rules in a hurry, often by copying a list of bot names, without separating the crawlers that train models from the agents that power AI search.</p>
+
+      <p>At the same time, a new file has appeared next to robots.txt. The llms.txt proposal suggests a Markdown file that gives language models a curated map of a site (<a href="#ref-8">Howard, 2024</a>). Vendors and SEO commentators disagree about whether it matters, and very little public data shows who actually publishes one.</p>
+
+      <p>This report presents original data on both questions. It addresses three research questions:</p>
+      <ul>
+        <li><strong>RQ1.</strong> Which AI crawlers do the world's most popular websites block in robots.txt, and how often?</li>
+        <li><strong>RQ2.</strong> Do sites distinguish between AI training crawlers and AI search or user-triggered agents?</li>
+        <li><strong>RQ3.</strong> How widely is llms.txt adopted, and by what kinds of sites?</li>
+      </ul>
+
+      <p>It is the second report in our <a href="/report/">reports, trends and insights hub</a>, after <a href="/report/state-of-ai-search-llm-marketing-2026/">The State of AI Search and LLM Marketing 2026</a>. Where that report reviewed published evidence, this one is built entirely on data we collected ourselves, and the full dataset is available to download.</p>
+
+      <h2 id="background">2. Background</h2>
+
+      <h3 id="robots-txt-rfc-9309">2.1 robots.txt and RFC 9309</h3>
+
+      <p>robots.txt is a plain text file at the root of a host that tells crawlers which paths they may fetch. After nearly three decades as an informal convention, it was standardized by the IETF in September 2022 as RFC 9309, the Robots Exclusion Protocol (<a href="#ref-9">Koster et al., 2022</a>). Rules are grouped by user-agent; a crawler follows the group that matches its product token, or the wildcard group (<code>User-agent: *</code>) if none matches. The RFC is explicit that "these rules are not a form of access authorization": robots.txt is a request that well-behaved crawlers honor, not a security control. It also says crawlers should not use a cached copy for more than 24 hours, and that a robots.txt returning a 4xx status means crawlers may access any resource on the site.</p>
+
+      <h3 id="ai-crawler-types">2.2 Three kinds of AI crawler</h3>
+
+      <p>AI companies now operate several distinct agents, and their own documentation describes very different purposes for each. We group them into three types.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 1. AI agents in this study, grouped by documented purpose</caption>
+          <thead>
+            <tr><th scope="col">Type</th><th scope="col">Agent (operator)</th><th scope="col">What the operator says it does</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Training</th><td>GPTBot (OpenAI)</td><td>Collects content that may be used to train foundation models; disallowing it "indicates a site's content should not be used in training" (<a href="#ref-11">OpenAI, n.d.</a>).</td></tr>
+            <tr><th scope="row">Training</th><td>ClaudeBot, anthropic-ai (Anthropic)</td><td>ClaudeBot collects content for model training; blocking it excludes a site's future materials from training datasets (<a href="#ref-1">Anthropic, n.d.</a>). anthropic-ai is an older token that some sites still list.</td></tr>
+            <tr><th scope="row">Training (control token)</th><td>Google-Extended (Google)</td><td>Controls use of Google-crawled content for training Gemini models and for grounding outside Search; it "doesn't impact a site's inclusion in Google Search nor is it used as a ranking signal" (<a href="#ref-6">Google, n.d.-b</a>).</td></tr>
+            <tr><th scope="row">Training (control token)</th><td>Applebot-Extended (Apple)</td><td>Opts content out of training Apple's foundation models. It "does not crawl webpages" and is not considered in Search ranking (<a href="#ref-2">Apple, n.d.</a>).</td></tr>
+            <tr><th scope="row">Training</th><td>CCBot (Common Crawl), Bytespider (ByteDance), meta-externalagent (Meta)</td><td>Bulk crawlers whose data feeds open datasets or model development. Common Crawl documents robots.txt as the way to block CCBot (<a href="#ref-4">Common Crawl, n.d.</a>).</td></tr>
+            <tr><th scope="row">AI search</th><td>OAI-SearchBot (OpenAI)</td><td>Surfaces websites in ChatGPT search; sites that opt out "will not be shown in ChatGPT search answers" (<a href="#ref-11">OpenAI, n.d.</a>).</td></tr>
+            <tr><th scope="row">AI search</th><td>Claude-SearchBot (Anthropic)</td><td>Indexes content to improve search results; blocking it may reduce visibility in Claude's search answers (<a href="#ref-1">Anthropic, n.d.</a>).</td></tr>
+            <tr><th scope="row">AI search</th><td>PerplexityBot (Perplexity)</td><td>Surfaces sites in Perplexity search results and "is not used to crawl content for AI foundation models" (<a href="#ref-12">Perplexity, n.d.</a>).</td></tr>
+            <tr><th scope="row">User-triggered</th><td>ChatGPT-User, Claude-User, Perplexity-User</td><td>Fetch a page when a person asks a question. OpenAI says robots.txt rules "may not apply" to ChatGPT-User; Perplexity says Perplexity-User "generally ignores robots.txt rules" (<a href="#ref-11">OpenAI, n.d.</a>; <a href="#ref-12">Perplexity, n.d.</a>).</td></tr>
+            <tr><th scope="row">Other</th><td>Amazonbot (Amazon)</td><td>Amazon's crawler; we include it for completeness but do not classify it.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>The distinction matters for marketers. Blocking a training crawler is a decision about whether your content helps build future models. Blocking a search agent is a decision about whether you can be found and cited in AI answers today. For the wider strategy behind that trade-off, see our guide to <a href="/blog/llm-seo/">LLM SEO</a>.</p>
+
+      <h3 id="llms-txt-proposal">2.3 The llms.txt proposal</h3>
+
+      <p>llms.txt was proposed by Jeremy Howard on September 3, 2024 as "a proposal to standardise on using an <code>/llms.txt</code> file to provide information to help agents use a website" (<a href="#ref-8">Howard, 2024</a>). The file is written in Markdown, and the only required element is an H1 with the name of the site or project; a summary blockquote and sections of links are optional. Unlike robots.txt, it is not an IETF standard and grants or denies nothing. Google has said that Google Search ignores llms.txt files and that creating one "will neither harm nor help your site's visibility or rankings in Google Search" (<a href="#ref-5">Google, n.d.-a</a>).</p>
+
+      <h2 id="methodology">3. Methodology</h2>
+
+      <h3 id="sample">3.1 Sample</h3>
+
+      <p>We used the Tranco list, a research-oriented ranking of popular domains designed to be harder to manipulate than single-source lists (<a href="#ref-10">Le Pochat et al., 2019</a>). Specifically, we used list ID 8PNVV, which combines the CrUX, Farsight, Majestic, Radar and Umbrella rankings for November 11 to December 10, 2026 (<a href="#ref-14">Tranco, 2026</a>), downloaded on December 11, 2026, and took the top 1,000 domains.</p>
+
+      <h3 id="data-collection">3.2 Data collection</h3>
+
+      <p>On December 11, 2026, from a U.S. connection, we requested <code>https://&lt;domain&gt;/robots.txt</code> for each domain, falling back to the <code>www.</code> host if the first request failed. Each request used a 12-second timeout and a generic research user agent, in a single pass. For every site with a valid robots.txt, we then requested <code>/llms.txt</code> from the same host.</p>
+
+      <h3 id="parsing-and-definitions">3.3 Parsing and definitions</h3>
+
+      <ul>
+        <li><strong>Valid robots.txt:</strong> HTTP 200, not an HTML page, and containing at least one user-agent, disallow or sitemap line.</li>
+        <li><strong>Blocked:</strong> the agent may not fetch the site root (<code>/</code>) according to Python's standard <code>urllib.robotparser</code> module (<a href="#ref-13">Python Software Foundation, n.d.</a>).</li>
+        <li><strong>Named:</strong> robots.txt contains an explicit <code>User-agent</code> line for that bot.</li>
+        <li><strong>Default-deny:</strong> the agent is blocked only because a wildcard group disallows everything, not because the site named it.</li>
+        <li><strong>Valid llms.txt:</strong> HTTP 200, not HTML, and longer than 20 bytes. The stricter test requires the file to start with a Markdown <code># </code> H1, as the llmstxt.org specification requires.</li>
+        <li><strong>Training crawler:</strong> GPTBot, ClaudeBot, anthropic-ai, Google-Extended, Applebot-Extended, CCBot, Bytespider or meta-externalagent. <strong>Search or user-retrieval agent:</strong> OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot or Perplexity-User.</li>
+      </ul>
+
+      <p>Googlebot and bingbot were tested as controls, to show how often the same sites block traditional search engines.</p>
+
+      <h3 id="response-rates">3.4 Response rates and evidence grade</h3>
+
+      <p>459 of the 1,000 domains returned a valid robots.txt. Of the other 541, 342 failed at the network or DNS level (mostly CDN, API and infrastructure hostnames that appear in Tranco but host no website), 68 returned HTTP 403, 50 returned HTTP 404, and the rest returned other statuses or content that was not a robots.txt file. <strong>All percentages in this report use n = 459.</strong> Using the evidence grades from our first report, this is Grade A evidence: first-party measurement with a published method and an open dataset.</p>
+
+      <h2 id="findings">4. Findings</h2>
+
+      <h3 id="blocking-by-agent">4.1 Which AI crawlers are blocked most?</h3>
+
+      <p>Training crawlers are blocked far more often than search agents, and AI crawlers of any kind are blocked about ten times as often as Googlebot. Bytespider is the most blocked agent at 25.7%, followed by CCBot (24.6%), GPTBot (22.4%) and ClaudeBot (22.2%). The least blocked AI agent is OAI-SearchBot, the crawler behind ChatGPT search, at 12.0%. By contrast, only 2.0% of the same sites block Googlebot and 2.4% block bingbot.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/reports/ai-crawler-blocking-by-agent-2026.webp" type="image/webp">
+          <img src="/assets/images/reports/ai-crawler-blocking-by-agent-2026.jpg" alt="Horizontal bar chart of the share of 459 top-1,000 websites that block each crawler at the site root: Bytespider 25.7%, CCBot 24.6%, GPTBot 22.4%, ClaudeBot 22.2%, meta-externalagent 20.9%, Google-Extended 19.6%, PerplexityBot 17.9%, Applebot-Extended 17.9%, anthropic-ai 17.4%, Amazonbot 17.0%, Perplexity-User 15.3%, Claude-SearchBot 13.9%, Claude-User 13.9%, ChatGPT-User 13.3%, OAI-SearchBot 12.0%, with controls Googlebot 2.0% and bingbot 2.4%" width="1600" height="1100" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Figure 1. Share of sites blocking each agent at the site root (n = 459). Orange bars are training crawlers or control tokens, green bars are search or user-triggered agents. Data in Table 2.</figcaption>
+      </figure>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 2. Sites blocking each agent at the site root (n = 459)</caption>
+          <thead>
+            <tr><th scope="col">Agent</th><th scope="col">Operator</th><th scope="col">Type</th><th scope="col">Sites blocking</th><th scope="col">Share</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Bytespider</th><td>ByteDance</td><td>Training</td><td>118</td><td>25.7%</td></tr>
+            <tr><th scope="row">CCBot</th><td>Common Crawl</td><td>Training</td><td>113</td><td>24.6%</td></tr>
+            <tr><th scope="row">GPTBot</th><td>OpenAI</td><td>Training</td><td>103</td><td>22.4%</td></tr>
+            <tr><th scope="row">ClaudeBot</th><td>Anthropic</td><td>Training</td><td>102</td><td>22.2%</td></tr>
+            <tr><th scope="row">meta-externalagent</th><td>Meta</td><td>Training</td><td>96</td><td>20.9%</td></tr>
+            <tr><th scope="row">Google-Extended</th><td>Google</td><td>Training (control token)</td><td>90</td><td>19.6%</td></tr>
+            <tr><th scope="row">PerplexityBot</th><td>Perplexity</td><td>AI search</td><td>82</td><td>17.9%</td></tr>
+            <tr><th scope="row">Applebot-Extended</th><td>Apple</td><td>Training (control token)</td><td>82</td><td>17.9%</td></tr>
+            <tr><th scope="row">anthropic-ai</th><td>Anthropic</td><td>Training (legacy token)</td><td>80</td><td>17.4%</td></tr>
+            <tr><th scope="row">Amazonbot</th><td>Amazon</td><td>Other</td><td>78</td><td>17.0%</td></tr>
+            <tr><th scope="row">Perplexity-User</th><td>Perplexity</td><td>User-triggered</td><td>70</td><td>15.3%</td></tr>
+            <tr><th scope="row">Claude-SearchBot</th><td>Anthropic</td><td>AI search</td><td>64</td><td>13.9%</td></tr>
+            <tr><th scope="row">Claude-User</th><td>Anthropic</td><td>User-triggered</td><td>64</td><td>13.9%</td></tr>
+            <tr><th scope="row">ChatGPT-User</th><td>OpenAI</td><td>User-triggered</td><td>61</td><td>13.3%</td></tr>
+            <tr><th scope="row">OAI-SearchBot</th><td>OpenAI</td><td>AI search</td><td>55</td><td>12.0%</td></tr>
+            <tr><th scope="row">bingbot (control)</th><td>Microsoft</td><td>Search engine</td><td>11</td><td>2.4%</td></tr>
+            <tr><th scope="row">Googlebot (control)</th><td>Google</td><td>Search engine</td><td>9</td><td>2.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="which-websites-block-gptbot">4.2 Which websites block GPTBot?</h3>
+
+      <p>103 of 459 top sites (22.4%) block GPTBot. Among the top 100 domains, the sites that block it include facebook.com, linkedin.com, x.com, amazon.com, pinterest.com, yahoo.com, baidu.com and whatsapp.com. Several large publishers and platforms go much further: reddit.com, cnn.com, nytimes.com, bbc.com, reuters.com, imdb.com, msn.com and cnbc.com each block at least 12 of the 15 AI agents we tested.</p>
+
+      <p>Most of these blocks are deliberate. Of the 103 sites that block GPTBot, 83 name it explicitly and 20 block it only through a wildcard rule that denies every crawler. The same split holds for other major agents.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 3. Named blocks versus default-deny blocks for selected agents</caption>
+          <thead>
+            <tr><th scope="col">Agent</th><th scope="col">Sites blocking</th><th scope="col">Named explicitly</th><th scope="col">Default-deny (wildcard)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">GPTBot</th><td>103</td><td>83</td><td>20</td></tr>
+            <tr><th scope="row">ClaudeBot</th><td>102</td><td>80</td><td>22</td></tr>
+            <tr><th scope="row">Google-Extended</th><td>90</td><td>71</td><td>19</td></tr>
+            <tr><th scope="row">PerplexityBot</th><td>82</td><td>62</td><td>20</td></tr>
+            <tr><th scope="row">OAI-SearchBot</th><td>55</td><td>35</td><td>20</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>The OAI-SearchBot row is telling. More than a third of its blocks (20 of 55) come from blanket wildcard rules rather than a choice about ChatGPT search, which suggests that few sites set out to leave ChatGPT search specifically.</p>
+
+      <h3 id="training-vs-search">4.3 Do sites treat training and search differently?</h3>
+
+      <p>Yes. 142 sites (30.9%) block at least one training crawler, but only 93 (20.3%) block at least one search or user-retrieval agent. The clearest evidence is the pair of OpenAI crawlers: 48 sites block GPTBot while allowing OAI-SearchBot. That is nearly half (46.6%) of all GPTBot blockers. Examples include linkedin.com, yahoo.com, ebay.com, medium.com, canva.com, nature.com, reuters.com, espn.com, bloomberg.com and aliexpress.com. In practice, these sites opt out of model training while staying eligible to appear in ChatGPT search answers.</p>
+
+      <p>The same pattern appears with Google. 81 sites block Google-Extended but not Googlebot, which keeps them in Google Search while opting out of Gemini training and grounding outside Search.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/reports/ai-crawler-policy-patterns-llms-txt-2026.webp" type="image/webp">
+          <img src="/assets/images/reports/ai-crawler-policy-patterns-llms-txt-2026.jpg" alt="Horizontal bar chart of robots.txt policy patterns among 459 top-1,000 websites: 68.4% block none of 15 AI agents, 30.9% block at least one training crawler, 20.3% block at least one search or user agent, 17.6% block Google-Extended but allow Googlebot, 10.5% block GPTBot but allow OAI-SearchBot, 6.1% block all 15 AI agents, and 24.0% serve a valid llms.txt file" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Figure 2. Robots.txt policy patterns and llms.txt adoption (n = 459). Categories overlap. Data in Table 4.</figcaption>
+      </figure>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 4. Policy patterns and llms.txt adoption (n = 459)</caption>
+          <thead>
+            <tr><th scope="col">Pattern</th><th scope="col">Sites</th><th scope="col">Share</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Block none of the 15 AI agents</th><td>314</td><td>68.4%</td></tr>
+            <tr><th scope="row">Block at least one of the 15 AI agents</th><td>145</td><td>31.6%</td></tr>
+            <tr><th scope="row">Block at least one training crawler</th><td>142</td><td>30.9%</td></tr>
+            <tr><th scope="row">Block at least one search or user-retrieval agent</th><td>93</td><td>20.3%</td></tr>
+            <tr><th scope="row">Block Google-Extended but not Googlebot</th><td>81</td><td>17.6%</td></tr>
+            <tr><th scope="row">Block GPTBot but allow OAI-SearchBot</th><td>48</td><td>10.5%</td></tr>
+            <tr><th scope="row">Block all 15 AI agents</th><td>28</td><td>6.1%</td></tr>
+            <tr><th scope="row">Serve a valid llms.txt</th><td>110</td><td>24.0%</td></tr>
+            <tr><th scope="row">Serve an llms.txt that starts with a Markdown H1</th><td>103</td><td>22.4%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="rank-tiers">4.4 Does site popularity change the picture?</h3>
+
+      <p>Only slightly. The top 100 domains are a little more likely to block GPTBot (25.5%) and any AI agent (35.3%), but the differences between tiers are small, and the top 100 tier contains only 51 sites with a valid robots.txt. llms.txt adoption is lowest in the top 100 (19.6%) and highest in ranks 101 to 250 (27.9%).</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/reports/ai-crawler-blocking-by-rank-tier-2026.webp" type="image/webp">
+          <img src="/assets/images/reports/ai-crawler-blocking-by-rank-tier-2026.jpg" alt="Grouped bar chart by Tranco rank tier: ranks 1 to 100 (51 sites) 25.5% block GPTBot, 35.3% block any AI agent, 19.6% serve llms.txt; ranks 101 to 250 (61 sites) 23.0%, 32.8%, 27.9%; ranks 251 to 500 (117 sites) 20.5%, 29.9%, 24.8%; ranks 501 to 1,000 (230 sites) 22.6%, 31.3%, 23.5%" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Figure 3. AI crawler blocking and llms.txt adoption by Tranco rank tier. Data in Table 5.</figcaption>
+      </figure>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 5. Results by Tranco rank tier</caption>
+          <thead>
+            <tr><th scope="col">Rank tier</th><th scope="col">Valid robots.txt</th><th scope="col">Block GPTBot</th><th scope="col">Block any AI agent</th><th scope="col">Valid llms.txt</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1 to 100</th><td>51</td><td>13 (25.5%)</td><td>18 (35.3%)</td><td>10 (19.6%)</td></tr>
+            <tr><th scope="row">101 to 250</th><td>61</td><td>14 (23.0%)</td><td>20 (32.8%)</td><td>17 (27.9%)</td></tr>
+            <tr><th scope="row">251 to 500</th><td>117</td><td>24 (20.5%)</td><td>35 (29.9%)</td><td>29 (24.8%)</td></tr>
+            <tr><th scope="row">501 to 1,000</th><td>230</td><td>52 (22.6%)</td><td>72 (31.3%)</td><td>54 (23.5%)</td></tr>
+            <tr><th scope="row">All tiers</th><td>459</td><td>103 (22.4%)</td><td>145 (31.6%)</td><td>110 (24.0%)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="llms-txt-adoption">4.5 How many websites have an llms.txt file?</h3>
+
+      <p>110 of 459 sites (24.0%) serve a valid llms.txt, and 103 (22.4%) follow the specification's required Markdown H1. The median file is 12.8 KB. Adopters skew heavily toward developer, SaaS and infrastructure brands, including cloudflare.com, github.com, adobe.com, wordpress.org, intuit.com, samsung.com, dropbox.com, shopify.com, paypal.com, stripe.com, cisco.com, hubspot.com, zendesk.com, salesforce.com, slack.com, okta.com and nvidia.com. These are companies whose documentation is heavily used by coding assistants, which is the use case the proposal was written for.</p>
+
+      <p>The two groups barely overlap. Only 6 llms.txt publishers also block GPTBot. Publishing an llms.txt is, in effect, a signal of openness to AI systems, while blocking is concentrated among news publishers and social platforms.</p>
+
+      <h2 id="discussion">5. Discussion</h2>
+
+      <h3 id="what-it-means-for-marketers">5.1 What does this mean for visibility in ChatGPT, Claude, Perplexity, Gemini and Google AI Mode?</h3>
+
+      <p>For most brands, the risk is not that AI search cannot reach them; it is that an overly broad robots.txt rule quietly removes them. OpenAI states that sites opted out of OAI-SearchBot "will not be shown in ChatGPT search answers," and Anthropic says blocking Claude-SearchBot may reduce visibility in Claude's search results (<a href="#ref-11">OpenAI, n.d.</a>; <a href="#ref-1">Anthropic, n.d.</a>). Perplexity recommends allowing PerplexityBot for sites that want to appear in its results (<a href="#ref-12">Perplexity, n.d.</a>). Gemini and Google AI Mode work differently: Google-Extended does not affect Google Search inclusion, and Google directs site owners to a Search Console control to manage grounding in AI Overviews and AI Mode (<a href="#ref-6">Google, n.d.-b</a>).</p>
+
+      <p>Our practitioner view is that allowing access is necessary but not sufficient. Google describes optimizing for generative AI search as "optimizing for the search experience, and thus still SEO" (<a href="#ref-5">Google, n.d.-a</a>). Crawl access gets you considered; clear entities, original evidence and corroboration get you cited. We cover how to measure the result in <a href="/blog/llm-visibility/">LLM visibility</a> and the entity side in <a href="/blog/schema-entity-optimization-llms/">schema and entity optimization for LLMs</a>.</p>
+
+      <h3 id="block-training-allow-search">5.2 The "block training, allow search" pattern</h3>
+
+      <p>The 48 sites that block GPTBot but allow OAI-SearchBot, and the 81 that block Google-Extended but not Googlebot, show that large publishers already treat training and retrieval as separate decisions. It is a coherent position: it withholds content from future models while keeping the referral traffic and citations that AI search can send. Because vendors now publish separate tokens for each purpose, this policy is easy to express in a few lines of robots.txt (see Section 6).</p>
+
+      <h3 id="robots-txt-is-advisory">5.3 robots.txt is advisory, and user-triggered agents may ignore it</h3>
+
+      <p>RFC 9309 says robots.txt rules "are not a form of access authorization" (<a href="#ref-9">Koster et al., 2022</a>). Vendor documentation adds a further caveat for user-triggered agents. OpenAI says robots.txt rules "may not apply" to ChatGPT-User because a user initiates the action, and Perplexity says Perplexity-User "generally ignores robots.txt rules" (<a href="#ref-11">OpenAI, n.d.</a>; <a href="#ref-12">Perplexity, n.d.</a>). So the 15.3% of sites that block Perplexity-User and the 13.3% that block ChatGPT-User may be getting less protection than they expect.</p>
+
+      <h3 id="cdn-level-blocking">5.4 CDN-level blocking is invisible to robots.txt studies</h3>
+
+      <p>Many sites now control AI crawlers at the network edge. Cloudflare, for example, offers "AI Crawler and Agent access policies" that let customers block or allow Search, Agent and Training traffic, and its documentation notes that "robots.txt directives are voluntary" (<a href="#ref-3">Cloudflare, n.d.</a>). A site can therefore allow GPTBot in robots.txt and still block it at the CDN, or the reverse. Our figures describe stated policy in robots.txt, not what each crawler can actually fetch. For brands, this means an AI visibility audit has to check both layers; this is a routine part of our <a href="/services/technical-seo/">technical SEO</a> work.</p>
+
+      <h3 id="llms-txt-value">5.5 Is llms.txt worth publishing?</h3>
+
+      <p>A quarter of top sites publish one, but adoption is concentrated in developer-facing brands, and Google says Google Search ignores the file (<a href="#ref-5">Google, n.d.-a</a>). We treat llms.txt as a low-cost, optional addition for brands with large documentation or product catalogs that coding assistants and agents use, not as a ranking or citation lever. It should never replace a crawlable site with clear, well-structured pages.</p>
+
+      <h2 id="recommendations">6. Recommendations for brands</h2>
+
+      <p>Start from your goal, then write the smallest robots.txt that achieves it. The table below maps common goals to agents, based on each operator's documentation. It is a starting point, not legal advice about content licensing.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 6. Practical robots.txt policies by goal</caption>
+          <thead>
+            <tr><th scope="col">Goal</th><th scope="col">Allow</th><th scope="col">Block</th><th scope="col">Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Maximum visibility in AI answers (most brands)</th><td>All agents</td><td>None</td><td>The default if robots.txt has no AI rules; 68.4% of top sites take this position.</td></tr>
+            <tr><th scope="row">Stay in AI search, opt out of training</th><td>Googlebot, bingbot, OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User</td><td>GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Bytespider, meta-externalagent</td><td>The pattern used by 48 sites for OpenAI. Training opt-outs apply to future collection.</td></tr>
+            <tr><th scope="row">Stay in Google Search, opt out of Gemini training</th><td>Googlebot</td><td>Google-Extended</td><td>Does not affect Search inclusion or ranking. AI Overviews and AI Mode grounding are managed in Search Console.</td></tr>
+            <tr><th scope="row">Leave ChatGPT search</th><td>Anything else you want</td><td>OAI-SearchBot</td><td>OpenAI says the site will not be shown in ChatGPT search answers, though it may appear as a navigational link.</td></tr>
+            <tr><th scope="row">Keep content out of AI products entirely</th><td>Googlebot, bingbot (if you want search)</td><td>All 15 AI agents</td><td>Add CDN or WAF rules, because user-triggered agents may not follow robots.txt.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>A minimal "block training, allow search" robots.txt looks like this:</p>
+
+      <pre class="code-block"><code>User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: *
+Allow: /</code></pre>
+
+      <p>Then follow five steps:</p>
+      <ol>
+        <li><strong>Audit what you have.</strong> Read your live robots.txt and check whether a wildcard group blocks agents you never meant to block. In our data, 20 of 55 OAI-SearchBot blocks were wildcard side effects.</li>
+        <li><strong>Check the CDN layer.</strong> Review bot management settings in Cloudflare or your WAF, and confirm they match robots.txt.</li>
+        <li><strong>Separate training from search.</strong> Decide on each type independently, using the operator tokens in Table 1.</li>
+        <li><strong>Allow time for changes.</strong> OpenAI says it can take about 24 hours for its search systems to adjust after a robots.txt update (<a href="#ref-11">OpenAI, n.d.</a>).</li>
+        <li><strong>Measure the outcome.</strong> Track mentions and citations in ChatGPT, Claude, Perplexity, Gemini and Google AI Mode before and after any change.</li>
+      </ol>
+
+      <p>Crawler access is one input to a broader plan; our guide to <a href="/blog/llm-marketing-strategy/">LLM marketing strategy</a> and the primer <a href="/blog/what-is-llm-marketing/">What is LLM marketing?</a> explain how it fits with content, entities and measurement. If you want a second opinion on your setup, our <a href="/services/ai-search-visibility/">AI search visibility service</a> starts with exactly this audit.</p>
+
+      <h2 id="limitations">7. Limitations</h2>
+
+      <p>This study has several limitations. First, it is a single snapshot taken on December 11, 2026; robots.txt files change often. Second, robots.txt is advisory, so our figures describe stated policy, not crawler behavior. Third, CDN and WAF blocking, such as Cloudflare's AI crawler policies, is invisible to robots.txt analysis, and some of the 68 HTTP 403 responses may reflect our own request being blocked. Fourth, we tested only the site root, so partial blocks on specific paths are not counted. Fifth, Python's <code>urllib.robotparser</code> does not document full RFC 9309 matching behavior, so unusual files may be interpreted differently by each crawler. Sixth, Tranco ranks registrable domains, not brands, which is why many of the 1,000 entries are CDN or API hostnames with no website. Finally, llms.txt is a proposal with no confirmed use by Google Search, and our validity test checks format, not quality.</p>
+
+      <h2 id="conclusion">8. Conclusion</h2>
+
+      <p>The world's most popular websites have not walled themselves off from AI. More than two thirds block none of the AI agents we tested, and the sites that do block are far more likely to target training crawlers than the agents that power AI search. Nearly half of GPTBot blockers still allow OAI-SearchBot, a clear sign that large publishers now separate "train on my content" from "find and cite my content." For marketers, the lesson is to make that distinction deliberately: check robots.txt and the CDN together, avoid wildcard rules that block search agents by accident, and treat llms.txt as an optional extra rather than a substitute for crawlable, citable pages.</p>
+
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+
+      <h3>Which websites block GPTBot?</h3>
+      <p>In our December 2026 crawl, 103 of 459 top-1,000 websites with a valid robots.txt (22.4%) blocked GPTBot at the site root. In the top 100 they include facebook.com, linkedin.com, x.com, amazon.com, pinterest.com, yahoo.com, baidu.com and whatsapp.com. News sites such as nytimes.com, cnn.com, bbc.com and reuters.com block at least 12 of the 15 AI agents we tested.</p>
+
+      <h3>What percentage of top websites block AI crawlers?</h3>
+      <p>31.6% of the 459 top-1,000 websites with a valid robots.txt block at least one of 15 AI agents at the site root, and 68.4% block none. The most blocked are Bytespider (25.7%), CCBot (24.6%), GPTBot (22.4%) and ClaudeBot (22.2%). Only 2.0% block Googlebot, so AI crawlers are blocked about ten times as often as Google Search.</p>
+
+      <h3>Does blocking GPTBot remove my site from ChatGPT search?</h3>
+      <p>No. OpenAI documents GPTBot as its training crawler and OAI-SearchBot as the crawler that surfaces sites in ChatGPT search. OpenAI says sites that opt out of OAI-SearchBot will not be shown in ChatGPT search answers. In our data, 48 sites block GPTBot but allow OAI-SearchBot, including linkedin.com, ebay.com, reuters.com and bloomberg.com.</p>
+
+      <h3>Does blocking Google-Extended affect Google rankings or AI Overviews?</h3>
+      <p>Google says Google-Extended does not affect a site's inclusion in Google Search and is not used as a ranking signal. It controls use of content for Gemini training and grounding outside Search. For grounding in AI Overviews and AI Mode, Google points site owners to a Search Console control instead. In our data, 81 sites block Google-Extended but not Googlebot.</p>
+
+      <h3>How many websites have an llms.txt file?</h3>
+      <p>In our December 2026 crawl, 110 of 459 top-1,000 websites with a valid robots.txt (24.0%) served a valid llms.txt file, and 103 started with the Markdown H1 the specification requires. The median file was 12.8 KB. Adopters skew toward developer, SaaS and infrastructure brands such as cloudflare.com, github.com, stripe.com, shopify.com and nvidia.com.</p>
+
+      <h3>Is robots.txt enough to stop AI crawlers?</h3>
+      <p>Not always. RFC 9309 states that robots.txt rules are not a form of access authorization, and user-triggered agents may not follow them: OpenAI says robots.txt may not apply to ChatGPT-User, and Perplexity says Perplexity-User generally ignores it. Brands that need firm control should also use CDN or WAF rules, such as Cloudflare's AI crawler access policies.</p>
+
+      <section class="report-declarations" aria-labelledby="declarations">
+        <h2 id="declarations">Declarations</h2>
+        <h3>Disclosure statement</h3>
+        <p>The author is the founder of LLM's Marketing, which provides AI search visibility and technical SEO services. No company named in this report reviewed, sponsored or was consulted on it.</p>
+        <h3>Funding</h3>
+        <p>This research received no external funding. It was self-funded by LLM's Marketing.</p>
+        <h3>Data availability statement</h3>
+        <p>All data were collected by LLM's Marketing on December 11, 2026. The site-level dataset (rank, domain, robots.txt validity, root-blocking status for each of the 17 agents, and llms.txt validity) is available to download as <a href="/assets/data/llm-crawler-access-2026.csv" download>llm-crawler-access-2026.csv</a> under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> license. Please cite this report when you reuse it.</p>
+      </section>
+
+      <section class="report-references" aria-labelledby="references">
+        <h2 id="references">References</h2>
+        <ol class="reference-list">
+          <li id="ref-1">Anthropic. (n.d.). <em>Does Anthropic crawl data from the web, and how can site owners block the crawler?</em> Claude Help Center. Retrieved December 11, 2026, from <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler</a></li>
+          <li id="ref-2">Apple. (n.d.). <em>About Applebot</em>. Apple Support. Retrieved December 11, 2026, from <a href="https://support.apple.com/en-us/119829" target="_blank" rel="noopener">https://support.apple.com/en-us/119829</a></li>
+          <li id="ref-3">Cloudflare. (n.d.). <em>AI Crawler and Agent access policies</em>. Cloudflare Docs. Retrieved December 11, 2026, from <a href="https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/" target="_blank" rel="noopener">https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/</a></li>
+          <li id="ref-4">Common Crawl. (n.d.). <em>CCBot</em>. Retrieved December 11, 2026, from <a href="https://commoncrawl.org/ccbot" target="_blank" rel="noopener">https://commoncrawl.org/ccbot</a></li>
+          <li id="ref-5">Google. (n.d.-a). <em>Google's guide to optimizing for generative AI features on Google Search</em>. Google Search Central. Retrieved December 11, 2026, from <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">https://developers.google.com/search/docs/fundamentals/ai-optimization-guide</a></li>
+          <li id="ref-6">Google. (n.d.-b). <em>How the Google-Extended product token works</em>. Google Crawling Infrastructure. Retrieved December 11, 2026, from <a href="https://developers.google.com/crawling/docs/google-extended" target="_blank" rel="noopener">https://developers.google.com/crawling/docs/google-extended</a></li>
+          <li id="ref-7">Google. (n.d.-c). <em>List of Google's common crawlers and user agents</em>. Google Search Central. Retrieved December 11, 2026, from <a href="https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers" target="_blank" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers</a></li>
+          <li id="ref-8">Howard, J. (2024, September 3). <em>The /llms.txt file</em>. llms-txt. <a href="https://llmstxt.org/" target="_blank" rel="noopener">https://llmstxt.org/</a></li>
+          <li id="ref-9">Koster, M., Illyes, G., Zeller, H., &amp; Sassman, L. (2022). <em>Robots Exclusion Protocol</em> (RFC 9309). Internet Engineering Task Force. <a href="https://www.rfc-editor.org/rfc/rfc9309.html" target="_blank" rel="noopener">https://www.rfc-editor.org/rfc/rfc9309.html</a></li>
+          <li id="ref-10">Le Pochat, V., Van Goethem, T., Tajalizadehkhoob, S., Korczyński, M., &amp; Joosen, W. (2019). Tranco: A research-oriented top sites ranking hardened against manipulation. In <em>Proceedings of the Network and Distributed System Security Symposium (NDSS 2019)</em>. Internet Society. <a href="https://www.ndss-symposium.org/ndss-paper/tranco-a-research-oriented-top-sites-ranking-hardened-against-manipulation/" target="_blank" rel="noopener">https://www.ndss-symposium.org/ndss-paper/tranco-a-research-oriented-top-sites-ranking-hardened-against-manipulation/</a></li>
+          <li id="ref-11">OpenAI. (n.d.). <em>Overview of OpenAI crawlers</em>. OpenAI API documentation. Retrieved December 11, 2026, from <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">https://developers.openai.com/api/docs/bots</a></li>
+          <li id="ref-12">Perplexity. (n.d.). <em>Perplexity crawlers</em>. Perplexity documentation. Retrieved December 11, 2026, from <a href="https://docs.perplexity.ai/guides/bots" target="_blank" rel="noopener">https://docs.perplexity.ai/guides/bots</a></li>
+          <li id="ref-13">Python Software Foundation. (n.d.). <em>urllib.robotparser: Parser for robots.txt</em>. Python documentation. Retrieved December 11, 2026, from <a href="https://docs.python.org/3/library/urllib.robotparser.html" target="_blank" rel="noopener">https://docs.python.org/3/library/urllib.robotparser.html</a></li>
+          <li id="ref-14">Tranco. (2026). <em>Tranco list 8PNVV</em> [Data set]. Retrieved December 11, 2026, from <a href="https://tranco-list.eu/list/8PNVV" target="_blank" rel="noopener">https://tranco-list.eu/list/8PNVV</a></li>
+        </ol>
+      </section>
+
+      <section class="report-cite" aria-labelledby="cite-this-report">
+        <h2 id="cite-this-report">Cite this report</h2>
+        <p>You are welcome to quote and cite this report and reuse the dataset with a link to this page.</p>
+        <div class="cite-block">
+          <div class="cite-head"><span>APA 7</span><button type="button" class="cite-copy" data-copy-target="cite-apa">Copy</button></div>
+          <p id="cite-apa">Kazmi, M. A. (2026). <em>AI crawler access and llms.txt adoption across the top 1,000 websites (2026)</em> (Research Report No. LLMM-RR-2026-02). LLM's Marketing. https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/</p>
+        </div>
+        <div class="cite-block">
+          <div class="cite-head"><span>MLA 9</span><button type="button" class="cite-copy" data-copy-target="cite-mla">Copy</button></div>
+          <p id="cite-mla">Kazmi, Mohd Adil. <em>AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)</em>. LLM's Marketing, 11 Dec. 2026, llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/.</p>
+        </div>
+        <div class="cite-block">
+          <div class="cite-head"><span>BibTeX</span><button type="button" class="cite-copy" data-copy-target="cite-bib">Copy</button></div>
+          <pre id="cite-bib">@techreport{kazmi2026aicrawlers,
+  author      = {Kazmi, Mohd Adil},
+  title       = {AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)},
+  institution = {LLM's Marketing},
+  number      = {LLMM-RR-2026-02},
+  year        = {2026},
+  month       = dec,
+  url         = {https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/}
+}</pre>
+        </div>
+      </section>
+
+      <aside class="silo-nav" aria-labelledby="silo-nav-title">
+        <p class="silo-eyebrow">Part of our reports, trends and insights</p>
+        <h2 id="silo-nav-title">More from <a href="/report/">Reports, Trends &amp; Insights</a></h2>
+        <ul class="silo-list">
+          <li><a href="/report/state-of-ai-search-llm-marketing-2026/">The State of AI Search and LLM Marketing 2026</a></li>
+          <li><a href="/blog/llm-seo/">LLM SEO: How to Optimize for AI Answers</a></li>
+          <li><a href="/blog/llm-visibility/">LLM Visibility: How to Measure and Improve It</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/ai-search-visibility/">AI Search Visibility</a> · <a href="/services/technical-seo/">Technical SEO</a> · <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO guides</a> · <a href="/report/" class="silo-all">All reports →</a></p>
+      </aside>
+
+      <section class="lead-box" aria-labelledby="lead-title-report">
+        <span class="lead-eyebrow">Free AI crawler check</span>
+        <h2 id="lead-title-report" class="lead-title">Are AI crawlers reaching your site?</h2>
+        <p class="lead-text">Send me your website and I'll reply personally with which AI crawlers your robots.txt and CDN allow, whether that matches your goals, and the first fixes I would make.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/digitalkazmi@gmail.com" data-form-name="report_llm_crawler_access_2026">
+          <input type="hidden" name="_subject" value="New report lead: AI Crawler Access and llms.txt 2026">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-report" class="form-label">Name</label>
+              <input type="text" id="lead-name-report" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-report" class="form-label">Email</label>
+              <input type="email" id="lead-email-report" class="form-control" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-report" class="form-label">Website</label>
+              <input type="text" id="lead-website-report" class="form-control" name="website" placeholder="yourwebsite.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-report" class="form-label">What do you need help with? <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-report" class="form-control" name="message" rows="3" placeholder="e.g. We blocked GPTBot and want to know if we disappeared from ChatGPT"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Review</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-crawler-access-llms-txt-2026%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-crawler-access-llms-txt-2026%2F&amp;text=AI%20Crawler%20Access%20and%20llms.txt%20Adoption%20Across%20the%20Top%201%2C000%20Websites%20(2026)" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-crawler-access-llms-txt-2026%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=AI%20Crawler%20Access%20and%20llms.txt%20Adoption%20Across%20the%20Top%201%2C000%20Websites%20(2026)&amp;body=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-crawler-access-llms-txt-2026%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">About the author</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. His work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More from the author</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid footer-grid--4">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/marketing-automation/">Marketing Automation</a></li>
+            <li><a href="/services/email-marketing/">Email Marketing</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads Management</a></li>
+            <li><a href="/personal-injury-seo/">Personal Injury SEO</a></li>
+            <li><a href="/dental-seo-cypress-tx/">Dental SEO in Cypress, TX</a></li>
+            <li><a href="/seo-for-investment-firms/">SEO for Investment Firms</a></li>
+            <li><a href="/seo-for-electricians/">SEO for Electricians</a></li>
+            <li><a href="/seo-for-orthodontists/">SEO for Orthodontists</a></li>
+            <li><a href="/seo-for-hvac/">HVAC SEO</a></li>
+            <li><a href="/seo-for-educational-institutions/">SEO for Education</a></li>
+            <li><a href="/seo-company-cypress-tx/">SEO Company in Cypress, TX</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/our-services/">All services</a></li>
+            <li><a href="/industries/">All industries</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About us</a></li>
+            <li><a href="/our-approach/">Our approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our founder</a></li>
+            <li><a href="/case-studies/">Case studies</a></li>
+            <li><a href="/blog/">Blog &amp; insights</a></li>
+            <li><a href="/report/">Research reports</a></li>
+            <li><a href="/contact/">Contact us</a></li>
+            <li><a href="/privacy-policy/">Privacy policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-title">Connect</h4>
+          <p><a href="/contact/">Send us a message →</a></p>
+          <p>Email: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+          <p>Address: 165 Madison Avenue, NYC</p>
+          <p><a href="/book-a-call/">Book a discovery call →</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/llms-marketing/" class="linkedin-link" aria-label="LLM's Marketing on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

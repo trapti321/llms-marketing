@@ -87,6 +87,7 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "llm-marketing-strategy",
             "google-ad-grants",
             "meet-the-team-page-examples",
             "about-us-page-examples",

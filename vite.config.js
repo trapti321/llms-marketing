@@ -139,6 +139,7 @@ export default defineConfig({
         nonprofitsSeo: resolve(__dirname, 'seo-for-nonprofits/index.html'),
         blogPost100: resolve(__dirname, 'blog/seo-content-writing/index.html'),
         blogPost101: resolve(__dirname, 'blog/off-page-seo/index.html'),
+        blogPost102: resolve(__dirname, 'blog/llm-marketing-strategy/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),
@@ -188,6 +189,7 @@ export default defineConfig({
         digitalStrategy: resolve(__dirname, 'services/digital-strategy-marketing/index.html'),
         oldLlmGuideRedirect: resolve(__dirname, 'blog/what-is-llm-marketing-a-complete-guide-to-getting-discovered-on-ai-platforms/index.html'),
         reportsHub: resolve(__dirname, 'report/index.html'),
+        reportCrawlerAccess2026: resolve(__dirname, 'report/llm-crawler-access-llms-txt-2026/index.html'),
         reportAiSearch2026: resolve(__dirname, 'report/state-of-ai-search-llm-marketing-2026/index.html'),
         thankYou: resolve(__dirname, 'thank-you/index.html')
       }

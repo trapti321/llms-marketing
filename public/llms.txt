@@ -83,9 +83,11 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 
 ## Research reports
 - [Reports, trends and insights hub](https://llmsmarketing.com/report/): original research on AI search, LLM marketing and SEO for U.S. marketers
+- [AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)](https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/): Original study of AI crawler blocking and llms.txt adoption across the top 1,000 websites: 22.4% block GPTBot, 12.0% block OAI-SearchBot, 24.0% serve llms.txt.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [LLM Marketing Strategy: A 90-Day Playbook for Using LLMs and Getting Found by Them](https://llmsmarketing.com/blog/llm-marketing-strategy/)
 - [SEO Content Writing: A Step-by-Step Process for Content That Ranks on Google and Gets Cited by AI](https://llmsmarketing.com/blog/seo-content-writing/)
 - [Off-Page SEO in 2026: Techniques Ranked by Effort, Impact and Risk, Plus a Monthly Checklist](https://llmsmarketing.com/blog/off-page-seo/)
 - [About Us Page Examples: 6 Real Pages, a Structure Checklist and a Fill-In Template](https://llmsmarketing.com/blog/about-us-page-examples/)
