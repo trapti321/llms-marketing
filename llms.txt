@@ -11,6 +11,11 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - Brands investing in brand building for AI visibility
 
 ## Services
+- [Generative Engine Optimization Services](https://llmsmarketing.com/services/generative-engine-optimization/): Generative engine optimization services: prompt-set research, citation-gap analysis, entity work and content restructuring so AI engines can cite your brand.
+- [AI Voice Agent Services](https://llmsmarketing.com/services/ai-voice-agents/): AI voice agents for business that answer calls 24/7, book appointments, qualify callers and hand off to your team, set up with US call compliance built in.
+- [Website Migration SEO Services](https://llmsmarketing.com/services/website-migration-seo/): Website migration SEO services for domain changes, replatforms, HTTPS moves and redesigns: redirect maps, staging QA, launch checks and 90-day monitoring.
+- [LinkedIn Ads Management](https://llmsmarketing.com/services/linkedin-ads/): LinkedIn ads management for B2B teams: ICP and account lists, Lead Gen Forms synced to your CRM, ABM layering and reporting on pipeline, not cost per lead.
+- [Google Shopping Ads Management](https://llmsmarketing.com/services/google-shopping-ads/): Google Shopping ads management for US stores: Merchant Center feed fixes, Standard Shopping and Performance Max built by margin, and ROAS targets set on profit.
 - [SEO for Car Dealerships](https://llmsmarketing.com/seo-for-car-dealerships/): Automotive SEO for car dealerships: indexable VDPs and SRPs, sales and service Google Business Profiles, compliant pricing and AI search visibility for dealers.
 - [SEO for Hotels](https://llmsmarketing.com/seo-for-hotels/): Hotel SEO for independent hotels, resorts and B&Bs: win more direct bookings with Google Hotels free booking links, Business Profile, schema and AI search.
 - [SEO for Nonprofits](https://llmsmarketing.com/seo-for-nonprofits/): Nonprofit SEO for US charities and foundations: cause and program pages, donation page UX, chapter local SEO, Ad Grants support and AI search visibility.
@@ -87,6 +92,11 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [Why Did My Google Rankings Drop? A 30-Minute Triage Guide to Find the Cause](https://llmsmarketing.com/blog/why-did-my-google-rankings-drop/)
+- [How to Know if SEO Is Working: A Self-Check for Business Owners](https://llmsmarketing.com/blog/how-to-know-if-seo-is-working/)
+- [Demand Generation vs Lead Generation: Differences, Funnel and Budget](https://llmsmarketing.com/blog/demand-generation-vs-lead-generation/)
+- [Customer Journey Map: A Fill-In Template, a Worked Example and 7 Steps to Build One](https://llmsmarketing.com/blog/customer-journey-map/)
+- [How to Calculate Marketing ROI: The Formula, Worked Examples and a Free Calculator](https://llmsmarketing.com/blog/how-to-calculate-marketing-roi/)
 - [LLM Marketing Strategy: A 90-Day Playbook for Using LLMs and Getting Found by Them](https://llmsmarketing.com/blog/llm-marketing-strategy/)
 - [SEO Content Writing: A Step-by-Step Process for Content That Ranks on Google and Gets Cited by AI](https://llmsmarketing.com/blog/seo-content-writing/)
 - [Off-Page SEO in 2026: Techniques Ranked by Effort, Impact and Risk, Plus a Monthly Checklist](https://llmsmarketing.com/blog/off-page-seo/)
