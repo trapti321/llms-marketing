@@ -150,6 +150,8 @@ export default defineConfig({
         Services_website_migration_seo: resolve(__dirname, 'services/website-migration-seo/index.html'),
         Services_linkedin_ads: resolve(__dirname, 'services/linkedin-ads/index.html'),
         Services_google_shopping_ads: resolve(__dirname, 'services/google-shopping-ads/index.html'),
+        blogPost108: resolve(__dirname, 'blog/best-llm-seo-agencies/index.html'),
+        blogPost109: resolve(__dirname, 'blog/llm-seo-for-startups/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),
