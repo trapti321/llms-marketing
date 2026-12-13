@@ -82,6 +82,7 @@ LOCATIONS = [
 BLOG = [
     ("/blog/category/ai-search-geo/", "AI Search & GEO", "Get cited and recommended by AI"),
     ("/blog/category/ai-marketing/", "AI Marketing & Automation", "LLMs, AI agents and AI ads"),
+    ("/blog/category/llm-news/", "LLM News", "LLM and AI news explained for marketers"),
     ("/blog/category/local-industry-seo/", "Local & Industry SEO", "Guides for local businesses by industry"),
     ("/report/", "Reports & Insights", "Original research and trend reports"),
 ]
