@@ -326,16 +326,26 @@ function initMobileMenu() {
   const navMenu = document.querySelector('.nav-menu');
   if (!menuToggle || !navMenu) return;
 
+  const setMenu = (open) => {
+    document.body.classList.toggle('mobile-nav-active', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.setAttribute('aria-controls', navMenu.id || (navMenu.id = 'site-nav'));
   menuToggle.addEventListener('click', () => {
-    document.body.classList.toggle('mobile-nav-active');
+    setMenu(!document.body.classList.contains('mobile-nav-active'));
   });
 
-  // Close menu when clicking links
-  const links = navMenu.querySelectorAll('a');
-  links.forEach(link => {
-    link.addEventListener('click', () => {
-      document.body.classList.remove('mobile-nav-active');
-    });
+  // Close menu when clicking links, pressing Escape or widening past the mobile breakpoint
+  navMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setMenu(false));
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && document.body.classList.contains('mobile-nav-active')) setMenu(false);
+  });
+  window.matchMedia('(min-width: 1081px)').addEventListener('change', (mq) => {
+    if (mq.matches) setMenu(false);
   });
 
   // Dropdowns: the chevron button toggles its menu (hover/focus also opens it on desktop)

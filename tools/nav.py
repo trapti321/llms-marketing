@@ -92,6 +92,41 @@ ABOUT = [
     ("/author/mohd-adil-kazmi/", "Our Founder", "Mohd Adil Kazmi, 8+ years in SEO"),
 ]
 
+# Services mega menu: (group label, [service URLs]); any service not listed lands in the last group.
+SERVICE_GROUPS = [
+    ("Core SEO", ["/services/seo/", "/services/local-seo/", "/services/technical-seo/", "/services/seo-audit/", "/services/link-building/",
+                  "/services/website-migration-seo/", "/services/seo-consulting/", "/services/white-label-seo/"]),
+    ("SEO by Business", ["/services/ecommerce-seo/", "/services/shopify-seo/", "/services/saas-seo/", "/services/b2b-seo/",
+                         "/services/enterprise-seo/", "/services/national-seo/", "/services/international-seo/", "/services/franchise-seo/",
+                         "/services/youtube-seo/"]),
+    ("AI Search & GEO", ["/services/ai-search-visibility/", "/services/generative-engine-optimization/", "/services/answer-engine-optimization/",
+                         "/services/ai-seo/", "/services/ai-lead-agents/", "/services/ai-voice-agents/"]),
+    ("Paid Media", ["/services/google-ads-management/", "/services/ppc-management/", "/services/google-shopping-ads/", "/services/linkedin-ads/",
+                    "/services/programmatic-advertising/", "/services/ctv-advertising/", "/services/geofencing-marketing/"]),
+    ("Content & Brand", ["/services/content-marketing/", "/services/content-creation/", "/services/copywriting/", "/services/digital-pr/",
+                         "/services/social-media-marketing/", "/services/landing-page-design/", "/services/conversion-rate-optimization/",
+                         "/services/online-reputation-management/"]),
+    ("Growth & Automation", ["/services/lead-generation/", "/services/inbound-marketing/", "/services/account-based-marketing/",
+                             "/services/email-marketing/", "/services/marketing-automation/", "/services/fractional-cmo/"]),
+]
+
+# Footer columns: (title, [(url, label)])
+FOOTER_COLS = [
+    ("Services", [("/services/seo/", "SEO Services"), ("/services/local-seo/", "Local SEO"), ("/services/technical-seo/", "Technical SEO"),
+                  ("/services/seo-audit/", "SEO Audit"), ("/services/ecommerce-seo/", "Ecommerce SEO"), ("/services/google-ads-management/", "Google Ads"),
+                  ("/services/content-marketing/", "Content Marketing"), ("/our-services/", "All services →")]),
+    ("AI Search", [("/services/ai-search-visibility/", "AI Search Visibility"), ("/services/generative-engine-optimization/", "Generative Engine Optimization"),
+                   ("/services/answer-engine-optimization/", "Answer Engine Optimization"), ("/services/ai-seo/", "AI SEO &amp; Content"),
+                   ("/services/ai-lead-agents/", "AI Lead Agents"), ("/services/ai-voice-agents/", "AI Voice Agents")]),
+    ("Industries", [("/seo-for-healthcare/", "Healthcare"), ("/personal-injury-seo/", "Law Firms"), ("/seo-for-real-estate/", "Real Estate"),
+                    ("/seo-for-hvac/", "Home Services"), ("/seo-for-restaurants/", "Restaurants"), ("/seo-by-city/", "SEO by City"),
+                    ("/industries/", "All industries →")]),
+    ("Resources", [("/blog/", "Blog"), ("/llm-news/", "LLM News"), ("/report/", "Research Reports"), ("/case-studies/", "Case Studies"),
+                   ("/blog/free-backlink-checker/", "Free Backlink Checker"), ("/blog/how-much-does-seo-cost/", "SEO Pricing Guide")]),
+    ("Company", [("/about-us/", "About Us"), ("/our-approach/", "Our Approach"), ("/author/mohd-adil-kazmi/", "Our Founder"),
+                 ("/contact/", "Contact"), ("/book-a-call/", "Book a Call"), ("/privacy-policy/", "Privacy Policy")]),
+]
+
 CHEVRON = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 esc = lambda s: s.replace("&", "&amp;")
 
@@ -99,7 +134,7 @@ def section_for(path):
     if path.startswith(("/our-services/", "/services/")): return "services"
     if path.startswith(("/industries/", "/seo-by-city/")) or path in [u for u, *_ in INDUSTRIES + LOCATIONS]: return "industries"
     if path.startswith("/case-studies/"): return "case"
-    if path.startswith(("/blog/", "/report/")): return "blog"
+    if path.startswith(("/blog/", "/report/", "/llm-news/")): return "blog"
     if path.startswith(("/about-us/", "/our-approach/", "/author/")): return "about"
     if path.startswith("/contact/"): return "contact"
     return None
@@ -111,25 +146,89 @@ def links(items, path):
         out.append(f'<a href="{u}" class="nav-dd-link"{cur}><strong>{esc(t)}</strong><span>{esc(d)}</span></a>')
     return "".join(out)
 
-def dropdown(key, label, href, inner, active, wide=False):
+def dropdown(key, label, href, inner, active, wide=False, mega=False):
     cls = "nav-link active" if active else "nav-link"
-    return (f'<li class="nav-item has-dropdown"><a href="{href}" class="{cls}">{label}</a>'
+    li = "nav-item has-dropdown nav-item--mega" if mega else "nav-item has-dropdown"
+    dd = "nav-dropdown nav-dropdown--mega" if mega else ("nav-dropdown nav-dropdown--wide" if wide else "nav-dropdown")
+    return (f'<li class="{li}"><a href="{href}" class="{cls}">{label}</a>'
             f'<button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-{key}" aria-label="Show {label} menu">{CHEVRON}</button>'
-            f'<div class="nav-dropdown{" nav-dropdown--wide" if wide else ""}" id="dd-{key}"><div class="nav-dropdown-inner">{inner}</div></div></li>')
+            f'<div class="{dd}" id="dd-{key}"><div class="nav-dropdown-inner">{inner}</div></div></li>')
+
+def compact(items, path):
+    out = []
+    for u, t, d in items:
+        cur = ' aria-current="page"' if path == u else ""
+        out.append(f'<a href="{u}" class="nav-dd-link nav-dd-link--compact"{cur}><strong>{esc(t)}</strong></a>')
+    return "".join(out)
+
+def col(label, items, path):
+    return f'<div class="nav-dd-col"><p class="nav-dd-group-label">{esc(label)}</p>{compact(items, path)}</div>'
+
+def services_mega(path):
+    by = {u: (u, t, d) for u, t, d in SERVICES}
+    seen = set(u for _, us in SERVICE_GROUPS for u in us)
+    cols = []
+    for i, (label, urls) in enumerate(SERVICE_GROUPS):
+        items = [by[u] for u in urls if u in by]
+        if i == len(SERVICE_GROUPS) - 1:
+            items += [x for x in SERVICES if x[0] not in seen]
+        cols.append(col(label, items, path))
+    return "".join(cols) + '<a href="/our-services/" class="nav-dd-all">See all services →</a>'
+
+def industries_mega(path):
+    n = len(INDUSTRIES); k = (n + 2) // 3
+    parts = [INDUSTRIES[i:i + k] for i in range(0, n, k)]
+    cols = [col("Industries" if i == 0 else "\u00a0", part, path) for i, part in enumerate(parts)]
+    cols.append(col("Locations", LOCATIONS, path))
+    return "".join(cols) + '<a href="/industries/" class="nav-dd-all">All industries and locations →</a>'
+
+def footer():
+    cols = "".join(f'''
+        <div class="footer-col">
+          <h4 class="footer-title">{t}</h4>
+          <ul class="footer-links">
+{"".join(f'            <li><a href="{u}">{l}</a></li>' + chr(10) for u, l in links_)}          </ul>
+        </div>''' for t, links_ in FOOTER_COLS)
+    return f'''<footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+            <p>Founder: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>{cols}
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/llms-marketing/" class="linkedin-link" aria-label="LLM's Marketing on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>'''
+
 
 def nav(path):
     sec = section_for(path)
     simple = lambda href, label, key: f'<li><a href="{href}" class="nav-link{" active" if sec == key else ""}">{label}</a></li>'
-    services = links(SERVICES, path) + '<a href="/our-services/" class="nav-dd-all">All services →</a>'
-    industries = ('<p class="nav-dd-group-label">Industries</p>' + links(INDUSTRIES, path)
-                  + '<p class="nav-dd-group-label">Locations</p>' + links(LOCATIONS, path)
-                  + '<a href="/industries/" class="nav-dd-all">All industries and locations →</a>')
+    services = services_mega(path)
+    industries = industries_mega(path)
     about = links(ABOUT, path)
     items = [
-        dropdown("services", "Services", "/our-services/", services, sec == "services"),
-        dropdown("industries", "Industries", "/industries/", industries, sec == "industries", wide=True),
+        dropdown("services", "Services", "/our-services/", services, sec == "services", mega=True),
+        dropdown("industries", "Industries", "/industries/", industries, sec == "industries", mega=True),
         simple("/case-studies/", "Case Studies", "case"),
-        dropdown("blog", "Blog", "/blog/", links(BLOG, path) + '<a href="/blog/" class="nav-dd-all">All articles →</a>', sec == "blog"),
+        dropdown("blog", "Resources", "/blog/", links(BLOG, path) + '<a href="/blog/" class="nav-dd-all">All articles →</a>', sec == "blog"),
         dropdown("about", "About", "/about-us/", about, sec == "about"),
         simple("/contact/", "Contact", "contact"),
         '<li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>',
@@ -145,6 +244,7 @@ for f in files:
     if not m: continue
     path = "/" + f[:-len("index.html")] if f != "index.html" else "/"
     new = s[:m.start()] + nav(path) + s[m.end():]
+    new = re.sub(r'<footer class="footer[^"]*">.*?</footer>', lambda _m: footer(), new, count=1, flags=re.S)
     if new != s:
         open(f, "w", encoding="utf-8").write(new); n += 1
 print("headers rewritten:", n, "of", len(files))
