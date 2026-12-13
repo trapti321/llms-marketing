@@ -137,22 +137,6 @@ SILOS = [
         "services": [("/services/ai-lead-agents/", "AI Lead Agents"), ("/services/marketing-automation/", "Marketing Automation"), ("/services/email-marketing/", "Email Marketing")],
     },
     {
-        "slug": "llm-news",
-        "name": "LLM News",
-        "title": "LLM News and Analysis",
-        "desc": "LLM news explained for marketers: new models, AI policy, developer ecosystems and hallucination research, plus what each story means for AI visibility.",
-        "intro": [
-            "LLM News covers the developments in large language models that matter to marketers and business owners: new models and companies, government AI programs, developer ecosystems and research on accuracy and hallucinations. Every story links its original source and adds verified context on what has happened since.",
-            "Each post ends with what the news means for your brand in ChatGPT, Gemini, Perplexity and Google AI Mode. For practical guides, see <a href=\"/blog/category/ai-search-geo/\">AI Search &amp; GEO</a>, and for done-for-you help, our <a href=\"/services/generative-engine-optimization/\">generative engine optimization services</a>.",
-        ],
-        "posts": [
-            "how-to-reduce-llm-hallucinations",
-            "india-ai-developer-base",
-            "indiaai-foundation-model-startups-second-cohort",
-        ],
-        "services": [("/services/generative-engine-optimization/", "Generative Engine Optimization"), ("/services/ai-search-visibility/", "AI Search Visibility")],
-    },
-    {
         "slug": "local-industry-seo",
         "name": "Local & Industry SEO",
         "title": "Local and Industry SEO Guides",
