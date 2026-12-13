@@ -56,6 +56,7 @@ function initBlogLeadPopup() {
         <h2 id="lm-title" class="lm-title">Let us help you grow your business</h2>
         <p class="lm-sub">Tell us where you want more traffic or leads. You get a short, personal plan showing what is holding your site back on Google and in AI answers like ChatGPT, and what to fix first.</p>
         <form class="lm-form" method="post" action="https://formsubmit.co/digitalkazmi@gmail.com" data-form-name="blog_popup">
+          <input type="hidden" name="_cc" value="adil@llmsmarketing.com">
           <input type="hidden" name="_subject" value="New blog popup lead: Free growth plan">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
@@ -253,7 +254,7 @@ function submitLeadForm(form, onSuccess) {
 // Optional second delivery service. Paste a Web3Forms access key here to send
 // blocked submissions silently; while empty, the visitor's email app is used.
 const WEB3FORMS_KEY = 'a9755fc0-bc97-4551-950d-7ba1f0a9bfdb';
-const LEAD_INBOX = 'digitalkazmi@gmail.com';
+const LEAD_INBOX = 'adil@llmsmarketing.com';
 
 function withParam(url, key, value) {
   const u = new URL(url, window.location.origin);
