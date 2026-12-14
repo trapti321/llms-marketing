@@ -5,6 +5,8 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        city_burlington_vt_seo: resolve(__dirname, 'seo-by-city/burlington-vt-seo/index.html'),
+        city_waterloo_iowa_seo: resolve(__dirname, 'seo-by-city/waterloo-iowa-seo/index.html'),
         city_miami_seo_agency: resolve(__dirname, 'seo-by-city/miami-seo-agency/index.html'),
         city_new_york_seo_agency: resolve(__dirname, 'seo-by-city/new-york-seo-agency/index.html'),
         city_west_palm_beach_seo_agency: resolve(__dirname, 'seo-by-city/west-palm-beach-seo-agency/index.html'),
@@ -155,6 +157,15 @@ export default defineConfig({
         blogPost110: resolve(__dirname, 'llm-news/how-to-reduce-llm-hallucinations/index.html'),
         blogPost111: resolve(__dirname, 'llm-news/india-ai-developer-base/index.html'),
         blogPost112: resolve(__dirname, 'llm-news/indiaai-foundation-model-startups-second-cohort/index.html'),
+        blogPost113: resolve(__dirname, 'blog/how-does-google-rank-web-pages/index.html'),
+        blogPost114: resolve(__dirname, 'blog/enterprise-seo-statistics/index.html'),
+        blogPost115: resolve(__dirname, 'blog/ecommerce-website-features/index.html'),
+        blogPost116: resolve(__dirname, 'blog/shopify-plus-vs-salesforce-commerce-cloud/index.html'),
+        blogPost117: resolve(__dirname, 'blog/why-branding-matters/index.html'),
+        blogPost118: resolve(__dirname, 'blog/how-to-choose-an-sem-agency/index.html'),
+        blogPost119: resolve(__dirname, 'blog/conversion-optimization-strategies/index.html'),
+        Services_website_design: resolve(__dirname, 'services/website-design/index.html'),
+        Services_shopify_plus_agency: resolve(__dirname, 'services/shopify-plus-agency/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),

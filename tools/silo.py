@@ -37,6 +37,10 @@ SILOS = [
             "Start with the pillar guide on LLM marketing, then go deeper into recommendations, AI search visibility, structured data and how search itself is changing. For done-for-you help, see our <a href=\"/services/ai-search-visibility/\">AI search visibility service</a>, and for the data behind these guides, read our <a href=\"/report/state-of-ai-search-llm-marketing-2026/\">State of AI Search 2026 report</a>.",
         ],
         "posts": [
+            "why-branding-matters",
+            "shopify-plus-vs-salesforce-commerce-cloud",
+            "enterprise-seo-statistics",
+            "how-does-google-rank-web-pages",
             "llm-seo-for-startups",
             "best-llm-seo-agencies",
             "how-to-know-if-seo-is-working",
@@ -91,6 +95,8 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "conversion-optimization-strategies",
+            "how-to-choose-an-sem-agency",
             "how-to-calculate-marketing-roi",
             "customer-journey-map",
             "demand-generation-vs-lead-generation",
@@ -146,6 +152,7 @@ SILOS = [
             "Each guide uses real search data and official guidelines. For hands-on help in a specific industry, see the <a href=\"/industries/\">industries we work with</a>.",
         ],
         "posts": [
+            "ecommerce-website-features",
             "healthcare-content-marketing",
             "how-long-does-law-firm-seo-take",
             "how-long-does-education-seo-take",
@@ -340,7 +347,7 @@ def build_hub(silo, infos, template):
     url = hub_url(silo)
     head_top = template.split("  <title>")[0]
     header = re.search(r"  <header class=\"header\">.*?</header>\n", template, re.S).group(0)
-    footer = re.search(r"  <footer class=\"footer\">.*?</html>\n", template, re.S).group(0)
+    footer = re.search(r"  <footer class=\"footer[^\"]*\">.*?</html>\n", template, re.S).group(0)
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": f"{SITE}{url}#webpage", "url": f"{SITE}{url}", "name": silo["title"],
          "description": silo["desc"], "inLanguage": "en", "isPartOf": {"@id": f"{SITE}/#website"},

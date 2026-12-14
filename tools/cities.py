@@ -35,6 +35,10 @@ CITIES = [
     {"slug": "seo-company-cypress-tx", "city": "Cypress", "state": "TX", "region": "Texas & South Central",
      "url": "/seo-company-cypress-tx/",
      "blurb": "Local SEO and Google Business Profile work for service businesses across Cypress and Cy-Fair."},
+    {"slug": "waterloo-iowa-seo", "city": "Waterloo", "state": "IA", "region": "Midwest",
+     "blurb": "Waterloo and Cedar Falls: separate town pages, Cedar Valley service areas and Iowa's consumer data privacy law."},
+    {"slug": "burlington-vt-seo", "city": "Burlington", "state": "VT", "region": "Northeast & Mid-Atlantic",
+     "blurb": "Burlington and Chittenden County: town pages, Lake Champlain seasons, Vermont's billboard ban and consumer protection law."},
 ]
 
 esc = lambda s: html.escape(s, quote=True)
