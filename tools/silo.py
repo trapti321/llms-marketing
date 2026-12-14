@@ -95,6 +95,8 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "marketing-channels-2026",
+            "martech-vs-adtech",
             "conversion-optimization-strategies",
             "how-to-choose-an-sem-agency",
             "how-to-calculate-marketing-roi",
@@ -152,6 +154,7 @@ SILOS = [
             "Each guide uses real search data and official guidelines. For hands-on help in a specific industry, see the <a href=\"/industries/\">industries we work with</a>.",
         ],
         "posts": [
+            "therapist-website-design",
             "ecommerce-website-features",
             "healthcare-content-marketing",
             "how-long-does-law-firm-seo-take",
