@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Schema Markup Generator: JSON-LD for 7 Types</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://llmsmarketing.com/free-tools/schema-markup-generator/">
+  <meta name="description" content="Free schema markup generator for JSON-LD: Organization, LocalBusiness, Article, FAQPage, Product, BreadcrumbList and Person, checked against Google's docs.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/free-tools/schema-markup-generator/">
+  <meta property="og:title" content="Free Schema Markup Generator (JSON-LD)">
+  <meta property="og:description" content="Generate clean JSON-LD for seven schema.org types, with Google required and recommended fields flagged, empty fields removed and one-click copy. Runs in your browser.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/landing/schema-markup-generator.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration of a code bracket panel connected to tiles for a business, a product, an article, a person and a breadcrumb trail">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Schema Markup Generator (JSON-LD)">
+  <meta name="twitter:description" content="Generate clean JSON-LD for seven schema.org types, with Google required and recommended fields flagged and one-click copy.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/landing/schema-markup-generator.jpg">
+  <meta name="twitter:image:alt" content="Illustration of a code bracket panel connected to tiles for a business, a product, an article, a person and a breadcrumb trail">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261215a">
+  <style>
+    .ft-tool { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 24px; align-items: start; margin-top: 28px; text-align: left; }
+    .ft-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; min-width: 0; }
+    .ft-panel h2 { font-size: 1.15rem; margin: 0 0 12px; }
+    .ft-out-panel { position: sticky; top: 90px; }
+    .ft-field { margin-bottom: 12px; min-width: 0; }
+    .ft-field label, .ft-label { display: block; font-size: 0.82rem; font-weight: 500; color: var(--text-secondary); margin-bottom: 6px; }
+    .ft-field .form-control { padding: 10px 12px; font-size: 0.92rem; }
+    .ft-field textarea.form-control { min-height: 64px; }
+    .ft-badge { display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; padding: 1px 6px; border-radius: 4px; margin-left: 6px; vertical-align: 1px; }
+    .ft-badge--req { background: #fde8e1; color: #a3401b; }
+    .ft-badge--rec { background: var(--accent-soft); color: #1b5fb8; }
+    .ft-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+    .ft-card { border: 1px solid var(--border); border-radius: 10px; padding: 14px 14px 6px; margin: 0 0 14px; background: var(--surface-muted); min-width: 0; }
+    .ft-card legend { font-weight: 600; font-size: 0.9rem; padding: 0 6px; }
+    .ft-link-row, .ft-rep-row { display: grid; grid-template-columns: 1fr 1.4fr 1.3fr auto; gap: 0 10px; align-items: end; border-bottom: 1px dashed var(--border); margin-bottom: 10px; }
+    .ft-link-row:last-child, .ft-rep-row:last-child { border-bottom: 0; }
+    .ft-link-row .ft-icon-btn, .ft-rep-row .ft-icon-btn { margin-bottom: 14px; }
+    .ft-row-actions, .ft-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 4px 0 12px; }
+    .ft-sm { padding: 8px 14px; font-size: 0.85rem; }
+    .ft-icon-btn { background: none; border: 1px solid var(--border); border-radius: 6px; padding: 7px 10px; font-size: 0.8rem; color: var(--text-secondary); cursor: pointer; }
+    .ft-icon-btn:hover, .ft-icon-btn:focus-visible { border-color: #a3401b; color: #a3401b; }
+    .ft-output { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 16px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.8rem; line-height: 1.55; white-space: pre-wrap; word-break: break-word; max-height: 460px; overflow: auto; margin: 0 0 12px; }
+    .ft-status { font-weight: 600; font-size: 0.9rem; margin: 0 0 8px; }
+    .ft-status.is-good { color: #0b7a5c; }
+    .ft-status.is-bad { color: #a3401b; }
+    .ft-issues { list-style: none; margin: 0 0 12px; padding: 0; font-size: 0.85rem; }
+    .ft-issues li { padding: 6px 10px; border-radius: 6px; margin-bottom: 6px; }
+    .ft-issues .ft-err { background: #fdeee8; color: #7a2d12; }
+    .ft-issues .ft-warn { background: #fff7e0; color: #6b5200; }
+    .ft-issues .ft-info { background: var(--accent-soft); color: #18457f; }
+    .ft-privacy { font-size: 0.88rem; color: var(--text-secondary); margin-top: 10px; }
+    .ft-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+    .ft-tab { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 8px 14px; font-size: 0.86rem; cursor: pointer; color: var(--text-primary); }
+    .ft-tab[aria-selected="true"] { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
+    .ft-tab:focus-visible, .ft-icon-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .ft-check { display: flex; gap: 8px; align-items: center; font-size: 0.9rem; margin: 4px 0 14px; }
+    .ft-help { font-size: 0.8rem; color: var(--text-muted); margin: -6px 0 12px; }
+    .ft-sub { font-weight: 600; font-size: 0.9rem; margin: 6px 0 10px; }
+    @media (max-width: 900px) {
+      .ft-tool { grid-template-columns: 1fr; }
+      .ft-out-panel { position: static; }
+    }
+    @media (max-width: 600px) {
+      .ft-panel { padding: 16px; }
+      .ft-two, .ft-link-row, .ft-rep-row { grid-template-columns: 1fr !important; }
+      .ft-link-row .ft-icon-btn, .ft-rep-row .ft-icon-btn { justify-self: start; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://llmsmarketing.com/free-tools/schema-markup-generator/#webpage",
+      "url": "https://llmsmarketing.com/free-tools/schema-markup-generator/",
+      "name": "Free Schema Markup Generator: JSON-LD for 7 Types",
+      "description": "Free schema markup generator for JSON-LD: Organization, LocalBusiness, Article, FAQPage, Product, BreadcrumbList and Person, checked against Google's docs.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://llmsmarketing.com/assets/images/landing/schema-markup-generator.jpg",
+        "width": 1600,
+        "height": 900
+      },
+      "mainEntity": {
+        "@id": "https://llmsmarketing.com/free-tools/schema-markup-generator/#app"
+      },
+      "breadcrumb": {
+        "@id": "https://llmsmarketing.com/free-tools/schema-markup-generator/#breadcrumb"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://llmsmarketing.com/free-tools/schema-markup-generator/#app",
+      "name": "Schema Markup Generator",
+      "url": "https://llmsmarketing.com/free-tools/schema-markup-generator/",
+      "description": "A free, browser-based tool that generates JSON-LD structured data for Organization, LocalBusiness, Article, FAQPage, Product, BreadcrumbList and Person, flags Google required and recommended properties, removes empty fields and lets you copy the script tag.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any (web browser)",
+      "isAccessibleForFree": true,
+      "image": "https://llmsmarketing.com/assets/images/landing/schema-markup-generator.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/"
+      },
+      "publisher": {
+        "@id": "https://llmsmarketing.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://llmsmarketing.com/free-tools/schema-markup-generator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is schema markup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Schema markup is structured data, written with the schema.org vocabulary, that describes a page in a machine-readable way: who the organization is, what a product costs, who wrote an article. Google recommends the JSON-LD format, a script block placed in the page HTML. Search engines use it to understand content and to decide eligibility for some search features."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will schema markup get me rich results in Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not guaranteed. Google's structured data guidelines say using structured data \"enables a feature to be present, it does not guarantee that it will be present.\" Eligibility also depends on content quality, policy compliance and whether Google still supports the feature. Valid markup that matches visible content is the requirement; the rich result itself is Google's decision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do FAQ rich results still show in Google Search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google stopped showing the FAQ rich result in Google Search on May 7, 2026, and removed its FAQ structured data documentation on June 15, 2026. FAQPage remains valid schema.org vocabulary, so the markup can still help machines read your question and answer content, but do not expect expandable FAQ snippets from it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does schema markup help with ChatGPT or Google AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google's AI optimization guide says structured data is not required for generative AI search and there is no special schema.org markup to add, though it remains a good idea as part of overall SEO. OpenAI, Perplexity and Anthropic have not published how their assistants use schema. Accurate, consistent entity data is a sensible hygiene step, not a guaranteed citation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I paste the JSON-LD code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paste the full script block into the HTML of the page it describes, usually in the head section; JSON-LD in the body also works. In WordPress, use your SEO plugin's custom schema field or a header code setting. Add Organization data to your homepage or About page only, and add Article, Product or BreadcrumbList markup to the matching pages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between the Rich Results Test and the Schema Markup Validator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google's Rich Results Test checks whether a page or code snippet is eligible for the rich results Google currently supports and lists errors against Google's requirements. The Schema Markup Validator, run by schema.org, checks any schema.org type for correct syntax and vocabulary, even types Google does not use for search features. Run both before publishing."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://llmsmarketing.com/free-tools/schema-markup-generator/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://llmsmarketing.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://llmsmarketing.com/free-tools/"},
+        {"@type": "ListItem", "position": 3, "name": "Schema Markup Generator", "item": "https://llmsmarketing.com/free-tools/schema-markup-generator/"}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="svc-hero bg-dots">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/free-tools/">Free Tools</a> <span aria-hidden="true">/</span> <span aria-current="page">Schema Markup Generator</span></nav>
+      <div class="reveal-fade-up" style="max-width: 860px;">
+        <span class="section-label">Free Tool · Schema Markup Generator</span>
+        <h1>Free <em class="accent">Schema Markup Generator</em></h1>
+        <p class="svc-hero-sub">This free schema markup generator writes clean JSON-LD for Organization, LocalBusiness, Article, FAQPage, Product, BreadcrumbList and Person. Pick a type, fill in the fields (Google's required and recommended properties are labeled), then copy the script tag into your page and test it.</p>
+        <p class="ft-privacy">Runs in your browser. Nothing you paste is sent to us.</p>
+      </div>
+
+      <div class="ft-tool" id="ft-schema">
+        <form class="ft-panel" aria-labelledby="ft-form-title" onsubmit="return false;">
+          <h2 id="ft-form-title">1. Choose a schema type</h2>
+          <div class="ft-tabs" id="ft-tabs" role="tablist" aria-label="Schema type"></div>
+          <div class="ft-actions">
+            <button type="button" class="btn btn-secondary ft-sm" data-act="example">Load example</button>
+            <button type="button" class="ft-icon-btn" data-act="clear">Clear this type</button>
+          </div>
+          <h2>2. Fill in the details</h2>
+          <p class="ft-help">Only describe what is visible on the page. Empty fields are left out of the code.</p>
+          <div id="ft-forms"></div>
+        </form>
+
+        <div class="ft-panel ft-out-panel">
+          <h2>3. Your JSON-LD</h2>
+          <div aria-live="polite">
+            <p id="ft-status" class="ft-status"></p>
+            <ul id="ft-issues" class="ft-issues"></ul>
+          </div>
+          <pre id="ft-output" class="ft-output" tabindex="0" aria-label="Generated JSON-LD code"></pre>
+          <div class="ft-actions">
+            <button type="button" class="btn btn-primary ft-sm" data-act="copy">Copy code</button>
+            <button type="button" class="btn btn-secondary ft-sm" data-act="download">Download .json</button>
+          </div>
+          <p class="ft-help" style="margin: 0;">Test it in Google's <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> and the <a href="https://validator.schema.org/" target="_blank" rel="noopener">Schema Markup Validator</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">01 · Definition</span>
+        <h2 class="section-title">What is <em class="accent">schema markup?</em></h2>
+        <p class="define-answer">Schema markup is structured data written with the schema.org vocabulary that tells search engines and other machines exactly what a page describes: an organization, a local business, an article, a product or a person. Google recommends adding it as JSON-LD, a script block in the page HTML, and uses it to understand pages and decide eligibility for some search features.</p>
+        <p>Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" target="_blank" rel="noopener">introduction to structured data</a> says JSON-LD is the recommended format "if your site's setup allows it," and that it can sit in the head or body of the page. This tool outputs JSON-LD only, built with JSON.stringify so quotes, backslashes and special characters are escaped correctly, and with any "&lt;" written as <code>\u003c</code> so pasted text can never close the script tag early.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">02 · How to Use It</span>
+        <h2 class="section-title">How to generate schema markup <em class="accent">in five steps.</em></h2>
+        <p>Start from the page, not the tool: decide what the page is mainly about, then mark up only that.</p>
+        <ol>
+          <li><strong>Pick the type that matches the page.</strong> Organization for your homepage or About page, LocalBusiness for a location page, Article or BlogPosting for posts, Product for product pages, Person for author bios, BreadcrumbList for any page with a visible breadcrumb trail.</li>
+          <li><strong>Fill required fields first.</strong> Red "Required" labels follow Google's documentation for that type; blue "Recommended" labels are optional but useful. Use full https URLs everywhere.</li>
+          <li><strong>Add repeatable rows.</strong> Use the rows for sameAs profile links, opening hours, FAQ pairs and breadcrumb steps. Empty rows are ignored.</li>
+          <li><strong>Clear every "Fix" message.</strong> The checker flags missing required properties, invalid URLs, dates, prices and ratings. Fields with errors are left out of the code rather than output broken.</li>
+          <li><strong>Copy, paste and test.</strong> Paste the script tag into the page, publish, then run the live URL through the Rich Results Test and the Schema Markup Validator. Watch the Enhancements reports in Google Search Console after Google recrawls.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">03 · Which Type?</span>
+        <h2 class="section-title">Which schema type should you use, <em class="accent">and what does Google require?</em></h2>
+        <p>Each type has different rules. This table summarizes Google's documentation as of December 15, 2026.</p>
+      </div>
+      <div class="post-table-wrap reveal-fade-up">
+        <table class="post-table">
+          <thead><tr><th>Type</th><th>Use it on</th><th>Google required</th><th>Key recommended</th><th>Google Search feature today</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://developers.google.com/search/docs/appearance/structured-data/organization" target="_blank" rel="noopener">Organization</a></td><td>Homepage or About page</td><td>None</td><td>name, url, logo, sameAs, address, contact details</td><td>Helps Google disambiguate your organization; can influence logo and knowledge panel details</td></tr>
+            <tr><td><a href="https://developers.google.com/search/docs/appearance/structured-data/local-business" target="_blank" rel="noopener">LocalBusiness</a></td><td>Each location page</td><td>name, address</td><td>telephone, url, geo (5+ decimals), opening hours, priceRange</td><td>Helps Google understand location, hours and contact details</td></tr>
+            <tr><td><a href="https://developers.google.com/search/docs/appearance/structured-data/article" target="_blank" rel="noopener">Article / BlogPosting</a></td><td>Blog posts, news, guides</td><td>None</td><td>headline, image, datePublished, dateModified, author name and url</td><td>Better title, image and date understanding</td></tr>
+            <tr><td><a href="https://developers.google.com/search/docs/appearance/structured-data/product-snippet" target="_blank" rel="noopener">Product</a></td><td>Single product pages</td><td>name, plus one of offers, review or aggregateRating</td><td>price, availability, priceCurrency</td><td>Product snippets with price, stock and ratings</td></tr>
+            <tr><td><a href="https://developers.google.com/search/docs/appearance/structured-data/breadcrumb" target="_blank" rel="noopener">BreadcrumbList</a></td><td>Pages with a visible breadcrumb</td><td>At least 2 items, each with position and name; item URL (optional on the last)</td><td>n/a</td><td>Helps Google understand where the page sits in your site hierarchy</td></tr>
+            <tr><td><a href="https://developers.google.com/search/docs/appearance/structured-data/profile-page" target="_blank" rel="noopener">Person / ProfilePage</a></td><td>Author and team bio pages</td><td>ProfilePage: mainEntity with a name</td><td>image, sameAs, description, alternateName</td><td>Profile page understanding</td></tr>
+            <tr><td>FAQPage</td><td>Pages with visible Q&amp;A</td><td>Documentation removed</td><td>n/a</td><td>None: FAQ rich results ended May 7, 2026</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">04 · FAQ Markup in 2026</span>
+        <h2 class="section-title">FAQ rich results are gone. <em class="accent">Is FAQPage markup still worth it?</em></h2>
+        <p>Sometimes, but not for rich results. Google's <a href="https://developers.google.com/search/updates" target="_blank" rel="noopener">Search Central documentation updates</a> record that the FAQ rich result stopped appearing in Google Search on May 7, 2026, and that Google removed the FAQ structured data documentation on June 15, 2026.</p>
+        <p>FAQPage is still valid schema.org vocabulary, so the tool keeps it. Marking up questions and answers that genuinely appear on the page gives any machine reading your HTML an unambiguous list of question and answer pairs. That can help with understanding, but nobody, including us, can promise it produces a citation or a visual feature. If your FAQ is not visible on the page, do not mark it up: Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" target="_blank" rel="noopener">structured data policies</a> say "Don't mark up content that is not visible to readers of the page."</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">05 · AI Search</span>
+        <h2 class="section-title">Does schema markup help in ChatGPT, Perplexity <em class="accent">and Google AI Mode?</em></h2>
+        <p>Schema is not a requirement for AI answers, but accurate entity data is good hygiene. Here is what is official and what is our view.</p>
+        <h3>Official guidance</h3>
+        <p>Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">AI optimization guide</a> says "Structured data isn't required for generative AI search, and there's no special schema.org markup you need to add," and adds that "it's a good idea to continue using it as part of your overall SEO strategy." The same guide frames optimizing for generative AI search as "still SEO." OpenAI, Anthropic and Perplexity have not published how, or whether, their assistants use schema markup.</p>
+        <h3>Our practitioner view</h3>
+        <p>We treat schema as a consistency tool. When your Organization markup, LocalBusiness details, author Person data and sameAs profile links all say the same thing as your visible pages and third-party profiles, machines have fewer chances to confuse you with another entity. Our guide to <a href="/blog/schema-entity-optimization-llms/">schema and entity optimization for LLMs</a> goes deeper, and our <a href="/free-tools/llms-txt-generator/">llms.txt generator</a> and <a href="/free-tools/ai-crawler-checker/">AI crawler checker</a> cover the other machine-facing basics.</p>
+        <h3>Rules that keep markup safe</h3>
+        <ul class="check-list">
+          <li>Markup must be "a true representation of the page content" (Google's policies). Never add ratings, prices or FAQs that are not on the page.</li>
+          <li>Only use review and rating data from real customers that is shown on the page.</li>
+          <li>Put Organization markup on the homepage or About page; Google says you do not need it on every page.</li>
+          <li>Valid code is not a promise: Google says structured data "does not guarantee" a feature will appear.</li>
+          <li>Retest after redesigns and CMS updates; templates often drop or duplicate script blocks.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">06 · Limits</span>
+        <h2 class="section-title">What this tool does not do, <em class="accent">and key takeaways.</em></h2>
+        <p>The generator checks structure and Google's documented required fields. It cannot see your page, so it cannot confirm that the markup matches visible content, and it does not cover every property or every schema.org type (for example Event, Recipe, Review snippets or merchant listing details such as shipping and returns). For those, start from Google's documentation and validate the result. If you run a large site, a <a href="/services/technical-seo/">technical SEO</a> review of your templates is a better use of time than hand-writing markup page by page.</p>
+        <h3>Key takeaways</h3>
+        <ul>
+          <li>Use JSON-LD, mark up only what is visible, and choose one main type per page plus BreadcrumbList.</li>
+          <li>LocalBusiness needs name and address; Product needs name plus an offer, review or rating; breadcrumbs need two or more items.</li>
+          <li>FAQ rich results no longer show in Google Search; FAQPage markup is optional and never a promise.</li>
+          <li>Schema supports SEO and entity clarity; it does not guarantee rich results or AI citations.</li>
+        </ul>
+        <p style="font-size: 0.9rem; color: var(--text-secondary);"><strong>Methodology and sources:</strong> required and recommended properties come from Google Search Central structured data docs for each type (linked in the table), the FAQ change from Google's documentation updates log, and AI search statements from Google's AI optimization guide, all checked December 15, 2026. The generator was unit-tested to confirm every output parses as JSON, contains no empty fields and escapes unsafe characters. See also our <a href="/blog/technical-seo-checklist/">technical SEO checklist</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <span class="section-label">07 · FAQ</span>
+        <h2 class="section-title">Schema markup generator: <em class="accent">common questions.</em></h2>
+      </div>
+      <div class="faq-static">
+        <details>
+          <summary>What is schema markup?</summary>
+          <p>Schema markup is structured data, written with the schema.org vocabulary, that describes a page in a machine-readable way: who the organization is, what a product costs, who wrote an article. Google recommends the JSON-LD format, a script block placed in the page HTML. Search engines use it to understand content and to decide eligibility for some search features.</p>
+        </details>
+        <details>
+          <summary>Will schema markup get me rich results in Google?</summary>
+          <p>Not guaranteed. Google's structured data guidelines say using structured data "enables a feature to be present, it does not guarantee that it will be present." Eligibility also depends on content quality, policy compliance and whether Google still supports the feature. Valid markup that matches visible content is the requirement; the rich result itself is Google's decision.</p>
+        </details>
+        <details>
+          <summary>Do FAQ rich results still show in Google Search?</summary>
+          <p>No. Google stopped showing the FAQ rich result in Google Search on May 7, 2026, and removed its FAQ structured data documentation on June 15, 2026. FAQPage remains valid schema.org vocabulary, so the markup can still help machines read your question and answer content, but do not expect expandable FAQ snippets from it.</p>
+        </details>
+        <details>
+          <summary>Does schema markup help with ChatGPT or Google AI Overviews?</summary>
+          <p>Google's AI optimization guide says structured data is not required for generative AI search and there is no special schema.org markup to add, though it remains a good idea as part of overall SEO. OpenAI, Perplexity and Anthropic have not published how their assistants use schema. Accurate, consistent entity data is a sensible hygiene step, not a guaranteed citation.</p>
+        </details>
+        <details>
+          <summary>Where do I paste the JSON-LD code?</summary>
+          <p>Paste the full script block into the HTML of the page it describes, usually in the head section; JSON-LD in the body also works. In WordPress, use your SEO plugin's custom schema field or a header code setting. Add Organization data to your homepage or About page only, and add Article, Product or BreadcrumbList markup to the matching pages.</p>
+        </details>
+        <details>
+          <summary>What is the difference between the Rich Results Test and the Schema Markup Validator?</summary>
+          <p>Google's Rich Results Test checks whether a page or code snippet is eligible for the rich results Google currently supports and lists errors against Google's requirements. The Schema Markup Validator, run by schema.org, checks any schema.org type for correct syntax and vocabulary, even types Google does not use for search features. Run both before publishing.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint" id="get-started">
+    <div class="container" style="max-width: 860px;">
+      <section class="lead-box reveal-fade-up" aria-labelledby="lead-title-schema-gen">
+        <span class="lead-eyebrow">Structured data review</span>
+        <h2 id="lead-title-schema-gen" class="lead-title">Want your schema checked across the whole site?</h2>
+        <p class="lead-text">Send us your website. We'll review the structured data on your key templates, flag errors, missing entity data and markup that no longer earns a feature, and reply personally with what to fix first.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="free_tool_schema_markup_generator">
+          <input type="hidden" name="_subject" value="New lead: schema markup generator tool">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/free-tools/schema-markup-generator/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="schemagen-name" class="form-label">Name</label>
+              <input type="text" id="schemagen-name" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="schemagen-email" class="form-label">Email</label>
+              <input type="email" id="schemagen-email" class="form-control" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="schemagen-phone" class="form-label">Phone <span class="lead-optional">(optional)</span></label>
+              <input type="tel" id="schemagen-phone" class="form-control" name="phone" placeholder="(212) 555-0100" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="schemagen-website" class="form-label">Company website</label>
+              <input type="text" id="schemagen-website" class="form-control" name="website" placeholder="yourwebsite.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="schemagen-message" class="form-label">What platform and pages matter most? <span class="lead-optional">(optional)</span></label>
+              <textarea id="schemagen-message" class="form-control" name="message" rows="3" placeholder="e.g. Shopify store with 400 products, or WordPress site with 12 location pages"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Schema Review</button>
+          <p class="lead-note">No spam. Your details go straight to our founder and are never shared.</p>
+        </form>
+      </section>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <span class="section-label">Keep Exploring</span>
+        <h2 class="section-title">Related <em class="accent">tools and guides.</em></h2>
+      </div>
+      <div class="related-links">
+        <a href="/free-tools/"><small>Free tools</small><strong>All Free SEO and AI Tools</strong></a>
+        <a href="/free-tools/llms-txt-generator/"><small>Free tool</small><strong>llms.txt Generator</strong></a>
+        <a href="/free-tools/serp-snippet-preview/"><small>Free tool</small><strong>SERP Snippet Preview</strong></a>
+        <a href="/blog/schema-entity-optimization-llms/"><small>Guide</small><strong>Schema and Entity Optimization for LLMs</strong></a>
+        <a href="/blog/on-page-seo/"><small>Guide</small><strong>On-Page SEO</strong></a>
+        <a href="/services/local-seo/"><small>Related service</small><strong>Local SEO Services</strong></a>
+        <a href="/services/ai-seo/"><small>Related service</small><strong>AI SEO Services</strong></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-contrast final-cta">
+    <div class="container">
+      <div class="final-cta-content reveal-fade-up">
+        <h2>Make your site easy for <em class="accent">search engines and AI to understand.</em></h2>
+        <p>We fix structured data, entity signals and technical SEO for US businesses so Google, ChatGPT and Perplexity can read your pages correctly. No guaranteed rankings or rich results, just accurate, maintainable markup.</p>
+        <div class="final-cta-actions">
+          <a href="#get-started" class="btn btn-primary">Request my schema review</a>
+          <a href="/book-a-call/" class="btn btn-secondary">Book a strategy call</a>
+        </div>
+        <p class="cta-note">The call is with our founder, <a href="/author/mohd-adil-kazmi/">Mohd Adil Kazmi</a>, not a sales rep. Prefer email? Write to <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a> or see our <a href="/services/seo/">SEO services</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+            <p>Founder: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/llms-marketing/" class="linkedin-link" aria-label="LLM's Marketing on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+  <script>
+  /* FT-CORE-START */
+  var FT_DAYS = {
+    'Monday-Friday': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    'Saturday-Sunday': ['Saturday', 'Sunday'],
+    'Every day': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+    'Monday': ['Monday'], 'Tuesday': ['Tuesday'], 'Wednesday': ['Wednesday'], 'Thursday': ['Thursday'],
+    'Friday': ['Friday'], 'Saturday': ['Saturday'], 'Sunday': ['Sunday']
+  };
+  function ftStr(v) { return String(v == null ? '' : v).replace(/\r\n?/g, '\n').trim(); }
+  function ftIsEmpty(v) {
+    if (v == null) return true;
+    if (typeof v === 'string') return v.trim() === '';
+    if (typeof v === 'number') return !isFinite(v);
+    if (Array.isArray(v)) return v.length === 0;
+    if (typeof v === 'object') {
+      return Object.keys(v).filter(function (k) { return k !== '@type' && k !== '@context'; }).length === 0;
+    }
+    return false;
+  }
+  function ftClean(v) {
+    if (Array.isArray(v)) {
+      return v.map(ftClean).filter(function (x) { return !ftIsEmpty(x); });
+    }
+    if (v && typeof v === 'object') {
+      var o = {};
+      Object.keys(v).forEach(function (k) {
+        var c = ftClean(v[k]);
+        if (!ftIsEmpty(c)) o[k] = c;
+      });
+      return o;
+    }
+    if (typeof v === 'string') return v.trim();
+    return v;
+  }
+  function ftUrlState(u) {
+    u = ftStr(u);
+    if (!u) return 'empty';
+    if (/\s/.test(u)) return 'bad';
+    var p;
+    try { p = new URL(u); } catch (e) { return 'bad'; }
+    if (p.protocol !== 'https:' && p.protocol !== 'http:') return 'bad';
+    if (!/\./.test(p.hostname)) return 'bad';
+    return p.protocol === 'http:' ? 'http' : 'ok';
+  }
+  function ftUrl(u) { var s = ftUrlState(u); return s === 'ok' || s === 'http' ? ftStr(u) : ''; }
+  function ftNum(v) {
+    var s = ftStr(v);
+    if (!/^-?\d+(\.\d+)?$/.test(s)) return null;
+    return Number(s);
+  }
+  function ftLines(v) {
+    return ftStr(v).split('\n').map(ftStr).filter(function (x) { return ftUrlState(x) === 'ok' || ftUrlState(x) === 'http'; });
+  }
+  function ftDate(v) { var s = ftStr(v); return /^\d{4}-\d{2}-\d{2}$/.test(s) ? s : ''; }
+  function ftTime(v) {
+    var s = ftStr(v);
+    if (/^\d{2}:\d{2}$/.test(s)) return s + ':00';
+    return /^\d{2}:\d{2}:\d{2}$/.test(s) ? s : '';
+  }
+  function ftOne(a) { return a.length === 1 ? a[0] : a; }
+  function ftAddress(d) {
+    return {
+      '@type': 'PostalAddress',
+      streetAddress: d.street, addressLocality: d.city, addressRegion: d.region,
+      postalCode: d.zip, addressCountry: (d.street || d.city || d.region || d.zip) ? d.country : ''
+    };
+  }
+  function ftRows(d, key) { return (d.rows && d.rows[key]) || []; }
+  function ftSameAs(d) {
+    return ftRows(d, 'sameAs').map(function (r) { return ftUrl(r.url); }).filter(Boolean);
+  }
+  function buildSchema(type, d) {
+    d = d || {};
+    var ctx = 'https://schema.org', o;
+    if (type === 'Organization') {
+      o = {
+        '@context': ctx, '@type': d.orgType || 'Organization', name: d.name, alternateName: d.alternateName,
+        url: ftUrl(d.url), logo: ftUrl(d.logo), description: d.description, email: d.email, telephone: d.telephone,
+        foundingDate: ftDate(d.foundingDate), address: ftAddress(d), sameAs: ftSameAs(d)
+      };
+    } else if (type === 'LocalBusiness') {
+      var lat = ftNum(d.lat), lng = ftNum(d.lng);
+      o = {
+        '@context': ctx, '@type': d.lbType || 'LocalBusiness', name: d.name, image: ftUrl(d.image), url: ftUrl(d.url),
+        telephone: d.telephone, priceRange: d.priceRange, address: ftAddress(d),
+        geo: (lat !== null && lng !== null) ? { '@type': 'GeoCoordinates', latitude: lat, longitude: lng } : null,
+        openingHoursSpecification: ftRows(d, 'hours').filter(function (h) {
+          return FT_DAYS[h.days] && ftTime(h.opens) && ftTime(h.closes);
+        }).map(function (h) {
+          return { '@type': 'OpeningHoursSpecification', dayOfWeek: ftOne(FT_DAYS[h.days]), opens: ftTime(h.opens), closes: ftTime(h.closes) };
+        }),
+        sameAs: ftSameAs(d)
+      };
+    } else if (type === 'Article') {
+      o = {
+        '@context': ctx, '@type': d.artType || 'BlogPosting', headline: d.headline, description: d.description,
+        image: ftLines(d.images), datePublished: ftDate(d.datePublished), dateModified: ftDate(d.dateModified),
+        author: ftStr(d.authorName) ? { '@type': d.authorType || 'Person', name: d.authorName, url: ftUrl(d.authorUrl) } : null,
+        publisher: ftStr(d.publisherName) ? { '@type': 'Organization', name: d.publisherName, logo: ftUrl(d.publisherLogo) ? { '@type': 'ImageObject', url: ftUrl(d.publisherLogo) } : null } : null,
+        mainEntityOfPage: ftUrl(d.pageUrl) ? { '@type': 'WebPage', '@id': ftUrl(d.pageUrl) } : null
+      };
+    } else if (type === 'FAQPage') {
+      o = {
+        '@context': ctx, '@type': 'FAQPage',
+        mainEntity: ftRows(d, 'faq').filter(function (r) { return ftStr(r.q) && ftStr(r.a); }).map(function (r) {
+          return { '@type': 'Question', name: r.q, acceptedAnswer: { '@type': 'Answer', text: r.a } };
+        })
+      };
+    } else if (type === 'Product') {
+      var price = ftNum(d.price), rv = ftNum(d.ratingValue), rc = ftNum(d.reviewCount);
+      o = {
+        '@context': ctx, '@type': 'Product', name: d.name, description: d.description, image: ftLines(d.images),
+        sku: d.sku, gtin: d.gtin, brand: ftStr(d.brand) ? { '@type': 'Brand', name: d.brand } : null,
+        offers: price !== null ? {
+          '@type': 'Offer', url: ftUrl(d.offerUrl), price: price, priceCurrency: ftStr(d.currency).toUpperCase() || 'USD',
+          availability: d.availability ? 'https://schema.org/' + d.availability : '',
+          itemCondition: d.condition ? 'https://schema.org/' + d.condition : '',
+          priceValidUntil: ftDate(d.priceValidUntil)
+        } : null,
+        aggregateRating: (rv !== null && rc !== null && rc > 0) ? { '@type': 'AggregateRating', ratingValue: rv, reviewCount: Math.round(rc), bestRating: ftNum(d.bestRating) } : null
+      };
+    } else if (type === 'BreadcrumbList') {
+      var crumbs = ftRows(d, 'crumbs').filter(function (r) { return ftStr(r.name); });
+      o = {
+        '@context': ctx, '@type': 'BreadcrumbList',
+        itemListElement: crumbs.map(function (r, i) {
+          return { '@type': 'ListItem', position: i + 1, name: r.name, item: ftUrl(r.url) };
+        })
+      };
+    } else if (type === 'Person') {
+      var person = {
+        '@type': 'Person', name: d.name, alternateName: d.alternateName, jobTitle: d.jobTitle, description: d.description,
+        url: ftUrl(d.url), image: ftUrl(d.image),
+        worksFor: ftStr(d.worksFor) ? { '@type': 'Organization', name: d.worksFor, url: ftUrl(d.worksForUrl) } : null,
+        sameAs: ftSameAs(d)
+      };
+      if (d.profilePage) {
+        o = { '@context': ctx, '@type': 'ProfilePage', dateModified: ftDate(d.dateModified), mainEntity: person };
+      } else {
+        person['@context'] = ctx;
+        o = { '@context': ctx };
+        Object.keys(person).forEach(function (k) { if (k !== '@context') o[k] = person[k]; });
+      }
+    } else {
+      throw new Error('Unknown type: ' + type);
+    }
+    return ftClean(o);
+  }
+  function validateSchema(type, d) {
+    d = d || {};
+    var out = [];
+    function err(m) { out.push({ level: 'error', msg: m }); }
+    function warn(m) { out.push({ level: 'warn', msg: m }); }
+    function info(m) { out.push({ level: 'info', msg: m }); }
+    function url(label, v) {
+      var s = ftUrlState(v);
+      if (s === 'bad') err(label + ' must be a full URL starting with https:// (it was left out).');
+      if (s === 'http') warn(label + ' uses http://. Use the https:// version if your site has one.');
+    }
+    function date(label, v) { if (ftStr(v) && !ftDate(v)) err(label + ' must be a date in YYYY-MM-DD format.'); }
+    function rec(label, v) { if (!ftStr(v)) warn('Recommended by Google: add ' + label + '.'); }
+    function phone(v) { if (ftStr(v) && !/^\+/.test(ftStr(v))) warn('Telephone: include the country code, e.g. +1-212-555-0100.'); }
+    function sameAs() {
+      ftRows(d, 'sameAs').forEach(function (r, i) { url('Profile link ' + (i + 1), r.url); });
+    }
+    function lines(label, v) {
+      ftStr(v).split('\n').map(ftStr).filter(Boolean).forEach(function (x, i) { url(label + ' ' + (i + 1), x); });
+    }
+    if (type === 'Organization') {
+      rec('name', d.name); url('Website URL', d.url); rec('url', d.url); url('Logo URL', d.logo); rec('logo', d.logo);
+      phone(d.telephone); date('Founding date', d.foundingDate); sameAs();
+      if (d.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(ftStr(d.email))) err('Email does not look valid.');
+      info('Google has no required properties for Organization. Place it on your homepage or About page, not every page.');
+    } else if (type === 'LocalBusiness') {
+      if (!ftStr(d.name)) err('Name is required by Google for LocalBusiness.');
+      if (!(ftStr(d.street) || ftStr(d.city) || ftStr(d.region) || ftStr(d.zip))) err('Address is required by Google for LocalBusiness.');
+      else {
+        if (!ftStr(d.street)) warn('Address: add the street address.');
+        if (!ftStr(d.city)) warn('Address: add the city.');
+        if (!ftStr(d.region)) warn('Address: add the state.');
+        if (!ftStr(d.zip)) warn('Address: add the ZIP code.');
+      }
+      url('Website URL', d.url); url('Image URL', d.image); rec('telephone', d.telephone); phone(d.telephone); rec('url', d.url);
+      if (ftStr(d.priceRange).length >= 100) err('Price range must be under 100 characters or Google will not show it.');
+      if (ftStr(d.lat) || ftStr(d.lng)) {
+        if (ftNum(d.lat) === null || ftNum(d.lng) === null) err('Latitude and longitude must both be numbers, e.g. 30.26715 and -97.74306.');
+        else {
+          if (Math.abs(ftNum(d.lat)) > 90 || Math.abs(ftNum(d.lng)) > 180) err('Latitude or longitude is out of range.');
+          if ((ftStr(d.lat).split('.')[1] || '').length < 5 || (ftStr(d.lng).split('.')[1] || '').length < 5) warn('Google recommends at least 5 decimal places for latitude and longitude.');
+        }
+      }
+      ftRows(d, 'hours').forEach(function (h, i) {
+        var any = ftStr(h.opens) || ftStr(h.closes);
+        if (any && !(ftTime(h.opens) && ftTime(h.closes))) err('Hours row ' + (i + 1) + ': add both an opening and a closing time.');
+      });
+      sameAs();
+    } else if (type === 'Article') {
+      rec('a headline', d.headline); rec('at least one image', d.images); rec('the publish date', d.datePublished); rec('an author name', d.authorName);
+      lines('Image', d.images); url('Author URL', d.authorUrl); url('Publisher logo', d.publisherLogo); url('Page URL', d.pageUrl);
+      date('Date published', d.datePublished); date('Date modified', d.dateModified);
+      if (ftDate(d.datePublished) && ftDate(d.dateModified) && d.dateModified < d.datePublished) err('Date modified is earlier than date published.');
+      if (/^\s*(by|posted by)\b/i.test(ftStr(d.authorName)) || /,| and /.test(ftStr(d.authorName))) warn('Author name: Google asks for the name only, one author per entry (no "By", titles or multiple names).');
+      if (ftStr(d.authorName) && !ftStr(d.authorUrl)) warn('Recommended by Google: add an author URL (a bio or profile page).');
+      info('Google has no required properties for Article. Add the ones that apply to the visible article.');
+    } else if (type === 'FAQPage') {
+      var n = 0;
+      ftRows(d, 'faq').forEach(function (r, i) {
+        var q = ftStr(r.q), a = ftStr(r.a);
+        if (q && a) n++;
+        else if (q || a) err('FAQ ' + (i + 1) + ': add both a question and an answer (it was left out).');
+      });
+      if (!n) err('Add at least one question with an answer.');
+      info('FAQ rich results no longer appear in Google Search (since May 7, 2026). The markup is still valid schema.org, but expect no rich result.');
+      info('Only mark up questions and answers that are visible on the page.');
+    } else if (type === 'Product') {
+      if (!ftStr(d.name)) err('Name is required by Google for Product.');
+      var hasPrice = ftStr(d.price) !== '', hasRating = ftStr(d.ratingValue) !== '' || ftStr(d.reviewCount) !== '';
+      if (hasPrice && ftNum(d.price) === null) err('Price must be a number like 34.99 (no $ sign or commas).');
+      if (hasRating && (ftNum(d.ratingValue) === null || ftNum(d.reviewCount) === null || ftNum(d.reviewCount) <= 0)) err('Rating needs a numeric rating value and a review count above 0.');
+      if (ftNum(d.price) === null && !(ftNum(d.ratingValue) !== null && ftNum(d.reviewCount) > 0)) err('Google requires one of offers (price), review or aggregateRating for product snippets.');
+      if (ftNum(d.ratingValue) !== null && ftNum(d.bestRating || 5) !== null && ftNum(d.ratingValue) > ftNum(d.bestRating || 5)) err('Rating value is higher than the best possible rating.');
+      if (ftStr(d.currency) && !/^[A-Za-z]{3}$/.test(ftStr(d.currency))) err('Currency must be a 3-letter ISO 4217 code such as USD.');
+      if (hasPrice && !ftStr(d.availability)) warn('Recommended by Google: add availability.');
+      if (hasRating) info('Only add ratings that come from real customer reviews shown on this page.');
+      lines('Image', d.images); url('Offer URL', d.offerUrl); date('Price valid until', d.priceValidUntil); rec('at least one image', d.images);
+    } else if (type === 'BreadcrumbList') {
+      var rows = ftRows(d, 'crumbs').filter(function (r) { return ftStr(r.name) || ftStr(r.url); });
+      var named = rows.filter(function (r) { return ftStr(r.name); });
+      rows.forEach(function (r, i) { if (!ftStr(r.name)) err('Breadcrumb ' + (i + 1) + ': add a name (it was left out).'); });
+      if (named.length < 2) err('Google needs at least two breadcrumbs.');
+      named.forEach(function (r, i) {
+        url('Breadcrumb "' + ftStr(r.name) + '" URL', r.url);
+        if (i < named.length - 1 && !ftUrl(r.url)) err('Breadcrumb "' + ftStr(r.name) + '" needs a URL (only the last item may omit it).');
+      });
+    } else if (type === 'Person') {
+      if (!ftStr(d.name)) err(d.profilePage ? 'Name is required by Google for the ProfilePage main entity.' : 'Add a name.');
+      url('Profile URL', d.url); url('Image URL', d.image); url('Employer URL', d.worksForUrl); date('Date modified', d.dateModified);
+      sameAs();
+      if (!d.profilePage) info('Tip: on a dedicated author or team bio page, tick "Wrap in ProfilePage", which Google documents for profile pages.');
+    }
+    return out;
+  }
+  function toScriptTag(obj) {
+    var json = JSON.stringify(obj, null, 2)
+      .replace(/</g, '\\u003c')
+      .replace(/\u2028/g, '\\u2028')
+      .replace(/\u2029/g, '\\u2029');
+    return '<script type="application/' + 'ld+json">\n' + json + '\n</' + 'script>';
+  }
+  /* FT-CORE-END */
+
+  (function () {
+    var root = document.getElementById('ft-schema');
+    if (!root) return;
+    var REQ = '<span class="ft-badge ft-badge--req">Required</span>', REC = '<span class="ft-badge ft-badge--rec">Recommended</span>';
+    var ADDR = [
+      { k: 'street', l: 'Street address', ac: 'street-address' }, { k: 'city', l: 'City', ac: 'address-level2' },
+      { k: 'region', l: 'State', ac: 'address-level1', ph: 'NY' }, { k: 'zip', l: 'ZIP code', ac: 'postal-code' },
+      { k: 'country', l: 'Country code', ph: 'US', def: 'US' }
+    ];
+    var SAMEAS = { k: 'sameAs', l: 'Profiles (sameAs): LinkedIn, Wikipedia, Crunchbase, social', cols: [{ k: 'url', l: 'Profile URL', t: 'url', ph: 'https://www.linkedin.com/company/...' }] };
+    var TYPES = {
+      Organization: {
+        label: 'Organization',
+        fields: [
+          { k: 'orgType', l: 'Type', t: 'select', o: ['Organization', 'Corporation', 'OnlineStore', 'NGO', 'EducationalOrganization', 'MedicalOrganization'] },
+          { k: 'name', l: 'Name', b: REC }, { k: 'alternateName', l: 'Alternate name' },
+          { k: 'url', l: 'Website URL', t: 'url', b: REC }, { k: 'logo', l: 'Logo URL', t: 'url', b: REC },
+          { k: 'description', l: 'Description', t: 'textarea', full: 1 },
+          { k: 'email', l: 'Email', t: 'email' }, { k: 'telephone', l: 'Telephone', ph: '+1-212-555-0100' },
+          { k: 'foundingDate', l: 'Founding date', t: 'date' }
+        ],
+        addr: true, reps: [SAMEAS],
+        ex: { orgType: 'Organization', name: 'Brightline Analytics', alternateName: 'Brightline', url: 'https://www.example.com/', logo: 'https://www.example.com/images/logo.png', description: 'Brightline Analytics builds revenue dashboards for US subscription businesses.', email: 'hello@example.com', telephone: '+1-212-555-0148', foundingDate: '2019-03-01', street: '100 Example Ave, Suite 400', city: 'New York', region: 'NY', zip: '10016', country: 'US', rows: { sameAs: [{ url: 'https://www.linkedin.com/company/example' }, { url: 'https://www.crunchbase.com/organization/example' }] } }
+      },
+      LocalBusiness: {
+        label: 'LocalBusiness',
+        fields: [
+          { k: 'lbType', l: 'Business type', t: 'select', o: ['LocalBusiness', 'Dentist', 'Physician', 'MedicalClinic', 'Attorney', 'Restaurant', 'Plumber', 'Electrician', 'HVACBusiness', 'RoofingContractor', 'AutoRepair', 'RealEstateAgent', 'AccountingService', 'HomeAndConstructionBusiness', 'Store'] },
+          { k: 'name', l: 'Business name', b: REQ }, { k: 'url', l: 'Location page URL', t: 'url', b: REC },
+          { k: 'telephone', l: 'Telephone', ph: '+1-512-555-0142', b: REC }, { k: 'image', l: 'Image URL', t: 'url' },
+          { k: 'priceRange', l: 'Price range', ph: '$$ or $100-300' },
+          { k: 'lat', l: 'Latitude', ph: '30.26715', im: 'decimal' }, { k: 'lng', l: 'Longitude', ph: '-97.74306', im: 'decimal' }
+        ],
+        addr: true, addrBadge: REQ,
+        reps: [
+          { k: 'hours', l: 'Opening hours', cols: [{ k: 'days', l: 'Days', t: 'select', o: Object.keys(FT_DAYS) }, { k: 'opens', l: 'Opens', t: 'time' }, { k: 'closes', l: 'Closes', t: 'time' }] },
+          SAMEAS
+        ],
+        ex: { lbType: 'Dentist', name: 'Maple Street Family Dental', url: 'https://www.example.com/austin/', telephone: '+1-512-555-0142', image: 'https://www.example.com/images/office.jpg', priceRange: '$$', lat: '30.26715', lng: '-97.74306', street: '1200 Maple St', city: 'Austin', region: 'TX', zip: '78701', country: 'US', rows: { hours: [{ days: 'Monday-Friday', opens: '08:00', closes: '17:00' }, { days: 'Saturday', opens: '09:00', closes: '13:00' }], sameAs: [{ url: 'https://www.facebook.com/example' }] } }
+      },
+      Article: {
+        label: 'Article / BlogPosting',
+        fields: [
+          { k: 'artType', l: 'Type', t: 'select', o: ['BlogPosting', 'Article', 'NewsArticle'] },
+          { k: 'headline', l: 'Headline', b: REC, full: 1 }, { k: 'description', l: 'Description', t: 'textarea', full: 1 },
+          { k: 'images', l: 'Image URLs (one per line)', t: 'textarea', b: REC, full: 1, ph: 'https://www.example.com/images/cover-16x9.jpg' },
+          { k: 'datePublished', l: 'Date published', t: 'date', b: REC }, { k: 'dateModified', l: 'Date modified', t: 'date', b: REC },
+          { k: 'authorType', l: 'Author type', t: 'select', o: ['Person', 'Organization'] },
+          { k: 'authorName', l: 'Author name', b: REC }, { k: 'authorUrl', l: 'Author URL (bio page)', t: 'url', b: REC },
+          { k: 'publisherName', l: 'Publisher name' }, { k: 'publisherLogo', l: 'Publisher logo URL', t: 'url' },
+          { k: 'pageUrl', l: 'Article URL', t: 'url' }
+        ],
+        ex: { artType: 'BlogPosting', headline: 'How to Choose a Family Dentist in Austin', description: 'Seven questions to ask before booking a first visit, from insurance to emergency hours.', images: 'https://www.example.com/images/dentist-guide-16x9.jpg\nhttps://www.example.com/images/dentist-guide-4x3.jpg', datePublished: '2026-12-15', dateModified: '2026-12-15', authorType: 'Person', authorName: 'Jane Doe', authorUrl: 'https://www.example.com/team/jane-doe/', publisherName: 'Maple Street Family Dental', publisherLogo: 'https://www.example.com/images/logo.png', pageUrl: 'https://www.example.com/blog/choose-a-family-dentist/' }
+      },
+      FAQPage: {
+        label: 'FAQPage',
+        fields: [],
+        reps: [{ k: 'faq', l: 'Questions and answers (must match the visible page)', cols: [{ k: 'q', l: 'Question' }, { k: 'a', l: 'Answer', t: 'textarea' }] }],
+        ex: { rows: { faq: [
+          { q: 'Do you accept new patients?', a: 'Yes. We accept new patients of all ages Monday through Saturday.' },
+          { q: 'Which insurance plans do you take?', a: 'We are in network with most major PPO dental plans. Call us with your plan name to confirm coverage.' },
+          { q: 'Do you offer emergency appointments?', a: 'We keep same-day slots for dental emergencies on weekdays. Call before 10 a.m. for the best chance of a same-day visit.' }
+        ] } }
+      },
+      Product: {
+        label: 'Product',
+        fields: [
+          { k: 'name', l: 'Product name', b: REQ, full: 1 }, { k: 'description', l: 'Description', t: 'textarea', full: 1 },
+          { k: 'images', l: 'Image URLs (one per line)', t: 'textarea', full: 1 },
+          { k: 'brand', l: 'Brand' }, { k: 'sku', l: 'SKU' }, { k: 'gtin', l: 'GTIN (UPC/EAN)' },
+          { k: 'price', l: 'Price (number)', ph: '34.99', im: 'decimal', b: '<span class="ft-badge ft-badge--req">Offer, rating or review</span>' },
+          { k: 'currency', l: 'Currency', ph: 'USD', def: 'USD' },
+          { k: 'availability', l: 'Availability', t: 'select', o: ['', 'InStock', 'OutOfStock', 'PreOrder', 'BackOrder', 'LimitedAvailability', 'Discontinued'], b: REC },
+          { k: 'condition', l: 'Condition', t: 'select', o: ['', 'NewCondition', 'UsedCondition', 'RefurbishedCondition'] },
+          { k: 'priceValidUntil', l: 'Price valid until', t: 'date' }, { k: 'offerUrl', l: 'Product page URL', t: 'url' },
+          { k: 'ratingValue', l: 'Average rating', ph: '4.6', im: 'decimal' }, { k: 'reviewCount', l: 'Review count', ph: '128', im: 'numeric' },
+          { k: 'bestRating', l: 'Best possible rating', ph: '5', im: 'numeric' }
+        ],
+        ex: { name: 'Trailhead Insulated Water Bottle, 32 oz', description: 'Double-wall stainless steel bottle that keeps drinks cold for 24 hours.', images: 'https://www.example.com/images/bottle-front.jpg', brand: 'Trailhead', sku: 'TH-32-BLU', gtin: '', price: '34.99', currency: 'USD', availability: 'InStock', condition: 'NewCondition', priceValidUntil: '', offerUrl: 'https://www.example.com/products/insulated-bottle-32oz/', ratingValue: '4.6', reviewCount: '128', bestRating: '5' }
+      },
+      BreadcrumbList: {
+        label: 'BreadcrumbList',
+        fields: [],
+        reps: [{ k: 'crumbs', l: 'Breadcrumb trail (top level first)', cols: [{ k: 'name', l: 'Name' }, { k: 'url', l: 'URL', t: 'url' }] }],
+        ex: { rows: { crumbs: [{ name: 'Home', url: 'https://www.example.com/' }, { name: 'Blog', url: 'https://www.example.com/blog/' }, { name: 'How to Choose a Family Dentist', url: 'https://www.example.com/blog/choose-a-family-dentist/' }] } }
+      },
+      Person: {
+        label: 'Person',
+        fields: [
+          { k: 'name', l: 'Full name', b: REQ }, { k: 'alternateName', l: 'Alternate name or handle' },
+          { k: 'jobTitle', l: 'Job title' }, { k: 'url', l: 'Profile or bio URL', t: 'url' },
+          { k: 'image', l: 'Photo URL', t: 'url' }, { k: 'description', l: 'Short bio', t: 'textarea', full: 1 },
+          { k: 'worksFor', l: 'Employer name' }, { k: 'worksForUrl', l: 'Employer URL', t: 'url' },
+          { k: 'profilePage', l: 'Wrap in ProfilePage (for a dedicated bio page)', t: 'checkbox', full: 1 },
+          { k: 'dateModified', l: 'Profile last updated (ProfilePage only)', t: 'date' }
+        ],
+        reps: [SAMEAS],
+        ex: { name: 'Jane Doe', alternateName: '', jobTitle: 'Lead Dentist', url: 'https://www.example.com/team/jane-doe/', image: 'https://www.example.com/images/jane-doe.jpg', description: 'Jane Doe, DDS, has practiced family dentistry in Austin since 2012.', worksFor: 'Maple Street Family Dental', worksForUrl: 'https://www.example.com/', profilePage: true, dateModified: '2026-12-15', rows: { sameAs: [{ url: 'https://www.linkedin.com/in/example' }] } }
+      }
+    };
+    var order = Object.keys(TYPES);
+    var current = 'Organization';
+    var tabsEl = document.getElementById('ft-tabs');
+    var formsEl = document.getElementById('ft-forms');
+    var outEl = document.getElementById('ft-output');
+    var issuesEl = document.getElementById('ft-issues');
+    var statusEl = document.getElementById('ft-status');
+    var uid = 0, lastCode = '';
+    function idAttr(v) { return 'id' + '="' + v + '"'; }
+    function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    function control(id, f, val) {
+      var t = f.t || 'text', ph = f.ph ? ' placeholder="' + esc(f.ph) + '"' : '', im = f.im ? ' inputmode="' + f.im + '"' : '';
+      if (t === 'select') {
+        return '<select ' + idAttr(id) + ' class="form-control" data-k="' + f.k + '">' + f.o.map(function (o) {
+          return '<option value="' + esc(o) + '"' + (o === val ? ' selected' : '') + '>' + esc(o || 'Not set') + '</option>';
+        }).join('') + '</select>';
+      }
+      if (t === 'textarea') return '<textarea ' + idAttr(id) + ' class="form-control" rows="2" data-k="' + f.k + '"' + ph + '>' + esc(val) + '</textarea>';
+      var type = t === 'url' ? 'url' : t === 'email' ? 'email' : t === 'date' ? 'date' : t === 'time' ? 'time' : 'text';
+      return '<input ' + idAttr(id) + ' class="form-control" type="' + type + '" data-k="' + f.k + '" value="' + esc(val) + '"' + ph + im + (t === 'url' ? ' inputmode="url"' : '') + '>';
+    }
+    function field(f, val) {
+      var id = 'fts' + (++uid);
+      if (f.t === 'checkbox') {
+        return '<div class="ft-field" style="grid-column: 1 / -1;"><label class="ft-check" for="' + id + '"><input ' + idAttr(id) + ' type="checkbox" data-k="' + f.k + '"' + (val ? ' checked' : '') + '> ' + esc(f.l) + '</label></div>';
+      }
+      return '<div class="ft-field"' + (f.full ? ' style="grid-column: 1 / -1;"' : '') + '><label for="' + id + '">' + esc(f.l) + ' ' + (f.b || '') + '</label>' + control(id, f, val == null ? (f.def || '') : val) + '</div>';
+    }
+    function repRow(rep, r) {
+      r = r || {};
+      var d = document.createElement('div');
+      d.className = 'ft-rep-row';
+      d.style.gridTemplateColumns = rep.cols.length === 1 ? '1fr auto' : rep.cols.length === 2 ? '1fr 1.4fr auto' : '1.2fr 1fr 1fr auto';
+      d.innerHTML = rep.cols.map(function (c) { return field(c, r[c.k]); }).join('') +
+        '<button type="button" class="ft-icon-btn" data-act="del-row" aria-label="Remove this row">Remove</button>';
+      return d;
+    }
+    function buildPanel(type, data) {
+      var cfg = TYPES[type];
+      data = data || {};
+      var p = document.createElement('div');
+      p.className = 'ft-type-panel';
+      p.id = 'ft-panel-' + type;
+      p.setAttribute('role', 'tabpanel');
+      p.setAttribute('aria-labelledby', 'ft-tab-' + type);
+      var h = '';
+      if (cfg.fields.length) h += '<div class="ft-two">' + cfg.fields.map(function (f) { return field(f, data[f.k]); }).join('') + '</div>';
+      if (cfg.addr) {
+        h += '<fieldset class="ft-card"><legend>Address ' + (cfg.addrBadge || '') + '</legend><div class="ft-two">' +
+          ADDR.map(function (f) { return field({ k: f.k, l: f.l, ph: f.ph, def: f.def }, data[f.k]); }).join('') + '</div></fieldset>';
+      }
+      (cfg.reps || []).forEach(function (rep) {
+        h += '<fieldset class="ft-card" data-rep="' + rep.k + '"><legend>' + esc(rep.l) + '</legend><div class="ft-rep-rows"></div>' +
+          '<div class="ft-row-actions"><button type="button" class="btn btn-secondary ft-sm" data-act="add-row">+ Add row</button></div></fieldset>';
+      });
+      p.innerHTML = h;
+      (cfg.reps || []).forEach(function (rep) {
+        var wrap = p.querySelector('[data-rep="' + rep.k + '"] .ft-rep-rows');
+        var rows = (data.rows && data.rows[rep.k] && data.rows[rep.k].length) ? data.rows[rep.k] : [{}];
+        rows.forEach(function (r) { wrap.appendChild(repRow(rep, r)); });
+      });
+      return p;
+    }
+    function collect(type) {
+      var p = document.getElementById('ft-panel-' + type), d = { rows: {} };
+      Array.prototype.forEach.call(p.querySelectorAll('[data-k]'), function (el) {
+        if (el.closest('.ft-rep-row')) return;
+        d[el.getAttribute('data-k')] = el.type === 'checkbox' ? el.checked : el.value;
+      });
+      Array.prototype.forEach.call(p.querySelectorAll('[data-rep]'), function (fs) {
+        d.rows[fs.getAttribute('data-rep')] = Array.prototype.map.call(fs.querySelectorAll('.ft-rep-row'), function (row) {
+          var r = {};
+          Array.prototype.forEach.call(row.querySelectorAll('[data-k]'), function (el) { r[el.getAttribute('data-k')] = el.value; });
+          return r;
+        });
+      });
+      return d;
+    }
+    function render() {
+      var d = collect(current);
+      var obj = buildSchema(current, d), issues = validateSchema(current, d);
+      lastCode = toScriptTag(obj);
+      outEl.textContent = lastCode;
+      var errs = issues.filter(function (i) { return i.level === 'error'; }).length;
+      var cls = { error: 'ft-err', warn: 'ft-warn', info: 'ft-info' }, tag = { error: 'Fix:', warn: 'Tip:', info: 'Note:' };
+      issuesEl.innerHTML = issues.map(function (i) { return '<li class="' + cls[i.level] + '"><strong>' + tag[i.level] + '</strong> ' + esc(i.msg) + '</li>'; }).join('');
+      statusEl.textContent = errs ? errs + (errs === 1 ? ' issue' : ' issues') + ' to fix before you publish.' : 'Valid JSON-LD for ' + TYPES[current].label + '. Empty fields are left out.';
+      statusEl.className = 'ft-status ' + (errs ? 'is-bad' : 'is-good');
+    }
+    function select(type, focus) {
+      current = type;
+      order.forEach(function (t) {
+        var tab = document.getElementById('ft-tab-' + t), panel = document.getElementById('ft-panel-' + t);
+        var on = t === type;
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.tabIndex = on ? 0 : -1;
+        panel.hidden = !on;
+      });
+      if (focus) document.getElementById('ft-tab-' + type).focus();
+      render();
+    }
+    function resetPanel(type, data) {
+      var old = document.getElementById('ft-panel-' + type);
+      var p = buildPanel(type, data);
+      p.hidden = old ? old.hidden : type !== current;
+      if (old) formsEl.replaceChild(p, old); else formsEl.appendChild(p);
+    }
+    tabsEl.innerHTML = order.map(function (t) {
+      return '<button type="button" role="tab" class="ft-tab" id="ft-tab-' + t + '" aria-controls="ft-panel-' + t + '" data-type="' + t + '">' + esc(TYPES[t].label) + '</button>';
+    }).join('');
+    order.forEach(function (t) { resetPanel(t, TYPES[t].ex); });
+    tabsEl.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-type]');
+      if (b) select(b.getAttribute('data-type'));
+    });
+    tabsEl.addEventListener('keydown', function (e) {
+      var i = order.indexOf(current);
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); select(order[(i + 1) % order.length], true); }
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); select(order[(i - 1 + order.length) % order.length], true); }
+    });
+    root.addEventListener('input', render);
+    root.addEventListener('change', render);
+    root.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-act]');
+      if (!b) return;
+      var act = b.getAttribute('data-act');
+      if (act === 'add-row') {
+        var fs = b.closest('[data-rep]');
+        var rep = (TYPES[current].reps || []).filter(function (r) { return r.k === fs.getAttribute('data-rep'); })[0];
+        var row = repRow(rep, {});
+        fs.querySelector('.ft-rep-rows').appendChild(row);
+        row.querySelector('input, textarea, select').focus();
+      } else if (act === 'del-row') {
+        b.closest('.ft-rep-row').remove();
+      } else if (act === 'example') {
+        resetPanel(current, TYPES[current].ex);
+      } else if (act === 'clear') {
+        resetPanel(current, {});
+      } else if (act === 'copy') {
+        copyText(lastCode, b);
+        return;
+      } else if (act === 'download') {
+        var json = lastCode.replace(/^<script[^>]*>\n/, '').replace(/\n<\/script>$/, '');
+        var blob = new Blob([json + '\n'], { type: 'application/ld+json;charset=utf-8' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = current.toLowerCase() + '-schema.json';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+        flash(b, 'Downloaded');
+        return;
+      }
+      render();
+    });
+    function flash(b, msg) {
+      var old = b.getAttribute('data-label') || b.textContent;
+      b.setAttribute('data-label', old);
+      b.textContent = msg;
+      setTimeout(function () { b.textContent = old; }, 1600);
+    }
+    function copyText(text, b) {
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        ta.remove();
+        flash(b, ok ? 'Copied' : 'Press Ctrl+C');
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { flash(b, 'Copied'); }, fallback);
+      } else {
+        fallback();
+      }
+    }
+    select('Organization');
+  })();
+  </script>
+</body>
+</html>

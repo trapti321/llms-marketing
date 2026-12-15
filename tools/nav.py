@@ -87,6 +87,7 @@ BLOG = [
     ("/blog/category/local-industry-seo/", "Local & Industry SEO", "Guides for local businesses by industry"),
     ("/llm-news/", "LLM News", "LLM news, events and new AI features"),
     ("/report/", "Reports & Insights", "Original research and trend reports"),
+    ("/free-tools/", "Free SEO Tools", "AI crawler checker, schema and llms.txt generators"),
 ]
 ABOUT = [
     ("/about-us/", "About Us", "Who we are and how we work"),
@@ -124,7 +125,7 @@ FOOTER_COLS = [
                     ("/seo-for-hvac/", "Home Services"), ("/seo-for-restaurants/", "Restaurants"), ("/seo-by-city/", "SEO by City"),
                     ("/industries/", "All industries →")]),
     ("Resources", [("/blog/", "Blog"), ("/llm-news/", "LLM News"), ("/report/", "Research Reports"), ("/case-studies/", "Case Studies"),
-                   ("/blog/free-backlink-checker/", "Free Backlink Checker"), ("/blog/how-much-does-seo-cost/", "SEO Pricing Guide")]),
+                   ("/free-tools/", "Free SEO Tools"), ("/blog/free-backlink-checker/", "Free Backlink Checker"), ("/blog/how-much-does-seo-cost/", "SEO Pricing Guide")]),
     ("Company", [("/about-us/", "About Us"), ("/our-approach/", "Our Approach"), ("/author/mohd-adil-kazmi/", "Our Founder"),
                  ("/contact/", "Contact"), ("/book-a-call/", "Book a Call"), ("/privacy-policy/", "Privacy Policy")]),
 ]
@@ -136,7 +137,7 @@ def section_for(path):
     if path.startswith(("/our-services/", "/services/")): return "services"
     if path.startswith(("/industries/", "/seo-by-city/")) or path in [u for u, *_ in INDUSTRIES + LOCATIONS]: return "industries"
     if path.startswith("/case-studies/"): return "case"
-    if path.startswith(("/blog/", "/report/", "/llm-news/")): return "blog"
+    if path.startswith(("/blog/", "/report/", "/llm-news/", "/free-tools/")): return "blog"
     if path.startswith(("/about-us/", "/our-approach/", "/author/")): return "about"
     if path.startswith("/contact/"): return "contact"
     return None

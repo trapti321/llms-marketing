@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free llms.txt Generator: Build a Valid llms.txt File</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://llmsmarketing.com/free-tools/llms-txt-generator/">
+  <meta name="description" content="Free llms.txt generator: add your summary and key pages to get a valid llms.txt in the llmstxt.org format, then copy or download it. Runs in your browser.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/free-tools/llms-txt-generator/">
+  <meta property="og:title" content="Free llms.txt Generator (llmstxt.org Format)">
+  <meta property="og:description" content="Build a valid llms.txt file in minutes: H1, summary, sections and links, with URL checks, live preview, copy and download. Plus an honest look at what llms.txt does and does not do.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/landing/llms-txt-generator.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration of a text file with heading and list lines feeding into tiles for a website, an AI chat and a download arrow">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free llms.txt Generator (llmstxt.org Format)">
+  <meta name="twitter:description" content="Build a valid llms.txt file in minutes: H1, summary, sections and links, with URL checks, live preview, copy and download.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/landing/llms-txt-generator.jpg">
+  <meta name="twitter:image:alt" content="Illustration of a text file with heading and list lines feeding into tiles for a website, an AI chat and a download arrow">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261215a">
+  <style>
+    .ft-tool { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 24px; align-items: start; margin-top: 28px; text-align: left; }
+    .ft-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; min-width: 0; }
+    .ft-panel h2 { font-size: 1.15rem; margin: 0 0 12px; }
+    .ft-out-panel { position: sticky; top: 90px; }
+    .ft-field { margin-bottom: 12px; min-width: 0; }
+    .ft-field label, .ft-label { display: block; font-size: 0.82rem; font-weight: 500; color: var(--text-secondary); margin-bottom: 6px; }
+    .ft-field .form-control { padding: 10px 12px; font-size: 0.92rem; }
+    .ft-field textarea.form-control { min-height: 64px; }
+    .ft-badge { display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; padding: 1px 6px; border-radius: 4px; margin-left: 6px; vertical-align: 1px; }
+    .ft-badge--req { background: #fde8e1; color: #a3401b; }
+    .ft-badge--rec { background: var(--accent-soft); color: #1b5fb8; }
+    .ft-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+    .ft-card { border: 1px solid var(--border); border-radius: 10px; padding: 14px 14px 6px; margin: 0 0 14px; background: var(--surface-muted); min-width: 0; }
+    .ft-card legend { font-weight: 600; font-size: 0.9rem; padding: 0 6px; }
+    .ft-link-row, .ft-rep-row { display: grid; grid-template-columns: 1fr 1.4fr 1.3fr auto; gap: 0 10px; align-items: end; border-bottom: 1px dashed var(--border); margin-bottom: 10px; }
+    .ft-link-row:last-child, .ft-rep-row:last-child { border-bottom: 0; }
+    .ft-link-row .ft-icon-btn, .ft-rep-row .ft-icon-btn { margin-bottom: 14px; }
+    .ft-row-actions, .ft-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 4px 0 12px; }
+    .ft-sm { padding: 8px 14px; font-size: 0.85rem; }
+    .ft-icon-btn { background: none; border: 1px solid var(--border); border-radius: 6px; padding: 7px 10px; font-size: 0.8rem; color: var(--text-secondary); cursor: pointer; }
+    .ft-icon-btn:hover, .ft-icon-btn:focus-visible { border-color: #a3401b; color: #a3401b; }
+    .ft-output { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 16px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.8rem; line-height: 1.55; white-space: pre-wrap; word-break: break-word; max-height: 460px; overflow: auto; margin: 0 0 12px; }
+    .ft-status { font-weight: 600; font-size: 0.9rem; margin: 0 0 8px; }
+    .ft-status.is-good { color: #0b7a5c; }
+    .ft-status.is-bad { color: #a3401b; }
+    .ft-issues { list-style: none; margin: 0 0 12px; padding: 0; font-size: 0.85rem; }
+    .ft-issues li { padding: 6px 10px; border-radius: 6px; margin-bottom: 6px; }
+    .ft-issues .ft-err { background: #fdeee8; color: #7a2d12; }
+    .ft-issues .ft-warn { background: #fff7e0; color: #6b5200; }
+    .ft-issues .ft-info { background: var(--accent-soft); color: #18457f; }
+    .ft-privacy { font-size: 0.88rem; color: var(--text-secondary); margin-top: 10px; }
+    .ft-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+    .ft-tab { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 8px 14px; font-size: 0.86rem; cursor: pointer; color: var(--text-primary); }
+    .ft-tab[aria-selected="true"] { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
+    .ft-tab:focus-visible, .ft-icon-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .ft-check { display: flex; gap: 8px; align-items: center; font-size: 0.9rem; margin: 4px 0 14px; }
+    .ft-help { font-size: 0.8rem; color: var(--text-muted); margin: -6px 0 12px; }
+    .ft-sub { font-weight: 600; font-size: 0.9rem; margin: 6px 0 10px; }
+    @media (max-width: 900px) {
+      .ft-tool { grid-template-columns: 1fr; }
+      .ft-out-panel { position: static; }
+    }
+    @media (max-width: 600px) {
+      .ft-panel { padding: 16px; }
+      .ft-two, .ft-link-row, .ft-rep-row { grid-template-columns: 1fr !important; }
+      .ft-link-row .ft-icon-btn, .ft-rep-row .ft-icon-btn { justify-self: start; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://llmsmarketing.com/free-tools/llms-txt-generator/#webpage",
+      "url": "https://llmsmarketing.com/free-tools/llms-txt-generator/",
+      "name": "Free llms.txt Generator: Build a Valid llms.txt File",
+      "description": "Free llms.txt generator: add your summary and key pages to get a valid llms.txt in the llmstxt.org format, then copy or download it. Runs in your browser.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://llmsmarketing.com/assets/images/landing/llms-txt-generator.jpg",
+        "width": 1600,
+        "height": 900
+      },
+      "mainEntity": {
+        "@id": "https://llmsmarketing.com/free-tools/llms-txt-generator/#app"
+      },
+      "breadcrumb": {
+        "@id": "https://llmsmarketing.com/free-tools/llms-txt-generator/#breadcrumb"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://llmsmarketing.com/free-tools/llms-txt-generator/#app",
+      "name": "llms.txt Generator",
+      "url": "https://llmsmarketing.com/free-tools/llms-txt-generator/",
+      "description": "A free, browser-based tool that builds an llms.txt file in the llmstxt.org format from a site name, summary, sections and links, checks that every link is an absolute https URL, and lets you copy or download the result.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any (web browser)",
+      "isAccessibleForFree": true,
+      "image": "https://llmsmarketing.com/assets/images/landing/llms-txt-generator.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/"
+      },
+      "publisher": {
+        "@id": "https://llmsmarketing.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://llmsmarketing.com/free-tools/llms-txt-generator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an llms.txt file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An llms.txt file is a Markdown file at yoursite.com/llms.txt that gives large language models and AI agents a short, curated map of a website: an H1 with the site name, a one-line summary in a blockquote, and H2 sections listing key pages as links with short notes. It was proposed by Jeremy Howard in September 2024 and is not an official web standard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I upload my llms.txt file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Upload it to the root of your domain so it loads at https://yourdomain.com/llms.txt, served as plain text in UTF-8. The current llmstxt.org proposal also allows files in subfolders, such as /docs/llms.txt, and a subfolder file describes only the pages under that path. After uploading, open the URL in a private browser window to confirm it returns the file, not an error page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Google use llms.txt for rankings or AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google's AI optimization guide says Google Search itself does not use machine-readable AI text files, and that creating one \"will neither harm nor help your site's visibility or rankings in Google Search, as Google Search ignores them.\" Optimizing for AI features in Google is, in Google's words, still SEO: crawlable, helpful pages matter far more than an llms.txt file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do ChatGPT, Claude, Perplexity or Gemini read llms.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As of December 2026, we found no public documentation from OpenAI, Anthropic, Perplexity or Google stating that their assistants read a website's llms.txt when answering users. The AI labs do publish llms.txt files for their own developer docs, and coding agents use such files, but publishing one does not mean an assistant will cite or recommend your site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is llms.txt the same as robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. robots.txt tells crawlers what they may access, and compliant bots such as GPTBot or Googlebot follow it. llms.txt has no access rules: it is a reading guide that points agents to your most useful pages. To allow or block AI crawlers, edit robots.txt. Use llms.txt only to describe content you are happy for AI tools to read."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I list every page of my site in llms.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The proposal describes llms.txt as a curated overview that stays small enough to fit in an AI model's context window, unlike a sitemap that lists every URL. List the 10 to 40 pages that best explain what you do, what it costs, how it works and how to get help, and put secondary links in an Optional section."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://llmsmarketing.com/free-tools/llms-txt-generator/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://llmsmarketing.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Free Tools", "item": "https://llmsmarketing.com/free-tools/"},
+        {"@type": "ListItem", "position": 3, "name": "llms.txt Generator", "item": "https://llmsmarketing.com/free-tools/llms-txt-generator/"}
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="svc-hero bg-dots">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/free-tools/">Free Tools</a> <span aria-hidden="true">/</span> <span aria-current="page">llms.txt Generator</span></nav>
+      <div class="reveal-fade-up" style="max-width: 860px;">
+        <span class="section-label">Free Tool · llms.txt Generator</span>
+        <h1>Free <em class="accent">llms.txt Generator</em></h1>
+        <p class="svc-hero-sub">This free llms.txt generator turns a short form into a valid llms.txt file: add your site name, a one-sentence summary and the pages you want AI agents to read, then copy or download the file and upload it to your site root. It follows the <a href="https://llmstxt.org/" target="_blank" rel="noopener">llmstxt.org</a> format and checks every link as you type.</p>
+        <p class="ft-privacy">Runs in your browser. Nothing you paste is sent to us.</p>
+      </div>
+
+      <div class="ft-tool" id="ft-llms">
+        <form class="ft-panel" aria-labelledby="ft-form-title" onsubmit="return false;">
+          <h2 id="ft-form-title">1. Describe your site</h2>
+          <div class="ft-actions">
+            <button type="button" class="btn btn-secondary ft-sm" data-act="example">Load example</button>
+            <button type="button" class="ft-icon-btn" data-act="clear">Clear all</button>
+          </div>
+          <div class="ft-field">
+            <label for="ft-name">Site or project name (H1) <span class="ft-badge ft-badge--req">Required</span></label>
+            <input id="ft-name" class="form-control" type="text" placeholder="Acme Scheduling" autocomplete="organization">
+          </div>
+          <div class="ft-field">
+            <label for="ft-summary">One-sentence summary (blockquote) <span class="ft-badge ft-badge--rec">Recommended</span></label>
+            <textarea id="ft-summary" class="form-control" rows="2" placeholder="What the site or product is, who it is for and the one fact an AI should never get wrong."></textarea>
+          </div>
+          <div class="ft-field">
+            <label for="ft-details">Details paragraph <span class="lead-optional">(optional)</span></label>
+            <textarea id="ft-details" class="form-control" rows="2" placeholder="Key facts or instructions for reading the links, e.g. pricing model, regions served, what you do not offer."></textarea>
+          </div>
+          <h2>2. Add sections and links</h2>
+          <p class="ft-help">Each section becomes an H2 with a list of links. Use absolute https URLs; clean pages or .md versions work best.</p>
+          <div id="ft-sections"></div>
+          <div class="ft-actions"><button type="button" class="btn btn-secondary ft-sm" data-act="add-section">+ Add section</button></div>
+          <fieldset class="ft-card">
+            <legend>Optional section (secondary links)</legend>
+            <p class="ft-help" style="margin-top: 0;">Output as "## Optional" for links an agent can skip, such as a changelog or archive.</p>
+            <div id="ft-optional-links"></div>
+            <div class="ft-row-actions"><button type="button" class="btn btn-secondary ft-sm" data-act="add-opt">+ Add optional link</button></div>
+          </fieldset>
+        </form>
+
+        <div class="ft-panel ft-out-panel">
+          <h2>3. Your llms.txt</h2>
+          <div aria-live="polite">
+            <p id="ft-status" class="ft-status"></p>
+            <ul id="ft-issues" class="ft-issues"></ul>
+          </div>
+          <pre id="ft-output" class="ft-output" tabindex="0" aria-label="Generated llms.txt preview"></pre>
+          <div class="ft-actions">
+            <button type="button" class="btn btn-primary ft-sm" data-act="copy">Copy llms.txt</button>
+            <button type="button" class="btn btn-secondary ft-sm" data-act="download">Download llms.txt</button>
+          </div>
+          <p class="ft-help" style="margin: 0;">Upload the file so it loads at https://yourdomain.com/llms.txt. See ours at <a href="/llms.txt">llmsmarketing.com/llms.txt</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">01 · Definition</span>
+        <h2 class="section-title">What is an <em class="accent">llms.txt file?</em></h2>
+        <p class="define-answer">An llms.txt file is a plain Markdown file served at yoursite.com/llms.txt that gives large language models and AI agents a short, curated map of a website: the site name as an H1, a one-line summary in a blockquote, and H2 sections that list the most useful pages as links with notes. It is a community proposal, not a web standard.</p>
+        <p>Jeremy Howard of Answer.AI published the <a href="https://llmstxt.org/" target="_blank" rel="noopener">llms.txt proposal</a> in September 2024, and the current version (v2.1) keeps the core idea: a sitemap lists every URL for search engines, while llms.txt picks the handful of pages an AI agent should read to understand you, small enough to fit in a model's context window. Chrome's Lighthouse now has an <a href="https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt" target="_blank" rel="noopener">llms.txt audit</a> in its agentic browsing checks, but it only flags server errors when fetching the file. A missing file is marked not applicable, because the file is optional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">02 · How to Use It</span>
+        <h2 class="section-title">How to create an llms.txt file <em class="accent">in five steps.</em></h2>
+        <p>The generator above handles the formatting. Your job is choosing the right pages and writing notes an AI model can use.</p>
+        <ol>
+          <li><strong>Name the site.</strong> Enter your brand or project name. It becomes the H1, the only element the spec requires.</li>
+          <li><strong>Write the summary.</strong> One sentence on what you do, for whom and where. This blockquote is the context an agent reads before any link, so include the facts that most often get mixed up (for example, "serves US clients only" or "no free plan").</li>
+          <li><strong>Group your key pages.</strong> Create sections such as Product, Pricing, Docs, Services or Policies, and add 2 to 10 links to each with a short note on what the page answers.</li>
+          <li><strong>Fix every flagged link.</strong> The tool rejects relative paths and http:// links, escapes brackets in titles and encodes parentheses in URLs so the Markdown stays valid.</li>
+          <li><strong>Copy or download, then upload.</strong> Save the file as llms.txt at your domain root, open https://yourdomain.com/llms.txt in a private window, and set a reminder to update it when key pages change.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">03 · The Format</span>
+        <h2 class="section-title">What each part of llms.txt <em class="accent">means.</em></h2>
+        <p>The format is ordinary Markdown in a fixed order. Here is how the tool maps each field to the llmstxt.org spec.</p>
+      </div>
+      <div class="post-table-wrap reveal-fade-up">
+        <table class="post-table">
+          <thead><tr><th>Element</th><th>Markdown</th><th>Required?</th><th>What to write</th></tr></thead>
+          <tbody>
+            <tr><td>Title</td><td><code># Name</code></td><td>Yes (only required part)</td><td>Your brand or project name, once, as the first line</td></tr>
+            <tr><td>Summary</td><td><code>&gt; text</code></td><td>Recommended</td><td>One or two sentences: what, who, where, key facts</td></tr>
+            <tr><td>Details</td><td>Paragraphs, lists, H3</td><td>Optional</td><td>How to read the links, pricing model, terms. H1 and H2 are reserved, so the tool turns them into H3</td></tr>
+            <tr><td>Sections</td><td><code>## Heading</code></td><td>Optional, but the point of the file</td><td>Descriptive groups such as Docs, Pricing, Services</td></tr>
+            <tr><td>Links</td><td><code>- [name](url): notes</code></td><td>Link required in each list item; notes optional</td><td>Absolute https URL plus a short note on what the page answers</td></tr>
+            <tr><td>Optional section</td><td><code>## Optional</code></td><td>Optional</td><td>Secondary links an agent can skip when context is short</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="reveal-fade-up">A note on "## Optional": in the original proposal this heading told tools which links to drop for a shorter context. The <a href="https://llmstxt.org/changes.html" target="_blank" rel="noopener">v2 changes</a> (August 2026) removed that special meaning, but optional sections are still allowed and remain a useful convention, so the tool keeps it as a separate, clearly labeled box. Version 2.1 also allows relative links with a Base URL line; this tool sticks to absolute https URLs because they work wherever the file is read, including when it is pasted into a prompt.</p>
+    </div>
+  </section>
+
+  <section class="section-tint">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">04 · Honest Answer</span>
+        <h2 class="section-title">Does llms.txt help with Google or <em class="accent">AI search?</em></h2>
+        <p>Not in Google Search, and unconfirmed elsewhere. Treat llms.txt as a low-cost reading aid for AI agents, not a ranking or citation lever.</p>
+        <h3>What Google says (official guidance)</h3>
+        <p>Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">AI optimization guide</a> says you do not need new machine-readable AI text files to appear in Google Search, that "Google Search itself doesn't use them," and that adding one "will neither harm nor help your site's visibility or rankings in Google Search, as Google Search ignores them." The same guide says optimizing for generative AI search "is optimizing for the search experience, and thus still SEO." Visibility in Google AI Overviews and AI Mode comes from crawlable, indexable, genuinely helpful pages.</p>
+        <h3>What the AI companies have said</h3>
+        <p>As of December 15, 2026, we found no public documentation from OpenAI (ChatGPT), Anthropic (Claude), Perplexity or Google (Gemini) confirming that their assistants read a website's llms.txt when answering users. The proposal notes that these labs publish llms.txt files for their own developer docs and that coding agents use such files. That is evidence of usefulness for documentation, not confirmation that a marketing site's file affects AI answers.</p>
+        <h3>What our data shows (industry study)</h3>
+        <p>In our <a href="/report/llm-crawler-access-llms-txt-2026/">study of AI crawler access and llms.txt across the top 1,000 sites</a>, 110 of the 459 sites we could analyze (24.0%) served a valid llms.txt, concentrated among developer, SaaS and infrastructure brands. Adoption is real, but it is a signal of what developer-facing companies do, not proof of results.</p>
+        <h3>Our practitioner view</h3>
+        <p>Publish one if you have documentation, an API, complex pricing or facts AI tools keep getting wrong. It takes minutes and costs nothing. Then spend real effort where evidence is stronger: robots.txt rules that let AI search crawlers in (test them with our <a href="/free-tools/ai-crawler-checker/">AI crawler checker</a>), clear entity data from our <a href="/free-tools/schema-markup-generator/">schema markup generator</a>, and the work in our <a href="/blog/llmo-checklist/">LLMO checklist</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container" style="max-width: 860px;">
+      <div class="reveal-fade-up">
+        <span class="section-label">05 · Checklist</span>
+        <h2 class="section-title">llms.txt best practices <em class="accent">and common mistakes.</em></h2>
+        <p>A good llms.txt is short, accurate and pointed at pages that answer real questions. Check these before you upload.</p>
+        <ul class="check-list">
+          <li>Serve it at the root as plain text (UTF-8), with a 200 status, not a redirect to your homepage.</li>
+          <li>Keep it curated: the pages that explain what you sell, prices, policies, docs and contact, not your full sitemap.</li>
+          <li>Write notes that say what each page answers, not marketing slogans.</li>
+          <li>Link only to pages AI crawlers can actually fetch. If robots.txt blocks GPTBot or ClaudeBot, the links do not help those tools.</li>
+          <li>Do not use llms.txt to block anything. Access rules live in robots.txt.</li>
+          <li>Never list private, staging or gated URLs: the file is public.</li>
+          <li>Update it when you change pricing, services or URLs. Stale facts in llms.txt are worse than none.</li>
+        </ul>
+        <h3>Key takeaways</h3>
+        <ul>
+          <li>llms.txt is a Markdown reading guide for AI agents: H1 title, blockquote summary, H2 link lists.</li>
+          <li>Only the H1 is required; the links are what make it useful.</li>
+          <li>Google Search ignores llms.txt, and no major AI assistant has publicly confirmed using it for answers.</li>
+          <li>It is cheap to publish, so do it if it fits, but invest more in crawlability, content and <a href="/blog/llm-seo/">LLM SEO</a> fundamentals.</li>
+        </ul>
+        <p style="font-size: 0.9rem; color: var(--text-secondary);"><strong>Methodology and sources:</strong> format rules come from the llmstxt.org proposal (v2.1) and its changes page; Google statements from Google Search Central's AI optimization guide; the Lighthouse behavior from Chrome for Developers; adoption figures from our own December 2026 crawl. The generator was unit-tested against valid, malformed and edge-case inputs. Checked December 15, 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <span class="section-label">06 · FAQ</span>
+        <h2 class="section-title">llms.txt generator: <em class="accent">common questions.</em></h2>
+      </div>
+      <div class="faq-static">
+        <details>
+          <summary>What is an llms.txt file?</summary>
+          <p>An llms.txt file is a Markdown file at yoursite.com/llms.txt that gives large language models and AI agents a short, curated map of a website: an H1 with the site name, a one-line summary in a blockquote, and H2 sections listing key pages as links with short notes. It was proposed by Jeremy Howard in September 2024 and is not an official web standard.</p>
+        </details>
+        <details>
+          <summary>Where do I upload my llms.txt file?</summary>
+          <p>Upload it to the root of your domain so it loads at https://yourdomain.com/llms.txt, served as plain text in UTF-8. The current llmstxt.org proposal also allows files in subfolders, such as /docs/llms.txt, and a subfolder file describes only the pages under that path. After uploading, open the URL in a private browser window to confirm it returns the file, not an error page.</p>
+        </details>
+        <details>
+          <summary>Does Google use llms.txt for rankings or AI Overviews?</summary>
+          <p>No. Google's AI optimization guide says Google Search itself does not use machine-readable AI text files, and that creating one "will neither harm nor help your site's visibility or rankings in Google Search, as Google Search ignores them." Optimizing for AI features in Google is, in Google's words, still SEO: crawlable, helpful pages matter far more than an llms.txt file.</p>
+        </details>
+        <details>
+          <summary>Do ChatGPT, Claude, Perplexity or Gemini read llms.txt?</summary>
+          <p>As of December 2026, we found no public documentation from OpenAI, Anthropic, Perplexity or Google stating that their assistants read a website's llms.txt when answering users. The AI labs do publish llms.txt files for their own developer docs, and coding agents use such files, but publishing one does not mean an assistant will cite or recommend your site.</p>
+        </details>
+        <details>
+          <summary>Is llms.txt the same as robots.txt?</summary>
+          <p>No. robots.txt tells crawlers what they may access, and compliant bots such as GPTBot or Googlebot follow it. llms.txt has no access rules: it is a reading guide that points agents to your most useful pages. To allow or block AI crawlers, edit robots.txt. Use llms.txt only to describe content you are happy for AI tools to read.</p>
+        </details>
+        <details>
+          <summary>Should I list every page of my site in llms.txt?</summary>
+          <p>No. The proposal describes llms.txt as a curated overview that stays small enough to fit in an AI model's context window, unlike a sitemap that lists every URL. List the 10 to 40 pages that best explain what you do, what it costs, how it works and how to get help, and put secondary links in an Optional section.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white" id="get-started">
+    <div class="container" style="max-width: 860px;">
+      <section class="lead-box reveal-fade-up" aria-labelledby="lead-title-llms-txt">
+        <span class="lead-eyebrow">AI search visibility review</span>
+        <h2 id="lead-title-llms-txt" class="lead-title">Want to know how AI assistants see your brand?</h2>
+        <p class="lead-text">An llms.txt file is the easy part. Send us your website and we'll check what ChatGPT, Perplexity and Google AI Mode say about you, whether AI crawlers can reach your key pages, and what to fix first. We reply personally.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="free_tool_llms_txt_generator">
+          <input type="hidden" name="_subject" value="New lead: llms.txt generator tool">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/free-tools/llms-txt-generator/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="llmstxt-name" class="form-label">Name</label>
+              <input type="text" id="llmstxt-name" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="llmstxt-email" class="form-label">Email</label>
+              <input type="email" id="llmstxt-email" class="form-control" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="llmstxt-phone" class="form-label">Phone <span class="lead-optional">(optional)</span></label>
+              <input type="tel" id="llmstxt-phone" class="form-control" name="phone" placeholder="(212) 555-0100" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="llmstxt-website" class="form-label">Company website</label>
+              <input type="text" id="llmstxt-website" class="form-control" name="website" placeholder="yourwebsite.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="llmstxt-message" class="form-label">What do you want AI tools to get right? <span class="lead-optional">(optional)</span></label>
+              <textarea id="llmstxt-message" class="form-control" name="message" rows="3" placeholder="e.g. ChatGPT lists our old pricing, or we never appear in Perplexity answers for our category"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My AI Visibility Review</button>
+          <p class="lead-note">No spam. Your details go straight to our founder and are never shared.</p>
+        </form>
+      </section>
+    </div>
+  </section>
+
+  <section class="section-white" style="padding-top: 0;">
+    <div class="container">
+      <div class="section-header reveal-fade-up">
+        <span class="section-label">Keep Exploring</span>
+        <h2 class="section-title">Related <em class="accent">tools and guides.</em></h2>
+      </div>
+      <div class="related-links">
+        <a href="/free-tools/"><small>Free tools</small><strong>All Free SEO and AI Tools</strong></a>
+        <a href="/free-tools/ai-crawler-checker/"><small>Free tool</small><strong>AI Crawler Checker</strong></a>
+        <a href="/free-tools/schema-markup-generator/"><small>Free tool</small><strong>Schema Markup Generator</strong></a>
+        <a href="/report/llm-crawler-access-llms-txt-2026/"><small>Original research</small><strong>AI Crawler Access and llms.txt Study</strong></a>
+        <a href="/blog/ai-search-visibility-how-to-show-up-in-chatgpt-perplexity-and-gemini/"><small>Guide</small><strong>Show Up in ChatGPT, Perplexity and Gemini</strong></a>
+        <a href="/services/generative-engine-optimization/"><small>Related service</small><strong>Generative Engine Optimization</strong></a>
+        <a href="/services/technical-seo/"><small>Related service</small><strong>Technical SEO Services</strong></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-contrast final-cta">
+    <div class="container">
+      <div class="final-cta-content reveal-fade-up">
+        <h2>Beyond llms.txt: <em class="accent">get named in AI answers.</em></h2>
+        <p>We help US brands earn mentions and citations in ChatGPT, Perplexity, Gemini and Google AI Mode with technical fixes, entity work and content that answers buyer questions. No guaranteed rankings, just a clear plan.</p>
+        <div class="final-cta-actions">
+          <a href="#get-started" class="btn btn-primary">Request my AI visibility review</a>
+          <a href="/book-a-call/" class="btn btn-secondary">Book a strategy call</a>
+        </div>
+        <p class="cta-note">The call is with our founder, <a href="/author/mohd-adil-kazmi/">Mohd Adil Kazmi</a>, not a sales rep. Prefer email? Write to <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a> or see our <a href="/services/ai-search-visibility/">AI search visibility service</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+            <p>Founder: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/llms-marketing/" class="linkedin-link" aria-label="LLM's Marketing on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+  <script>
+  /* FT-CORE-START */
+  function ftOneLine(s) {
+    return String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
+  }
+  function ftEscName(s) {
+    return ftOneLine(s).replace(/([\[\]\\])/g, '\\$1');
+  }
+  function ftCheckUrl(raw) {
+    var u = String(raw == null ? '' : raw).trim();
+    if (!u) return { ok: false, error: 'URL is empty' };
+    if (/\s/.test(u)) return { ok: false, error: 'URL contains spaces' };
+    var p;
+    try { p = new URL(u); } catch (e) { return { ok: false, error: 'not an absolute URL (start with https://)' }; }
+    if (p.protocol === 'http:') return { ok: false, error: 'use https:// instead of http://' };
+    if (p.protocol !== 'https:') return { ok: false, error: 'URL must start with https://' };
+    if (!/^[^.]+\..+/.test(p.hostname) || /\.$/.test(p.hostname)) return { ok: false, error: 'URL needs a full domain name' };
+    return { ok: true, url: u.replace(/\(/g, '%28').replace(/\)/g, '%29') };
+  }
+  function buildLlmsTxt(data) {
+    data = data || {};
+    var errors = [], warnings = [], out = [], seen = {}, linkCount = 0;
+    var name = ftOneLine(data.name).replace(/^#+\s*/, '');
+    if (!name) errors.push('Add a site or project name. The H1 title is the only required element.');
+    out.push('# ' + (name || 'Untitled site'));
+    var summary = ftOneLine(data.summary).replace(/^>\s*/, '');
+    if (summary) {
+      out.push('', '> ' + summary);
+      if (summary.length > 320) warnings.push('The summary is long. One or two sentences is easier for AI agents to use.');
+    } else {
+      warnings.push('Add a one-sentence summary. The blockquote is the context agents read first.');
+    }
+    var details = String(data.details == null ? '' : data.details).replace(/\r\n?/g, '\n').trim();
+    if (details) {
+      var demoted = false;
+      details = details.split('\n').map(function (l) {
+        if (/^\s*#{1,2}(\s|$)/.test(l)) { demoted = true; return l.replace(/^\s*#{1,2}\s*/, '### '); }
+        return l.replace(/\s+$/, '');
+      }).join('\n').replace(/\n{3,}/g, '\n\n');
+      if (demoted) warnings.push('H1 and H2 headings are reserved in llms.txt, so headings in your details were changed to H3.');
+      out.push('', details);
+    }
+    function renderLinks(links, label) {
+      var lines = [];
+      (links || []).forEach(function (l, i) {
+        l = l || {};
+        var t = ftEscName(l.title), u = String(l.url == null ? '' : l.url).trim(), n = ftOneLine(l.note);
+        if (!t && !u && !n) return;
+        var ref = t ? '"' + ftOneLine(l.title) + '"' : 'link ' + (i + 1);
+        if (!u) { errors.push(label + ': ' + ref + ' needs a URL.'); return; }
+        var c = ftCheckUrl(u);
+        if (!c.ok) { errors.push(label + ': ' + ref + ': ' + c.error + '.'); return; }
+        if (!t) { errors.push(label + ': add a link title for ' + u + '.'); return; }
+        if (seen[c.url]) warnings.push(label + ': ' + c.url + ' is listed more than once.');
+        seen[c.url] = true;
+        linkCount++;
+        lines.push('- [' + t + '](' + c.url + ')' + (n ? ': ' + n : ''));
+      });
+      return lines;
+    }
+    (data.sections || []).forEach(function (s, i) {
+      s = s || {};
+      var h = ftOneLine(s.name).replace(/^#+\s*/, '');
+      var label = 'Section ' + (i + 1) + (h ? ' (' + h + ')' : '');
+      var sum = ftOneLine(s.summary);
+      var lines = renderLinks(s.links, label);
+      if (!h) {
+        if (lines.length || sum) errors.push(label + ' needs a heading (it becomes an H2).');
+        return;
+      }
+      if (/^optional$/i.test(h)) warnings.push(label + ': use the Optional box below for secondary links.');
+      if (!lines.length) { warnings.push(label + ' has no valid links yet, so it is not in the file.'); return; }
+      out.push('', '## ' + h);
+      if (sum) out.push('', sum);
+      out.push('');
+      Array.prototype.push.apply(out, lines);
+    });
+    var opt = renderLinks(data.optional, 'Optional section');
+    if (opt.length) {
+      out.push('', '## Optional', '');
+      Array.prototype.push.apply(out, opt);
+    }
+    if (!linkCount) warnings.push('Add at least one section with links so agents know which pages matter.');
+    return { text: out.join('\n') + '\n', errors: errors, warnings: warnings, linkCount: linkCount };
+  }
+  /* FT-CORE-END */
+
+  (function () {
+    var root = document.getElementById('ft-llms');
+    if (!root) return;
+    var secWrap = document.getElementById('ft-sections');
+    var optWrap = document.getElementById('ft-optional-links');
+    var outEl = document.getElementById('ft-output');
+    var issuesEl = document.getElementById('ft-issues');
+    var statusEl = document.getElementById('ft-status');
+    var uid = 0;
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+    function linkRow(l) {
+      l = l || {};
+      var id = 'ftl' + (++uid);
+      var d = document.createElement('div');
+      d.className = 'ft-link-row';
+      d.innerHTML =
+        '<div class="ft-field"><label for="' + id + 't">Link title</label><input id="' + id + 't" class="form-control ft-in" data-k="title" type="text" value="' + esc(l.title) + '" placeholder="Pricing"></div>' +
+        '<div class="ft-field"><label for="' + id + 'u">URL (https)</label><input id="' + id + 'u" class="form-control ft-in" data-k="url" type="url" inputmode="url" value="' + esc(l.url) + '" placeholder="https://www.example.com/pricing/"></div>' +
+        '<div class="ft-field"><label for="' + id + 'n">Note <span class="lead-optional">(optional)</span></label><input id="' + id + 'n" class="form-control ft-in" data-k="note" type="text" value="' + esc(l.note) + '" placeholder="Plans and what each includes"></div>' +
+        '<button type="button" class="ft-icon-btn" data-act="del-link" aria-label="Remove this link">Remove</button>';
+      return d;
+    }
+    function sectionCard(s) {
+      s = s || {};
+      var id = 'fts' + (++uid);
+      var d = document.createElement('fieldset');
+      d.className = 'ft-card ft-section';
+      d.innerHTML =
+        '<legend>Section</legend>' +
+        '<div class="ft-two">' +
+        '<div class="ft-field"><label for="' + id + 'h">Section heading (H2)</label><input id="' + id + 'h" class="form-control ft-in" data-k="name" type="text" value="' + esc(s.name) + '" placeholder="Docs"></div>' +
+        '<div class="ft-field"><label for="' + id + 's">Section summary <span class="lead-optional">(optional)</span></label><input id="' + id + 's" class="form-control ft-in" data-k="summary" type="text" value="' + esc(s.summary) + '" placeholder="One line on what this section covers"></div>' +
+        '</div><div class="ft-links"></div>' +
+        '<div class="ft-row-actions"><button type="button" class="btn btn-secondary ft-sm" data-act="add-link">+ Add link</button>' +
+        '<button type="button" class="ft-icon-btn" data-act="del-section" aria-label="Remove this section">Remove section</button></div>';
+      var lw = d.querySelector('.ft-links');
+      (s.links && s.links.length ? s.links : [{}]).forEach(function (l) { lw.appendChild(linkRow(l)); });
+      return d;
+    }
+    function readLinks(wrap) {
+      return Array.prototype.map.call(wrap.querySelectorAll('.ft-link-row'), function (r) {
+        return {
+          title: r.querySelector('[data-k="title"]').value,
+          url: r.querySelector('[data-k="url"]').value,
+          note: r.querySelector('[data-k="note"]').value
+        };
+      });
+    }
+    function collect() {
+      return {
+        name: document.getElementById('ft-name').value,
+        summary: document.getElementById('ft-summary').value,
+        details: document.getElementById('ft-details').value,
+        sections: Array.prototype.map.call(secWrap.querySelectorAll('.ft-section'), function (c) {
+          return {
+            name: c.querySelector('[data-k="name"]').value,
+            summary: c.querySelector('[data-k="summary"]').value,
+            links: readLinks(c.querySelector('.ft-links'))
+          };
+        }),
+        optional: readLinks(optWrap)
+      };
+    }
+    var last = '';
+    function render() {
+      var r = buildLlmsTxt(collect());
+      last = r.text;
+      outEl.textContent = r.text;
+      var html = '';
+      r.errors.forEach(function (m) { html += '<li class="ft-err"><strong>Fix:</strong> ' + esc(m) + '</li>'; });
+      r.warnings.forEach(function (m) { html += '<li class="ft-warn"><strong>Tip:</strong> ' + esc(m) + '</li>'; });
+      issuesEl.innerHTML = html;
+      statusEl.textContent = r.errors.length
+        ? r.errors.length + (r.errors.length === 1 ? ' issue' : ' issues') + ' to fix. Links with errors are left out of the file.'
+        : 'Valid llms.txt structure: ' + r.linkCount + (r.linkCount === 1 ? ' link' : ' links') + ' in ' + (r.text.match(/^## /gm) || []).length + ' sections.';
+      statusEl.className = 'ft-status ' + (r.errors.length ? 'is-bad' : 'is-good');
+    }
+    function load(data) {
+      document.getElementById('ft-name').value = data.name || '';
+      document.getElementById('ft-summary').value = data.summary || '';
+      document.getElementById('ft-details').value = data.details || '';
+      secWrap.innerHTML = '';
+      (data.sections && data.sections.length ? data.sections : [{}]).forEach(function (s) { secWrap.appendChild(sectionCard(s)); });
+      optWrap.innerHTML = '';
+      (data.optional && data.optional.length ? data.optional : [{}]).forEach(function (l) { optWrap.appendChild(linkRow(l)); });
+      render();
+    }
+    var EXAMPLE = {
+      name: 'Acme Scheduling',
+      summary: 'Acme Scheduling is online appointment booking software for US clinics and salons, with calendar sync, reminders and payments.',
+      details: 'Pricing is per location, billed monthly or yearly. The product does not offer a free plan; a 14-day trial is available.',
+      sections: [
+        { name: 'Product', summary: '', links: [
+          { title: 'Features', url: 'https://www.example.com/features/', note: 'Booking pages, reminders, payments and integrations' },
+          { title: 'Pricing', url: 'https://www.example.com/pricing/', note: 'Plans, limits and what each plan includes' }
+        ] },
+        { name: 'Docs', summary: 'Setup guides and the public API.', links: [
+          { title: 'Getting started', url: 'https://docs.example.com/start.md', note: 'Create a booking page in 10 minutes' },
+          { title: 'API reference', url: 'https://docs.example.com/api.md', note: 'REST endpoints, auth and rate limits' }
+        ] }
+      ],
+      optional: [
+        { title: 'Changelog', url: 'https://www.example.com/changelog/', note: 'Release history' }
+      ]
+    };
+    root.addEventListener('input', render);
+    root.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-act]');
+      if (!b) return;
+      var act = b.getAttribute('data-act');
+      if (act === 'add-section') {
+        var c = sectionCard({});
+        secWrap.appendChild(c);
+        c.querySelector('input').focus();
+      } else if (act === 'add-link') {
+        var lw = b.closest('.ft-section').querySelector('.ft-links');
+        var r = linkRow({});
+        lw.appendChild(r);
+        r.querySelector('input').focus();
+      } else if (act === 'add-opt') {
+        var r2 = linkRow({});
+        optWrap.appendChild(r2);
+        r2.querySelector('input').focus();
+      } else if (act === 'del-link') {
+        b.closest('.ft-link-row').remove();
+      } else if (act === 'del-section') {
+        b.closest('.ft-section').remove();
+      } else if (act === 'example') {
+        load(EXAMPLE);
+      } else if (act === 'clear') {
+        load({});
+      } else if (act === 'copy') {
+        copyText(last, b);
+      } else if (act === 'download') {
+        var blob = new Blob([last], { type: 'text/plain;charset=utf-8' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'llms.txt';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+        flash(b, 'Downloaded');
+        return;
+      }
+      render();
+    });
+    function flash(b, msg) {
+      var old = b.getAttribute('data-label') || b.textContent;
+      b.setAttribute('data-label', old);
+      b.textContent = msg;
+      setTimeout(function () { b.textContent = old; }, 1600);
+    }
+    function copyText(text, b) {
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        ta.remove();
+        flash(b, ok ? 'Copied' : 'Press Ctrl+C');
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { flash(b, 'Copied'); }, fallback);
+      } else {
+        fallback();
+      }
+    }
+    load(EXAMPLE);
+  })();
+  </script>
+</body>
+</html>

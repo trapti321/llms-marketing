@@ -89,12 +89,23 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [LLM News](https://llmsmarketing.com/llm-news/): LLM and AI news explained for marketers, with sources and what changed since
 - [Local & Industry SEO guides](https://llmsmarketing.com/blog/category/local-industry-seo/): local and industry SEO guides for gyms, yoga studios, daycares, locksmiths, dentists and law firms
 
+## Free tools
+- [Free SEO and AI Search Tools](https://llmsmarketing.com/free-tools/): Free SEO and AI search tools that run in your browser: check AI crawler access in robots.txt, generate llms.txt and schema markup, and preview Google snippets.
+- [AI Crawler Checker: Is Your robots.txt Blocking AI Bots?](https://llmsmarketing.com/free-tools/ai-crawler-checker/): Free AI crawler checker: paste your robots.txt to see if GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Googlebot and 11 more bots can crawl any URL.
+- [Free llms.txt Generator](https://llmsmarketing.com/free-tools/llms-txt-generator/): Free llms.txt generator: add your summary and key pages to get a valid llms.txt in the llmstxt.org format, then copy or download it. Runs in your browser.
+- [Free Schema Markup Generator](https://llmsmarketing.com/free-tools/schema-markup-generator/): Free schema markup generator for JSON-LD: Organization, LocalBusiness, Article, FAQPage, Product, BreadcrumbList and Person, checked against Google's docs.
+- [SERP Snippet Preview: See Your Title and Meta Description Before Google Does](https://llmsmarketing.com/free-tools/serp-snippet-preview/): Free SERP snippet preview: check your meta title and description in a live desktop and mobile Google-style result, with pixel widths and truncation warnings.
+
 ## Research reports
 - [Reports, trends and insights hub](https://llmsmarketing.com/report/): original research on AI search, LLM marketing and SEO for U.S. marketers
 - [AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)](https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/): Original study of AI crawler blocking and llms.txt adoption across the top 1,000 websites: 22.4% block GPTBot, 12.0% block OAI-SearchBot, 24.0% serve llms.txt.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [How to Do Keyword Research in 2026: A 9-Step Process for Google and AI Search](https://llmsmarketing.com/blog/how-to-do-keyword-research/)
+- [How to Increase Website Traffic: 15 Strategies Ranked by Time to Impact](https://llmsmarketing.com/blog/how-to-increase-website-traffic/)
+- [Free SEO Tools: 20 Genuinely Free Tools for 2026, Grouped by Job (With Real Limits)](https://llmsmarketing.com/blog/free-seo-tools/)
+- [Link Building Strategies: 12 White-Hat Tactics That Still Work in 2026](https://llmsmarketing.com/blog/link-building-strategies/)
 - [LLMO Checklist: 30 LLM Optimization Checks to Get Found and Cited by AI Assistants](https://llmsmarketing.com/blog/llmo-checklist/)
 - [AEO vs GEO vs LLMO: A Plain-English Glossary of AI SEO Terms (and Which One to Use)](https://llmsmarketing.com/blog/aeo-vs-geo-vs-llmo/)
 - [LLM Search Optimization Platforms: What They Measure, Where They Fall Short and How to Choose One](https://llmsmarketing.com/blog/llm-search-optimization-platforms/)
