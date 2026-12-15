@@ -380,7 +380,7 @@ def build_hub(silo, infos, template):
   <meta property="og:description" content="{esc(silo['desc'])}">
   <meta property="og:image" content="{infos[0]['image']}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261214b">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261215a">
   <script type="application/ld+json">
 {schema}
   </script>
