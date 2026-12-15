@@ -37,6 +37,9 @@ SILOS = [
             "Start with the pillar guide on LLM marketing, then go deeper into recommendations, AI search visibility, structured data and how search itself is changing. For done-for-you help, see our <a href=\"/services/ai-search-visibility/\">AI search visibility service</a>, and for the data behind these guides, read our <a href=\"/report/state-of-ai-search-llm-marketing-2026/\">State of AI Search 2026 report</a>.",
         ],
         "posts": [
+            "llm-search-optimization-platforms",
+            "aeo-vs-geo-vs-llmo",
+            "llmo-checklist",
             "why-branding-matters",
             "shopify-plus-vs-salesforce-commerce-cloud",
             "enterprise-seo-statistics",
@@ -154,6 +157,7 @@ SILOS = [
             "Each guide uses real search data and official guidelines. For hands-on help in a specific industry, see the <a href=\"/industries/\">industries we work with</a>.",
         ],
         "posts": [
+            "how-to-increase-private-school-enrollment",
             "therapist-website-design",
             "ecommerce-website-features",
             "healthcare-content-marketing",
