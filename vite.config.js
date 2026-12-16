@@ -246,6 +246,8 @@ export default defineConfig({
         newsRedirect1: resolve(__dirname, 'blog/india-ai-developer-base/index.html'),
         newsRedirect2: resolve(__dirname, 'blog/indiaai-foundation-model-startups-second-cohort/index.html'),
         newsHubRedirect: resolve(__dirname, 'blog/category/llm-news/index.html'),
+        ourTeamRedirect: resolve(__dirname, 'our-team/index.html'),
+        brandMarketingRedirect: resolve(__dirname, 'category/blog/brand-marketing/index.html'),
         reportsHub: resolve(__dirname, 'report/index.html'),
         reportCrawlerAccess2026: resolve(__dirname, 'report/llm-crawler-access-llms-txt-2026/index.html'),
         reportAiSearch2026: resolve(__dirname, 'report/state-of-ai-search-llm-marketing-2026/index.html'),
