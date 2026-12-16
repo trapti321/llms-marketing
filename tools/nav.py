@@ -75,6 +75,10 @@ INDUSTRIES = [
     ("/seo-for-car-dealerships/", "Car Dealerships", "SEO for franchise and independent auto dealers"),
     ("/seo-for-hotels/", "Hotels and Resorts", "Hotel SEO that wins direct bookings"),
     ("/seo-for-nonprofits/", "Nonprofits", "SEO for charities and foundations"),
+    ("/seo-for-architecture-firms/", "Architecture Firms", "SEO for architects and design practices"),
+    ("/seo-for-cosmetic-dentists/", "Cosmetic Dentists", "SEO for veneers, whitening and smile makeovers"),
+    ("/seo-for-logistics-companies/", "Logistics Companies", "SEO for 3PLs, brokers, carriers and warehouses"),
+    ("/geo-for-family-law-firms/", "Family Law Firms", "GEO and AI visibility for divorce and custody lawyers"),
 ]
 LOCATIONS = [
     ("/seo-by-city/", "SEO by City", "Local SEO programs in US cities"),

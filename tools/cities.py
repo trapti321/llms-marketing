@@ -28,6 +28,8 @@ CITIES = [
      "blurb": "Chicago neighborhoods and suburbs: community-area pages, lakefront geography and Illinois' biometric privacy law."},
     {"slug": "new-york-seo-agency", "city": "New York", "state": "NY", "region": "Northeast & Mid-Atlantic",
      "blurb": "New York City, our home base: borough and neighborhood pages, tiny Manhattan map-pack radii and New York advertising and data rules."},
+    {"slug": "rancho-cucamonga-seo-agency", "city": "Rancho Cucamonga", "state": "CA", "region": "Pacific & Northwest",
+     "blurb": "Local SEO and AI search for a city of about 178,000 at the I-10, I-15 and SR-210, from Alta Loma homes to Haven Avenue offices and Victoria Gardens shops."},
     {"slug": "miami-seo-agency", "city": "Miami", "state": "FL", "region": "Southeast",
      "blurb": "Miami-Dade: bilingual English and Spanish search, neighborhood pages, tourism seasons and Florida marketing rules."},
     {"slug": "west-palm-beach-seo-agency", "city": "West Palm Beach", "state": "FL", "region": "Southeast",

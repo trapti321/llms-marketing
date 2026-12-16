@@ -5,6 +5,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        city_rancho_cucamonga_seo_agency: resolve(__dirname, 'seo-by-city/rancho-cucamonga-seo-agency/index.html'),
         city_burlington_vt_seo: resolve(__dirname, 'seo-by-city/burlington-vt-seo/index.html'),
         city_waterloo_iowa_seo: resolve(__dirname, 'seo-by-city/waterloo-iowa-seo/index.html'),
         city_miami_seo_agency: resolve(__dirname, 'seo-by-city/miami-seo-agency/index.html'),
@@ -181,6 +182,12 @@ export default defineConfig({
         blogPost132: resolve(__dirname, 'blog/what-is-a-serp/index.html'),
         blogPost133: resolve(__dirname, 'blog/robots-txt/index.html'),
         blogPost134: resolve(__dirname, 'blog/xml-sitemap/index.html'),
+        blogPost135: resolve(__dirname, 'blog/google-core-update-recovery/index.html'),
+        blogPost136: resolve(__dirname, 'blog/how-to-choose-an-seo-consultant/index.html'),
+        land_architecture: resolve(__dirname, 'seo-for-architecture-firms/index.html'),
+        land_cosmeticdental: resolve(__dirname, 'seo-for-cosmetic-dentists/index.html'),
+        land_logistics: resolve(__dirname, 'seo-for-logistics-companies/index.html'),
+        land_familylaw: resolve(__dirname, 'geo-for-family-law-firms/index.html'),
         freeTools0: resolve(__dirname, 'free-tools/index.html'),
         freeTools1: resolve(__dirname, 'free-tools/ai-crawler-checker/index.html'),
         freeTools2: resolve(__dirname, 'free-tools/llms-txt-generator/index.html'),
