@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robots.txt Guide: Syntax, Examples and AI Crawlers (2026)</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://llmsmarketing.com/blog/robots-txt/">
+  <meta name="description" content="How robots.txt works in 2026: syntax, copy-and-paste examples, robots.txt vs noindex, which AI crawlers to allow, and how Google handles errors.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/blog/robots-txt/">
+  <meta property="og:title" content="Robots.txt: A Practical Guide to Syntax, Examples and AI Crawlers in 2026">
+  <meta property="og:description" content="A practical robots.txt guide with tested patterns, copy-and-paste examples, a table of AI crawlers and what blocking each one does, and the error handling Google clarified in December 2026.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/blog/robots-txt.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration on a dark navy grid: a friendly white robot standing at a gate in front of a white website window, with a green tile showing a check mark on one side and an orange tile showing a stop sign on the other, linked by dotted lines to small crawler tiles">
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="article:modified_time" content="2026-12-16">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Robots.txt: A Practical Guide to Syntax, Examples and AI Crawlers in 2026">
+  <meta name="twitter:description" content="A practical robots.txt guide with tested patterns, copy-and-paste examples, a table of AI crawlers and what blocking each one does, and the error handling Google clarified in December 2026.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/blog/robots-txt.jpg">
+  <meta name="twitter:image:alt" content="Illustration on a dark navy grid: a friendly white robot standing at a gate in front of a white website window, with a green tile showing a check mark on one side and an orange tile showing a stop sign on the other, linked by dotted lines to small crawler tiles">
+  <link rel="preload" as="image" href="/assets/images/blog/robots-txt.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261215a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://llmsmarketing.com/blog/robots-txt/#article",
+      "headline": "Robots.txt: A Practical Guide to Syntax, Examples and AI Crawlers in 2026",
+      "name": "Robots.txt Guide: Syntax, Examples and AI Crawlers (2026)",
+      "description": "How robots.txt works in 2026: syntax, copy-and-paste examples, robots.txt vs noindex, which AI crawlers to allow, and how Google handles errors.",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/robots-txt.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/robots-txt-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/robots-txt-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/robots-txt-choose.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/robots-txt-ai-bots.jpg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "wordCount": 2016,
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/blog/robots-txt/"
+      },
+      "keywords": [
+        "robots.txt",
+        "robots.txt example",
+        "robots.txt disallow",
+        "block AI crawlers",
+        "robots.txt vs noindex"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Robots.txt"
+        },
+        {
+          "@type": "Thing",
+          "name": "Web crawler"
+        },
+        {
+          "@type": "Thing",
+          "name": "Technical SEO"
+        }
+      ],
+      "citation": [
+        "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+        "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec",
+        "https://developers.google.com/crawling/docs/changelog",
+        "https://support.google.com/webmasters/answer/6062598",
+        "https://developers.openai.com/api/docs/bots",
+        "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+        "https://docs.perplexity.ai/guides/bots",
+        "https://developers.google.com/crawling/docs/google-extended"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a robots.txt file used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A robots.txt file tells web crawlers which URLs on a site they may request. Site owners use it to keep bots away from low-value pages such as carts, filters and internal search results, to set rules for AI crawlers, and to point to the XML sitemap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does robots.txt stop a page from appearing in Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google can index a blocked URL if other pages link to it, usually without a description. To keep a page out of results, allow crawling and add a noindex tag or X-Robots-Tag header, or put the page behind a password."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I do not have a robots.txt file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the file returns a 404, Google assumes there are no crawl restrictions and may crawl every URL it finds. That is fine for many small sites. A server error is different: if robots.txt returns a 5xx status, Google may stop crawling the site for a time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I block ChatGPT in robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OpenAI uses several bots. Disallow GPTBot to signal that your content should not be used for training. Disallow OAI-SearchBot to stay out of ChatGPT search answers. OpenAI says robots.txt rules may not apply to ChatGPT-User, because a person starts those visits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is robots.txt legally binding or secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is not a security control. Reputable crawlers follow it voluntarily, while others may ignore it, and anyone can read the file. Protect sensitive content with a login. For legal questions about scraping or AI training, speak to a qualified attorney."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-silo="breadcrumb">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://llmsmarketing.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://llmsmarketing.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AI Search & GEO",
+        "item": "https://llmsmarketing.com/blog/category/ai-search-geo/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Robots.txt: A Practical Guide to Syntax, Examples and AI Crawlers in 2026",
+        "item": "https://llmsmarketing.com/blog/robots-txt/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+    <main class="post-detail-container">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></nav>
+      <div class="post-meta"><a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></div>
+      <h1>Robots.txt: A Practical Guide to Syntax, Examples and AI Crawlers in 2026</h1>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-16">December 16, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-16">December 16, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">9 min read</span>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Frobots-txt%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Frobots-txt%2F&amp;text=Robots.txt%20Guide%3A%20Syntax%2C%20Examples%20and%20AI%20Crawlers%20%282026%29" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Frobots-txt%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Robots.txt%20Guide%3A%20Syntax%2C%20Examples%20and%20AI%20Crawlers%20%282026%29&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Frobots-txt%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/robots-txt/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture><source srcset="/assets/images/blog/robots-txt.webp" type="image/webp"><img src="/assets/images/blog/robots-txt.jpg" alt="Illustration on a dark navy grid: a friendly white robot standing at a gate in front of a white website window, with a green tile showing a check mark on one side and an orange tile showing a stop sign on the other, linked by dotted lines to small crawler tiles" width="1600" height="900" fetchpriority="high" decoding="async" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border);"></picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <div class="post-tldr" role="note" aria-label="Key takeaways">
+        <p class="post-tldr-title">TL;DR: robots.txt in 30 seconds</p>
+        <ul>
+          <li>Robots.txt is a public text file at the root of your site that tells crawlers which URLs they may request. It controls crawling, not indexing.</li>
+          <li>To keep a page out of Google, use noindex or a password. A blocked URL can still appear in results without a description.</li>
+          <li>AI companies use separate bots for search and training. Blocking GPTBot declines training, while blocking OAI-SearchBot removes you from ChatGPT search answers.</li>
+          <li>A missing file (404) means everything may be crawled. A server error (5xx) can stop Google from crawling your whole site.</li>
+        </ul>
+      </div>
+
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Table of Contents</summary>
+          <ol>
+          <li><a href="#definition">What Is Robots.txt?</a></li>
+          <li><a href="#syntax">How Does Robots.txt Syntax Work?</a></li>
+          <li><a href="#robots-vs-noindex">Robots.txt vs Noindex: Which Should You Use?</a></li>
+          <li><a href="#ai-crawlers">Which AI Crawlers Should You Allow in Robots.txt?</a></li>
+          <li><a href="#errors">What Happens When Robots.txt Returns an Error?</a></li>
+          <li><a href="#mistakes">7 Common Robots.txt Mistakes</a></li>
+          <li><a href="#create-test">How to Create and Test a Robots.txt File</a></li>
+          <li><a href="#key-takeaways">Key Takeaways</a></li>
+          <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          <li><a href="#where-to-start">Where to Start</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free crawl check and more articles">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free crawl check</span>
+            <p class="rail-title">Is your robots.txt blocking the wrong bots?</p>
+            <p class="rail-text">Send us your site. We will test your file against Google and the main AI crawlers and flag any rule that costs you visibility.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-post" class="rail-link">Or get a written check <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Keep reading</p>
+            <ul class="rail-list">
+            <li><a href="/blog/how-to-do-keyword-research/">How to Do Keyword Research in 2026: A 9-Step Process for Google and AI Search</a></li>
+            <li><a href="/blog/image-search-techniques/">Image Search Techniques: How to Find, Verify and Rank Images in 2026</a></li>
+            <li><a href="/blog/video-seo/">Video SEO: How to Optimize Video for Google, YouTube and AI Search</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <h2 id="definition">What Is Robots.txt?</h2>
+
+      <p><strong>Robots.txt</strong> is one of the smallest files on your website and one of the few that can make the whole site disappear from a crawler's view. One wrong slash is enough.</p>
+
+      <p class="define-answer">Robots.txt is a plain text file placed at the root of a website, such as example.com/robots.txt, that tells crawlers which URLs they may or may not request. It manages crawling. It does not reliably keep pages out of search results, and it does not protect private content, because the file is public and following it is voluntary.</p>
+
+      <p>Google's introduction to the file says it is used mainly to avoid overloading your site with requests and that <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" target="_blank" rel="noopener">"it is not a mechanism for keeping a web page out of Google."</a> Most expensive robots.txt mistakes come from ignoring that sentence.</p>
+
+      <aside class="post-note">
+        <p><strong>Sources and method:</strong> rules come from the current documentation of Google, OpenAI, Anthropic and Perplexity, opened December 16, 2026. Bot policies change, so check the linked page before a major decision. Advice marked as our view is practitioner judgment.</p>
+      </aside>
+
+      <h2 id="syntax">How Does Robots.txt Syntax Work?</h2>
+
+      <p>A file is made of groups. Each group names one or more crawlers, then lists the rules they should follow. Google supports four fields: <code>user-agent</code>, <code>allow</code>, <code>disallow</code> and <code>sitemap</code>.</p>
+
+      <div class="cite-block">
+        <div class="cite-head"><span>Simple robots.txt for most sites</span><button type="button" class="cite-copy" data-copy-target="robots-basic-text">Copy</button></div>
+        <pre id="robots-basic-text">User-agent: *
+Disallow: /cart/
+Disallow: /internal-search/
+
+Sitemap: https://www.example.com/sitemap.xml</pre>
+      </div>
+
+      <p>This tells every crawler to skip the cart and internal search pages, and shows where the <a href="/blog/xml-sitemap/">XML sitemap</a> lives. Many small sites need nothing more.</p>
+
+      <h3 id="patterns">Paths and wildcards</h3>
+      <p>Paths start with a slash and are case-sensitive. An asterisk matches any run of characters, and a dollar sign marks the end of the URL.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>robots.txt path patterns and what they match</caption>
+          <thead><tr><th scope="col">Rule</th><th scope="col">Matches</th><th scope="col">Does not match</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code>Disallow: /</code></th><td>Every URL on the host</td><td>Nothing</td></tr>
+            <tr><th scope="row"><code>Disallow:</code></th><td>Nothing, so all URLs are allowed</td><td>Every URL</td></tr>
+            <tr><th scope="row"><code>Disallow: /private/</code></th><td>/private/ and everything inside it</td><td>/private and /Private/</td></tr>
+            <tr><th scope="row"><code>Disallow: /fish</code></th><td>/fish, /fish.html and /fishing/</td><td>/Fish and /catfish</td></tr>
+            <tr><th scope="row"><code>Disallow: /*?sort=</code></th><td>Any URL containing ?sort=</td><td>/shoes?color=red&amp;sort=price</td></tr>
+            <tr><th scope="row"><code>Disallow: /*.pdf$</code></th><td>URLs that end in .pdf</td><td>/guide.pdf?download=1</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Look closely at the sort example. It only catches URLs where <code>sort</code> is the first parameter. Add <code>Disallow: /*&amp;sort=</code> to cover the rest.</p>
+
+      <h3 id="precedence">Which rule wins?</h3>
+      <p>For Google, <a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" target="_blank" rel="noopener">the longest matching path wins</a>, whatever order the rules are in. If an allow and a disallow rule tie, the less restrictive one applies. So <code>Allow: /shop/sale/</code> beats <code>Disallow: /shop/</code> for pages in the sale folder.</p>
+
+      <h3 id="group-trap">The group trap</h3>
+      <p>A crawler follows only the most specific group that names it. Groups for named bots are not combined with the <code>*</code> group. Look at this file:</p>
+
+      <div class="cite-block">
+        <div class="cite-head"><span>The group trap</span><button type="button" class="cite-copy" data-copy-target="robots-group-text">Copy</button></div>
+        <pre id="robots-group-text">User-agent: *
+Disallow: /private/
+
+User-agent: Googlebot
+Disallow: /drafts/</pre>
+      </div>
+
+      <p>Googlebot may crawl <code>/private/</code> here, because it reads only its own group. If a named bot needs the general rules too, repeat them inside its group.</p>
+
+      <h3 id="limits">Limits to remember</h3>
+      <ul>
+        <li><strong>Location:</strong> the file covers only its own host, protocol and port. <code>shop.example.com</code> needs its own file.</li>
+        <li><strong>Size:</strong> Google ignores anything after 500 KiB.</li>
+        <li><strong>Caching:</strong> Google generally caches the file for up to 24 hours, so changes are not instant.</li>
+        <li><strong>Crawl-delay:</strong> Google ignores it. Anthropic says it supports it.</li>
+      </ul>
+
+      <h2 id="robots-vs-noindex">Robots.txt vs Noindex: Which Should You Use?</h2>
+
+      <p>Use robots.txt to control crawling and noindex to control indexing. They solve different problems, and using both on one URL defeats the purpose.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/robots-txt-choose.webp" type="image/webp">
+          <img src="/assets/images/blog/robots-txt-choose.jpg" alt="Decision diagram titled Robots.txt, noindex or password? Three cards. Save crawl time on low-value URLs: use robots.txt, the bot never opens the page. Keep a page out of search: use noindex, the bot must open the page to see the tag. Keep content private: use a login, nobody without access can open it. Footnote: do not combine a robots.txt block with noindex on the same URL" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Three goals, three tools. Combining the first two on one URL makes noindex invisible.</figcaption>
+      </figure>
+
+      <p>The reason is simple. A crawler has to open a page to see its noindex tag. If robots.txt blocks the visit, the tag is never read, and the URL can still be listed because other sites link to it.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>robots.txt vs noindex vs password protection</caption>
+          <thead><tr><th scope="col">Your goal</th><th scope="col">Use</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Stop bots wasting time on filter URLs</th><td>robots.txt</td><td>It controls crawling</td></tr>
+            <tr><th scope="row">Keep a page out of search results</th><td>noindex tag or X-Robots-Tag header</td><td>The page must stay crawlable so the tag can be seen</td></tr>
+            <tr><th scope="row">Keep a PDF out of results</th><td>X-Robots-Tag: noindex header</td><td>A PDF has no HTML head for a meta tag</td></tr>
+            <tr><th scope="row">Protect private information</th><td>A login or password</td><td>robots.txt is public and voluntary</td></tr>
+            <tr><th scope="row">Merge duplicate pages</th><td>Canonical tag or redirect</td><td>Blocking hides the canonical signal</td></tr>
+            <tr><th scope="row">Stay out of AI Overviews but in Search</th><td>Search generative AI control in Search Console</td><td>Google-Extended does not cover these features</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Writing <code>Noindex:</code> inside robots.txt does nothing for Google either. It <a href="https://developers.google.com/search/blog/2019/07/a-note-on-unsupported-rules-in-robotstxt" target="_blank" rel="noopener">stopped honoring that unofficial rule on September 1, 2019</a>.</p>
+
+      <h2 id="ai-crawlers">Which AI Crawlers Should You Allow in Robots.txt?</h2>
+
+      <p>Allow AI search crawlers if you want to appear in AI answers. Training crawlers are a separate business decision. The names look alike, so check what each one does before blocking it.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/robots-txt-ai-bots.webp" type="image/webp">
+          <img src="/assets/images/blog/robots-txt-ai-bots.jpg" alt="Diagram titled AI bots do three different jobs. Search bots, OAI-SearchBot, Claude-SearchBot and PerplexityBot: help your pages appear in AI answers. Training bots, GPTBot and ClaudeBot: collect content for future models. User-triggered visits, ChatGPT-User, Claude-User and Perplexity-User: open a page because a person asked, and some may not follow robots.txt" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Decide on each job separately. Declining training does not require leaving AI search.</figcaption>
+      </figure>
+
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>AI crawlers and robots.txt tokens, from each company's documentation</caption>
+          <thead><tr><th scope="col">Token</th><th scope="col">Company</th><th scope="col">Purpose</th><th scope="col">If you block it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">OAI-SearchBot</th><td>OpenAI</td><td>Surfaces sites in ChatGPT search</td><td>You are not shown in ChatGPT search answers, though navigational links may remain</td></tr>
+            <tr><th scope="row">GPTBot</th><td>OpenAI</td><td>Training foundation models</td><td>Signals your content should not be used for training</td></tr>
+            <tr><th scope="row">ChatGPT-User</th><td>OpenAI</td><td>Visits triggered by a user</td><td>robots.txt rules may not apply</td></tr>
+            <tr><th scope="row">Claude-SearchBot</th><td>Anthropic</td><td>Improves search results in Claude</td><td>May reduce your visibility and accuracy in results</td></tr>
+            <tr><th scope="row">ClaudeBot</th><td>Anthropic</td><td>Collects training data</td><td>Signals future content should be excluded from training</td></tr>
+            <tr><th scope="row">Claude-User</th><td>Anthropic</td><td>Visits triggered by a user</td><td>May reduce your visibility for user-directed searches</td></tr>
+            <tr><th scope="row">PerplexityBot</th><td>Perplexity</td><td>Surfaces and links sites in Perplexity</td><td>You can lose visibility in its results</td></tr>
+            <tr><th scope="row">Perplexity-User</th><td>Perplexity</td><td>Visits triggered by a user</td><td>Generally ignores robots.txt</td></tr>
+            <tr><th scope="row">Google-Extended</th><td>Google</td><td>Controls Gemini training and some grounding</td><td>No effect on Google Search inclusion or ranking</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Sources: <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OpenAI</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">Anthropic</a>, <a href="https://docs.perplexity.ai/guides/bots" target="_blank" rel="noopener">Perplexity</a> and <a href="https://developers.google.com/crawling/docs/google-extended" target="_blank" rel="noopener">Google</a>.</p>
+
+      <h3 id="search-not-training">Example: allow AI search, decline training</h3>
+      <p>This is a common middle position for publishers and brands with original content.</p>
+
+      <div class="cite-block">
+        <div class="cite-head"><span>Allow AI search, decline AI training</span><button type="button" class="cite-copy" data-copy-target="robots-ai-text">Copy</button></div>
+        <pre id="robots-ai-text"># AI search crawlers: allowed
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+Disallow: /cart/
+
+# AI training: not allowed
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Disallow: /
+
+# Everyone else
+User-agent: *
+Disallow: /cart/
+
+Sitemap: https://www.example.com/sitemap.xml</pre>
+      </div>
+
+      <p><strong>Our view:</strong> most service businesses and stores gain little by blocking training bots, because their content exists to be known. Publishers who sell content have a stronger case. In our study of the top 1,000 websites, <a href="/report/llm-crawler-access-llms-txt-2026/">22.4% blocked GPTBot, while 12.0% blocked OAI-SearchBot</a>. It is worth making sure a search block is a choice rather than an accident.</p>
+
+      <h3 id="ai-overviews">Robots.txt does not opt you out of AI Overviews</h3>
+      <p>Blocking Google-Extended does not remove you from AI Overviews or AI Mode, because those are part of Google Search. Google offers a separate <a href="https://support.google.com/webmasters/answer/16908024" target="_blank" rel="noopener">Search generative AI control</a> in Search Console. Blocking Googlebot would also affect your normal search listings.</p>
+
+      <h3 id="test-ai">Check your own file</h3>
+      <p>Paste it into our free <a href="/free-tools/ai-crawler-checker/">AI crawler checker</a> to see which of the major bots can reach a given URL. Then check your firewall or CDN. A bot can be allowed in robots.txt and still be blocked at the network level.</p>
+
+      <h2 id="errors">What Happens When Robots.txt Returns an Error?</h2>
+
+      <p>A missing file is harmless. A broken one is not. On December 2, 2026, Google <a href="https://developers.google.com/crawling/docs/changelog" target="_blank" rel="noopener">corrected its documentation</a> on this point, while noting that its crawler behavior had not changed.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>How Google handles robots.txt errors</caption>
+          <thead><tr><th scope="col">Response</th><th scope="col">What Google does</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2xx</th><td>Reads and applies the file</td></tr>
+            <tr><th scope="row">3xx</th><td>Follows at least five redirects, then treats it as a 404</td></tr>
+            <tr><th scope="row">4xx, except 429</th><td>Acts as if no robots.txt exists, so nothing is restricted</td></tr>
+            <tr><th scope="row">5xx and 429, first 12 hours</th><td>Stops crawling the site and keeps retrying the file</td></tr>
+            <tr><th scope="row">5xx and 429, up to 30 days</th><td>Uses the last good cached copy. With no cached copy, stops crawling</td></tr>
+            <tr><th scope="row">5xx and 429, after about 30 days</th><td>If the site is generally available, acts as if there is no robots.txt</td></tr>
+            <tr><th scope="row">DNS failures and timeouts</th><td>Generally stops crawling until resolved, with no fallback to a cached copy</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>In practice, your homepage can load normally while <code>/robots.txt</code> returns a 503 and crawling quietly stops. Add the file to your uptime monitoring. And do not use 401 or 403 codes to slow Google down: it treats them as "no restrictions."</p>
+
+      <h2 id="mistakes">7 Common Robots.txt Mistakes</h2>
+
+      <ol>
+        <li><strong>Leaving <code>Disallow: /</code> in place after launch.</strong> This is the classic staging leftover. Check it on day one of any redesign.</li>
+        <li><strong>Blocking CSS and JavaScript.</strong> Google renders pages, and it needs those files to see the content properly.</li>
+        <li><strong>Trying to hide private pages.</strong> Listing <code>/secret-pricing/</code> in a public file tells everyone where it is.</li>
+        <li><strong>Blocking a page to remove it from Google.</strong> Use noindex and leave the page crawlable.</li>
+        <li><strong>Forgetting subdomains.</strong> Your blog or shop subdomain needs its own file.</li>
+        <li><strong>Blocking URLs that are in your sitemap.</strong> Choose one signal.</li>
+        <li><strong>Copying someone else's file.</strong> Their blocked folders may be your product pages.</li>
+      </ol>
+      <p>Moving to a new site soon? Our <a href="/blog/website-redesign-seo/">website redesign SEO guide</a> includes the launch-day checks.</p>
+
+      <h2 id="create-test">How to Create and Test a Robots.txt File</h2>
+
+      <ol>
+        <li><strong>See what you have.</strong> Open <code>yoursite.com/robots.txt</code>. Many platforms generate one for you.</li>
+        <li><strong>Edit it in the right place.</strong> On WordPress, use your SEO plugin's file editor or upload a text file to the root. Shopify uses a <code>robots.txt.liquid</code> template. On a custom site, save it as UTF-8 plain text in the web root.</li>
+        <li><strong>Write the fewest rules that do the job.</strong> Each rule is something to maintain.</li>
+        <li><strong>Test important URLs before publishing.</strong> Include your homepage, a top product or service page, a blog post and one URL you mean to block.</li>
+        <li><strong>Publish, then open the live file</strong> and confirm it returns a 200 status.</li>
+        <li><strong>Check Search Console.</strong> The <a href="https://support.google.com/webmasters/answer/6062598" target="_blank" rel="noopener">robots.txt report</a> shows the files Google found, when it last read them and any errors. You can request a recrawl there after an urgent fix.</li>
+      </ol>
+      <p>Use URL Inspection to confirm that one page is allowed. If you see "Indexed, though blocked by robots.txt", decide whether you want the page in search. If yes, unblock it. If no, unblock it and add noindex.</p>
+      <p>For checks beyond this file, work through our <a href="/blog/technical-seo-checklist/">technical SEO checklist</a>, or ask about our <a href="/services/technical-seo/">technical SEO service</a>. To plan for AI answers as a whole, see our <a href="/services/ai-search-visibility/">AI search visibility service</a>.</p>
+
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Robots.txt controls crawling. Use noindex for search visibility and a login for privacy.</li>
+        <li>A bot follows only its most specific group, so repeat shared rules where needed.</li>
+        <li>Decide on AI search bots and AI training bots separately.</li>
+        <li>Monitor the file itself, because a 5xx error on robots.txt can stop Google from crawling the site.</li>
+      </ul>
+
+      <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+      <h3 id="faq-1">What is a robots.txt file used for?</h3>
+      <p>A robots.txt file tells web crawlers which URLs on a site they may request. Site owners use it to keep bots away from low-value pages such as carts, filters and internal search results, to set rules for AI crawlers, and to point to the XML sitemap.</p>
+
+      <h3 id="faq-2">Does robots.txt stop a page from appearing in Google?</h3>
+      <p>No. Google can index a blocked URL if other pages link to it, usually without a description. To keep a page out of results, allow crawling and add a noindex tag or X-Robots-Tag header, or put the page behind a password.</p>
+
+      <h3 id="faq-3">What happens if I do not have a robots.txt file?</h3>
+      <p>If the file returns a 404, Google assumes there are no crawl restrictions and may crawl every URL it finds. That is fine for many small sites. A server error is different: if robots.txt returns a 5xx status, Google may stop crawling the site for a time.</p>
+
+      <h3 id="faq-4">How do I block ChatGPT in robots.txt?</h3>
+      <p>OpenAI uses several bots. Disallow GPTBot to signal that your content should not be used for training. Disallow OAI-SearchBot to stay out of ChatGPT search answers. OpenAI says robots.txt rules may not apply to ChatGPT-User, because a person starts those visits.</p>
+
+      <h3 id="faq-5">Is robots.txt legally binding or secure?</h3>
+      <p>It is not a security control. Reputable crawlers follow it voluntarily, while others may ignore it, and anyone can read the file. Protect sensitive content with a login. For legal questions about scraping or AI training, speak to a qualified attorney.</p>
+
+      <h2 id="where-to-start">Where to Start</h2>
+
+      <p>Open your robots.txt now and read it line by line. If you cannot explain why a rule is there, find out before your next launch. Then run the file through the <a href="/free-tools/ai-crawler-checker/">AI crawler checker</a>.</p>
+
+      <p>Not sure what a rule is doing? <a href="/book-a-call/">Book a free call</a> or use the form below.</p>
+
+      <!-- silo:start -->
+      <aside class="silo-nav" aria-labelledby="silo-nav-title">
+        <p class="silo-eyebrow">Part of our AI Search &amp; GEO guides</p>
+        <h2 id="silo-nav-title">More on <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></h2>
+        <ul class="silo-list">
+          <li><a href="/blog/what-is-seo/">What Is SEO? How Search Engine Optimization Works for Your Business</a></li>
+          <li><a href="/blog/ai-search-visibility-how-to-show-up-in-chatgpt-perplexity-and-gemini/">AI Search Visibility: How to Show Up in ChatGPT, Perplexity, and Gemini</a></li>
+          <li><a href="/blog/how-does-google-rank-web-pages/">How Does Google Rank Web Pages? Crawling, Indexing, Ranking Systems and AI Overviews Explained</a></li>
+          <li><a href="/blog/seo-visibility-score/">SEO Visibility Score: What It Is, What Counts as Good and How to Improve It</a></li>
+          <li><a href="/blog/search-intent/">Search Intent: What It Is, the 4 Types, and How to Match It</a></li>
+          <li><a href="/blog/how-to-get-your-brand-recommended-by-chatgpt/">How to Get Your Brand Recommended by ChatGPT: A Step-by-Step Guide</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/ai-search-visibility/">AI Search Visibility</a> · <a href="/services/ai-seo/">AI SEO &amp; Content</a> · <a href="/blog/category/ai-search-geo/" class="silo-all">All AI Search &amp; GEO guides →</a></p>
+      </aside>
+      <!-- silo:end -->
+
+      <section class="lead-box" aria-labelledby="lead-title-post">
+        <span class="lead-eyebrow">Free crawl check</span>
+        <h2 id="lead-title-post" class="lead-title">Want your robots.txt checked by a person?</h2>
+        <p class="lead-text">Send your website. I'll test your robots.txt against Google and the main AI crawlers and reply personally with any rule worth changing.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="blog-robots-txt">
+          <input type="hidden" name="_subject" value="New blog lead: Robots.txt guide">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/blog/robots-txt/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-post" class="form-label">Name</label>
+              <input type="text" id="lead-name-post" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-post" class="form-label">Work email</label>
+              <input type="email" id="lead-email-post" class="form-control" name="email" placeholder="you@company.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-post" class="form-label">Website</label>
+              <input type="text" id="lead-website-post" class="form-control" name="website" placeholder="yourcompany.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-post" class="form-label">Anything you want blocked or allowed <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-post" class="form-control" name="message" rows="3" placeholder="e.g. allow AI search but not AI training"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Crawl Check</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Frobots-txt%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Frobots-txt%2F&amp;text=Robots.txt%20Guide%3A%20Syntax%2C%20Examples%20and%20AI%20Crawlers%20%282026%29" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Frobots-txt%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Robots.txt%20Guide%3A%20Syntax%2C%20Examples%20and%20AI%20Crawlers%20%282026%29&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Frobots-txt%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/robots-txt/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">Written by</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. The work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More articles</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+            <p>Founder: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/llms-marketing/" class="linkedin-link" aria-label="LLM's Marketing on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

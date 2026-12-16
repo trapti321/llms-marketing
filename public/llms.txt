@@ -102,6 +102,10 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [What Does a GEO Agency Do? Services, Deliverables, Costs and Red Flags](https://llmsmarketing.com/blog/what-does-a-geo-agency-do/)
+- [What Is a SERP? Search Engine Results Pages Explained, From Blue Links to AI Overviews](https://llmsmarketing.com/blog/what-is-a-serp/)
+- [Robots.txt: A Practical Guide to Syntax, Examples and AI Crawlers in 2026](https://llmsmarketing.com/blog/robots-txt/)
+- [XML Sitemap Guide: What It Is, How to Create One and How to Fix Common Errors](https://llmsmarketing.com/blog/xml-sitemap/)
 - [How to Do Keyword Research in 2026: A 9-Step Process for Google and AI Search](https://llmsmarketing.com/blog/how-to-do-keyword-research/)
 - [How to Increase Website Traffic: 15 Strategies Ranked by Time to Impact](https://llmsmarketing.com/blog/how-to-increase-website-traffic/)
 - [Free SEO Tools: 20 Genuinely Free Tools for 2026, Grouped by Job (With Real Limits)](https://llmsmarketing.com/blog/free-seo-tools/)

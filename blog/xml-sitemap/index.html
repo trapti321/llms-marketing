@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XML Sitemap: What It Is, How to Create and Submit One</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://llmsmarketing.com/blog/xml-sitemap/">
+  <meta name="description" content="What an XML sitemap is, whether you need one, how to create and submit it on WordPress, Shopify or a custom site, and how to fix Search Console errors.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/blog/xml-sitemap/">
+  <meta property="og:title" content="XML Sitemap Guide: What It Is, How to Create One and How to Fix Common Errors">
+  <meta property="og:description" content="A practical XML sitemap guide: a copy-and-paste example, which URLs to include, honest lastmod dates, sitemap indexes for large sites and fixes for Search Console errors.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/blog/xml-sitemap.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration on a dark navy grid: a white sitemap tile at the top connected by dotted lines to three colored folder tiles, which branch down to six small page tiles, with a yellow magnifying glass inspecting one of the pages">
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="article:modified_time" content="2026-12-16">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="XML Sitemap Guide: What It Is, How to Create One and How to Fix Common Errors">
+  <meta name="twitter:description" content="A practical XML sitemap guide: a copy-and-paste example, which URLs to include, honest lastmod dates, sitemap indexes for large sites and fixes for Search Console errors.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/blog/xml-sitemap.jpg">
+  <meta name="twitter:image:alt" content="Illustration on a dark navy grid: a white sitemap tile at the top connected by dotted lines to three colored folder tiles, which branch down to six small page tiles, with a yellow magnifying glass inspecting one of the pages">
+  <link rel="preload" as="image" href="/assets/images/blog/xml-sitemap.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261215a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://llmsmarketing.com/blog/xml-sitemap/#article",
+      "headline": "XML Sitemap Guide: What It Is, How to Create One and How to Fix Common Errors",
+      "name": "XML Sitemap: What It Is, How to Create and Submit One",
+      "description": "What an XML sitemap is, whether you need one, how to create and submit it on WordPress, Shopify or a custom site, and how to fix Search Console errors.",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/xml-sitemap.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/xml-sitemap-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/xml-sitemap-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/xml-sitemap-include.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/xml-sitemap-index.jpg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "wordCount": 1793,
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/blog/xml-sitemap/"
+      },
+      "keywords": [
+        "XML sitemap",
+        "how to create an XML sitemap",
+        "submit sitemap to Google",
+        "sitemap index",
+        "sitemap lastmod"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Sitemaps"
+        },
+        {
+          "@type": "Thing",
+          "name": "Google Search Console"
+        },
+        {
+          "@type": "Thing",
+          "name": "Technical SEO"
+        }
+      ],
+      "citation": [
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+        "https://support.google.com/webmasters/answer/7451001",
+        "https://www.sitemaps.org/protocol.html",
+        "https://blogs.bing.com/webmaster/July-2025/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an XML sitemap used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An XML sitemap tells search engines which URLs on your site you want them to discover, and optionally when each one last changed. It is most useful for large sites, new sites with few links, and sites with a lot of media or news content. It does not guarantee indexing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find my website's sitemap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Try adding /sitemap.xml, /sitemap_index.xml or /wp-sitemap.xml to your domain. If none loads, open yoursite.com/robots.txt and look for a line that starts with Sitemap. You can also check the Sitemaps report in Google Search Console."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many URLs can an XML sitemap have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single sitemap can contain up to 50,000 URLs and must be no larger than 50MB uncompressed. If you exceed either limit, split the list into several sitemaps and submit a sitemap index file that references them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a sitemap improve rankings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not directly. A sitemap helps search engines find pages, and a page must be found before it can rank. Once a page is discovered, its content, relevance, links and overall quality determine how it performs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I update my sitemap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It should update automatically whenever you publish, remove or significantly change a page. You do not need to resubmit it each time, because search engines revisit submitted sitemaps. Change the lastmod date only when the page content has really changed."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-silo="breadcrumb">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://llmsmarketing.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://llmsmarketing.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AI Search & GEO",
+        "item": "https://llmsmarketing.com/blog/category/ai-search-geo/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "XML Sitemap Guide: What It Is, How to Create One and How to Fix Common Errors",
+        "item": "https://llmsmarketing.com/blog/xml-sitemap/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+    <main class="post-detail-container">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></nav>
+      <div class="post-meta"><a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></div>
+      <h1>XML Sitemap Guide: What It Is, How to Create One and How to Fix Common Errors</h1>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-16">December 16, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-16">December 16, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">8 min read</span>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fxml-sitemap%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fxml-sitemap%2F&amp;text=XML%20Sitemap%3A%20What%20It%20Is%2C%20How%20to%20Create%20and%20Submit%20One" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fxml-sitemap%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=XML%20Sitemap%3A%20What%20It%20Is%2C%20How%20to%20Create%20and%20Submit%20One&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fxml-sitemap%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/xml-sitemap/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture><source srcset="/assets/images/blog/xml-sitemap.webp" type="image/webp"><img src="/assets/images/blog/xml-sitemap.jpg" alt="Illustration on a dark navy grid: a white sitemap tile at the top connected by dotted lines to three colored folder tiles, which branch down to six small page tiles, with a yellow magnifying glass inspecting one of the pages" width="1600" height="900" fetchpriority="high" decoding="async" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border);"></picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <div class="post-tldr" role="note" aria-label="Key takeaways">
+        <p class="post-tldr-title">TL;DR: XML sitemaps in 30 seconds</p>
+        <ul>
+          <li>An XML sitemap is a file listing the URLs you want search engines to find. It helps discovery but does not guarantee crawling, indexing or rankings.</li>
+          <li>Include only canonical, indexable pages that return a 200 status. Each file can hold 50,000 URLs or 50MB uncompressed.</li>
+          <li>Google ignores priority and changefreq. It uses lastmod only when your dates are consistently accurate.</li>
+          <li>Most platforms create a sitemap for you. Submit it once in Search Console, list it in robots.txt, then check the report for errors.</li>
+        </ul>
+      </div>
+
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Table of Contents</summary>
+          <ol>
+          <li><a href="#definition">What Is an XML Sitemap?</a></li>
+          <li><a href="#do-you-need-one">Do You Need a Sitemap?</a></li>
+          <li><a href="#example">What Does an XML Sitemap Look Like?</a></li>
+          <li><a href="#what-to-include">Which URLs Should You Include?</a></li>
+          <li><a href="#create">How to Create an XML Sitemap</a></li>
+          <li><a href="#submit">How to Submit a Sitemap to Google and Bing</a></li>
+          <li><a href="#errors">How to Fix Common Sitemap Errors</a></li>
+          <li><a href="#ai-search">Do Sitemaps Help With AI Search?</a></li>
+          <li><a href="#maintenance">A 10-Minute Monthly Sitemap Check</a></li>
+          <li><a href="#key-takeaways">Key Takeaways</a></li>
+          <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          <li><a href="#where-to-start">Where to Start</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free sitemap check and more articles">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free sitemap check</span>
+            <p class="rail-title">Is your sitemap helping or hurting?</p>
+            <p class="rail-text">Send us your site. We will compare your sitemap with what Google can index and list the URLs to add, fix or remove.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-post" class="rail-link">Or get a written check <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Keep reading</p>
+            <ul class="rail-list">
+            <li><a href="/blog/search-intent/">Search Intent: What It Is, the 4 Types, and How to Match It</a></li>
+            <li><a href="/blog/search-console-impressions-no-clicks/">Search Console Impressions but No Clicks? How to Diagnose and Fix Low CTR</a></li>
+            <li><a href="/blog/seo-report/">SEO Report: What a Useful Monthly SEO Report Should Include (With a One-Page Template)</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <h2 id="definition">What Is an XML Sitemap?</h2>
+
+      <p>An <strong>XML sitemap</strong> is a list of your important URLs, written for search engines rather than people. Think of it as a stock list you hand to a new warehouse worker. They could walk every aisle, but the list gets them started faster.</p>
+
+      <p class="define-answer">An XML sitemap is a file, usually at yoursite.com/sitemap.xml, that lists the pages, images or videos you want search engines to discover, along with optional details such as when each page last changed. It supports discovery only. Submitting a sitemap does not guarantee that a URL will be crawled, indexed or ranked.</p>
+
+      <p>Google is direct about this limit. Its documentation calls a submitted sitemap <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener">"merely a hint"</a>. A sitemap cannot rescue a thin page, and it does not replace internal links.</p>
+
+      <h3 id="xml-vs-html">XML sitemap vs HTML sitemap</h3>
+      <p>An XML sitemap is a machine-readable file for crawlers. An HTML sitemap is a normal web page of links for visitors. You may want both on a very large site, but the XML version is what you submit to Google and Bing.</p>
+
+      <aside class="post-note">
+        <p><strong>Sources and method:</strong> limits and rules come from Google Search Central, Search Console Help and the sitemaps.org protocol, opened December 16, 2026. Platform steps can change, so check your own dashboard. Recommendations marked as our view are practitioner judgment.</p>
+      </aside>
+
+      <h2 id="do-you-need-one">Do You Need a Sitemap?</h2>
+
+      <p>Google says you <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview" target="_blank" rel="noopener">might need a sitemap</a> if your site is large, is new with few external links, or has a lot of video, images or news content. You might not need one if the site has about 500 pages or fewer and every important page is linked internally.</p>
+
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Do you need an XML sitemap? Guidance by site type</caption>
+          <thead><tr><th scope="col">Your site</th><th scope="col">Need</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">New site with few backlinks</th><td>Strong</td><td>Crawlers have few other ways to find you</td></tr>
+            <tr><th scope="row">Large store or marketplace</th><td>Strong</td><td>Products change often and deep pages get missed</td></tr>
+            <tr><th scope="row">News or media site</th><td>Strong</td><td>Speed of discovery matters</td></tr>
+            <tr><th scope="row">Site with weak internal linking</th><td>Useful, but fix the links too</td><td>A sitemap shows the URL, links show its importance</td></tr>
+            <tr><th scope="row">Ten-page local business site</th><td>Optional</td><td>Google can usually find everything through your menu</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p><strong>Our view:</strong> have one anyway. It costs almost nothing, and the Search Console report it unlocks is worth more than the file itself.</p>
+
+      <h2 id="example">What Does an XML Sitemap Look Like?</h2>
+
+      <p>A basic sitemap needs only a wrapper, a <code>url</code> entry for each page and the page's full address in <code>loc</code>.</p>
+
+      <div class="cite-block">
+        <div class="cite-head"><span>Basic XML sitemap</span><button type="button" class="cite-copy" data-copy-target="sitemap-example-text">Copy</button></div>
+        <pre id="sitemap-example-text">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://www.example.com/&lt;/loc&gt;
+    &lt;lastmod&gt;2026-12-01&lt;/lastmod&gt;
+  &lt;/url&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://www.example.com/services/roof-repair/&lt;/loc&gt;
+    &lt;lastmod&gt;2026-11-18&lt;/lastmod&gt;
+  &lt;/url&gt;
+&lt;/urlset&gt;</pre>
+      </div>
+
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>XML sitemap tags and how Google treats them</caption>
+          <thead><tr><th scope="col">Tag</th><th scope="col">Required</th><th scope="col">How Google treats it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code>&lt;urlset&gt;</code></th><td>Yes</td><td>Wraps the file and declares the protocol</td></tr>
+            <tr><th scope="row"><code>&lt;loc&gt;</code></th><td>Yes</td><td>The absolute URL, including https and the right host</td></tr>
+            <tr><th scope="row"><code>&lt;lastmod&gt;</code></th><td>No</td><td>Used if it is consistently and verifiably accurate</td></tr>
+            <tr><th scope="row"><code>&lt;changefreq&gt;</code></th><td>No</td><td>Ignored</td></tr>
+            <tr><th scope="row"><code>&lt;priority&gt;</code></th><td>No</td><td>Ignored</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="lastmod">Should you use lastmod?</h3>
+      <p>Yes, if the date is true. Update it when the main content changes in a way a reader would notice. Do not stamp every URL with today's date on each build. Once the dates stop matching reality, Google has no reason to trust them. If your system cannot produce honest dates, leave the tag out.</p>
+      <p>Bing also recommends <a href="https://blogs.bing.com/webmaster/July-2025/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search" target="_blank" rel="noopener">keeping sitemaps current with accurate lastmod values</a>, and Bing's index supports Microsoft's AI answers as well as its search results.</p>
+
+      <h2 id="what-to-include">Which URLs Should You Include?</h2>
+
+      <p>Include a URL only if you would be happy for a searcher to land on it. Every entry should pass four checks.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/xml-sitemap-include.webp" type="image/webp">
+          <img src="/assets/images/blog/xml-sitemap-include.jpg" alt="Decision diagram titled Should this URL be in your sitemap? Four questions: Does it return a 200 status? Is it the canonical version? Can it be indexed, with no noindex tag or robots.txt block? Would you want a searcher to land here? If all four are yes, include it. If any is no, leave it out and fix the cause if the page matters" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Four yes answers put a URL in the sitemap. One no keeps it out.</figcaption>
+      </figure>
+
+      <p>Leave these out:</p>
+      <ul>
+        <li>Redirects and 404 pages.</li>
+        <li>Pages with a noindex tag, or blocked in <a href="/blog/robots-txt/">robots.txt</a>.</li>
+        <li>Duplicate and parameter URLs, such as <code>?sort=price</code>, that point to another canonical.</li>
+        <li>Cart, checkout, login, thank-you and internal search pages.</li>
+        <li>Thin tag and archive pages nobody needs.</li>
+      </ul>
+      <p>Mixed signals are the real cost. If a URL is in your sitemap but carries a noindex tag, you are asking for two opposite things.</p>
+
+      <h2 id="create">How to Create an XML Sitemap</h2>
+
+      <p>Check whether you already have one. Visit <code>/sitemap.xml</code>, <code>/sitemap_index.xml</code> or <code>/wp-sitemap.xml</code> on your domain, or look for a <code>Sitemap:</code> line in your robots.txt file.</p>
+
+      <h3 id="wordpress">WordPress</h3>
+      <p>WordPress has generated a sitemap at <code>/wp-sitemap.xml</code> since version 5.5. SEO plugins such as Yoast SEO and Rank Math replace it with their own version and give you more control over what is listed. Use one generator, not two.</p>
+
+      <h3 id="hosted">Shopify, Wix and Squarespace</h3>
+      <p>These platforms create and update <code>/sitemap.xml</code> automatically. Your job is to manage what goes in by controlling which pages are published and indexable.</p>
+
+      <h3 id="custom">Custom and static sites</h3>
+      <p>Generate the file in your build process or from the database, so new pages appear without anyone remembering. For a small static site, a crawler such as Screaming Frog can export one, but you will need to repeat that after each change.</p>
+
+      <h3 id="large-sites">Large sites: use a sitemap index</h3>
+      <p>One sitemap can hold <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener">50,000 URLs or 50MB uncompressed</a>. Past that, split the list and submit an index file that points to each part. An index can reference up to 50,000 sitemaps, and <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps" target="_blank" rel="noopener">Search Console accepts up to 500 index files per site</a>.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/xml-sitemap-index.webp" type="image/webp">
+          <img src="/assets/images/blog/xml-sitemap-index.jpg" alt="Diagram titled How a sitemap index organizes a large site. A sitemap index file at the top points to four child sitemaps: products, categories, blog and locations, each holding up to 50,000 URLs. Note: an index can list up to 50,000 sitemaps, and an index cannot point to another index" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Splitting by page type also shows you which section has an indexing problem.</figcaption>
+      </figure>
+
+
+      <div class="cite-block">
+        <div class="cite-head"><span>Sitemap index</span><button type="button" class="cite-copy" data-copy-target="sitemap-index-text">Copy</button></div>
+        <pre id="sitemap-index-text">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;sitemap&gt;
+    &lt;loc&gt;https://www.example.com/sitemaps/products.xml&lt;/loc&gt;
+    &lt;lastmod&gt;2026-12-10&lt;/lastmod&gt;
+  &lt;/sitemap&gt;
+  &lt;sitemap&gt;
+    &lt;loc&gt;https://www.example.com/sitemaps/blog.xml&lt;/loc&gt;
+    &lt;lastmod&gt;2026-12-04&lt;/lastmod&gt;
+  &lt;/sitemap&gt;
+&lt;/sitemapindex&gt;</pre>
+      </div>
+
+      <p>We suggest splitting by page type even below the limit. If 95% of blog URLs are indexed but only 40% of products are, you know where to look.</p>
+
+      <h2 id="submit">How to Submit a Sitemap to Google and Bing</h2>
+
+      <p>Submit the file once. Search engines return to it on their own schedule.</p>
+      <ol>
+        <li><strong>Google Search Console.</strong> Open your property, choose Sitemaps, enter the sitemap URL and submit.</li>
+        <li><strong>robots.txt.</strong> Add <code>Sitemap: https://www.example.com/sitemap.xml</code> on its own line. Any crawler can find it there.</li>
+        <li><strong>Bing Webmaster Tools.</strong> Submit the same URL in its Sitemaps section.</li>
+        <li><strong>Check back in a few days.</strong> Confirm the status and the number of discovered pages.</li>
+      </ol>
+      <p>Old tutorials tell you to "ping" Google with your sitemap address. Google announced the end of that endpoint in June 2023 and it no longer works, so use the methods above. For faster notice on Bing, look at the IndexNow protocol, which tells participating search engines when a URL changes.</p>
+
+      <h2 id="errors">How to Fix Common Sitemap Errors</h2>
+
+      <p>The <a href="https://support.google.com/webmasters/answer/7451001" target="_blank" rel="noopener">Sitemaps report</a> shows one of three statuses: Success, Has errors or Couldn't fetch. It covers only sitemaps submitted through Search Console or its API.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Common Search Console sitemap errors and fixes</caption>
+          <thead><tr><th scope="col">Problem</th><th scope="col">Likely cause</th><th scope="col">Fix</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Couldn't fetch</th><td>404, server error or a robots.txt block</td><td>Open the URL in a browser, then test it with URL Inspection</td></tr>
+            <tr><th scope="row">URLs not followed</th><td>Redirects or relative URLs in the file</td><td>List the final absolute URL</td></tr>
+            <tr><th scope="row">URL not allowed</th><td>Wrong host, protocol or a higher folder</td><td>Match the https and www version of your property</td></tr>
+            <tr><th scope="row">Invalid XML</th><td>Unescaped characters such as a bare ampersand</td><td>Write &amp;amp; for an ampersand and validate the file</td></tr>
+            <tr><th scope="row">Too many URLs or file too large</th><td>More than 50,000 URLs or 50MB</td><td>Split the file and submit an index</td></tr>
+            <tr><th scope="row">Nested sitemap index</th><td>An index pointing to another index</td><td>Point the index directly to sitemaps</td></tr>
+            <tr><th scope="row">URLs blocked by robots.txt</th><td>You list pages you also disallow</td><td>Unblock them or remove them from the sitemap</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="success-not-indexed">The sitemap says Success, but pages are not indexed</h3>
+      <p>This is normal, and it is not a sitemap error. "Success" means Google could read the file. Open the Page indexing report and filter by your sitemap to see why individual URLs were left out. "Crawled, currently not indexed" usually points to quality or duplication. "Discovered, currently not indexed" often points to weak internal links or low crawl demand. Our guide to <a href="/blog/how-does-google-rank-web-pages/">how Google crawls, indexes and ranks pages</a> explains each stage.</p>
+
+      <h2 id="ai-search">Do Sitemaps Help With AI Search?</h2>
+
+      <p>Indirectly. Google's AI features use pages from its search index, so anything that helps a page get discovered helps it become eligible. A sitemap does not make a page more likely to be cited once it is indexed.</p>
+      <p>Do not confuse it with llms.txt, a proposed Markdown file that describes your key pages for language models. Google says it <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">ignores such files in Search</a>. When we checked the top 1,000 websites, <a href="/report/llm-crawler-access-llms-txt-2026/">24% served an llms.txt file</a>. If you have time for only one, fix the XML sitemap.</p>
+
+      <h2 id="maintenance">A 10-Minute Monthly Sitemap Check</h2>
+      <ol>
+        <li>Open the Sitemaps report and confirm the last read date is recent.</li>
+        <li>Compare discovered pages with the number of pages you expect.</li>
+        <li>Filter Page indexing by sitemap and read the top exclusion reason.</li>
+        <li>Crawl the sitemap URLs and remove anything that does not return 200.</li>
+        <li>Check that your five newest pages are listed and linked from another page.</li>
+      </ol>
+      <p>For the full set of crawl and index checks, use our <a href="/blog/technical-seo-checklist/">technical SEO checklist</a>. If the gaps are large, our <a href="/services/technical-seo/">technical SEO service</a> or a one-time <a href="/services/seo-audit/">SEO audit</a> will find the cause.</p>
+
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>A sitemap helps search engines discover URLs. It does not make them index or rank those URLs.</li>
+        <li>List only canonical, indexable pages that return a 200 status.</li>
+        <li>Use honest lastmod dates and skip priority and changefreq, which Google ignores.</li>
+        <li>Split sitemaps by page type so that indexing problems are easy to locate.</li>
+      </ul>
+
+      <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+      <h3 id="faq-1">What is an XML sitemap used for?</h3>
+      <p>An XML sitemap tells search engines which URLs on your site you want them to discover, and optionally when each one last changed. It is most useful for large sites, new sites with few links, and sites with a lot of media or news content. It does not guarantee indexing.</p>
+
+      <h3 id="faq-2">How do I find my website&#x27;s sitemap?</h3>
+      <p>Try adding /sitemap.xml, /sitemap_index.xml or /wp-sitemap.xml to your domain. If none loads, open yoursite.com/robots.txt and look for a line that starts with Sitemap. You can also check the Sitemaps report in Google Search Console.</p>
+
+      <h3 id="faq-3">How many URLs can an XML sitemap have?</h3>
+      <p>A single sitemap can contain up to 50,000 URLs and must be no larger than 50MB uncompressed. If you exceed either limit, split the list into several sitemaps and submit a sitemap index file that references them.</p>
+
+      <h3 id="faq-4">Does a sitemap improve rankings?</h3>
+      <p>Not directly. A sitemap helps search engines find pages, and a page must be found before it can rank. Once a page is discovered, its content, relevance, links and overall quality determine how it performs.</p>
+
+      <h3 id="faq-5">How often should I update my sitemap?</h3>
+      <p>It should update automatically whenever you publish, remove or significantly change a page. You do not need to resubmit it each time, because search engines revisit submitted sitemaps. Change the lastmod date only when the page content has really changed.</p>
+
+      <h2 id="where-to-start">Where to Start</h2>
+
+      <p>Open your sitemap now and click five random URLs. If any redirects, errors or shows a page you would not want in search, you have found your first fix.</p>
+
+      <p>Want someone to check the whole file? <a href="/book-a-call/">Book a free call</a> or use the form below.</p>
+
+      <!-- silo:start -->
+      <aside class="silo-nav" aria-labelledby="silo-nav-title">
+        <p class="silo-eyebrow">Part of our AI Search &amp; GEO guides</p>
+        <h2 id="silo-nav-title">More on <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></h2>
+        <ul class="silo-list">
+          <li><a href="/blog/advanced-core-web-vitals/">Advanced Core Web Vitals: How to Diagnose and Fix LCP, INP and CLS</a></li>
+          <li><a href="/blog/llm-visibility/">LLM Visibility: What It Is, How Tools Measure It and How to Improve It</a></li>
+          <li><a href="/blog/video-seo/">Video SEO: How to Optimize Video for Google, YouTube and AI Search</a></li>
+          <li><a href="/blog/how-to-seo-a-website/">How to SEO a Website: A Step-by-Step Guide for Google and AI Search</a></li>
+          <li><a href="/blog/llm-search-optimization-platforms/">LLM Search Optimization Platforms: What They Measure, Where They Fall Short and How to Choose One</a></li>
+          <li><a href="/blog/shopify-plus-vs-salesforce-commerce-cloud/">Shopify Plus vs Salesforce Commerce Cloud: Cost, Features, SEO and Which to Choose</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/ai-search-visibility/">AI Search Visibility</a> · <a href="/services/ai-seo/">AI SEO &amp; Content</a> · <a href="/blog/category/ai-search-geo/" class="silo-all">All AI Search &amp; GEO guides →</a></p>
+      </aside>
+      <!-- silo:end -->
+
+      <section class="lead-box" aria-labelledby="lead-title-post">
+        <span class="lead-eyebrow">Free sitemap check</span>
+        <h2 id="lead-title-post" class="lead-title">Want your sitemap checked by a person?</h2>
+        <p class="lead-text">Send your website. I'll compare your sitemap with your live pages and reply personally with the URLs to add, fix or remove first.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="blog-xml-sitemap">
+          <input type="hidden" name="_subject" value="New blog lead: XML sitemap">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/blog/xml-sitemap/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-post" class="form-label">Name</label>
+              <input type="text" id="lead-name-post" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-post" class="form-label">Work email</label>
+              <input type="email" id="lead-email-post" class="form-control" name="email" placeholder="you@company.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-post" class="form-label">Website</label>
+              <input type="text" id="lead-website-post" class="form-control" name="website" placeholder="yourcompany.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-post" class="form-label">Anything you have noticed <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-post" class="form-control" name="message" rows="3" placeholder="e.g. new product pages are not getting indexed"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Sitemap Check</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fxml-sitemap%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fxml-sitemap%2F&amp;text=XML%20Sitemap%3A%20What%20It%20Is%2C%20How%20to%20Create%20and%20Submit%20One" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fxml-sitemap%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=XML%20Sitemap%3A%20What%20It%20Is%2C%20How%20to%20Create%20and%20Submit%20One&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fxml-sitemap%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/xml-sitemap/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">Written by</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. The work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More articles</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+            <p>Founder: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/llms-marketing/" class="linkedin-link" aria-label="LLM's Marketing on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
