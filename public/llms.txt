@@ -106,6 +106,11 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [PRATHAM LLM: Indian Army Gets a Military AI Model That Runs Offline](https://llmsmarketing.com/llm-news/pratham-llm-indian-army/)
+- [n1n Launches an LLM API Gateway With One Key for 500+ Models: What to Check First](https://llmsmarketing.com/llm-news/n1n-llm-api-gateway-launch/)
+- [LeCun Study: 109M-Parameter Text JEPA Aligns With Vision Models Better Than LLMs up to 72B](https://llmsmarketing.com/llm-news/lecun-109m-text-jepa-study/)
+- [Multi-LLM Semantic Collapse: Study Finds AI Agents Converge in Meaning When They Only Talk to Each Other](https://llmsmarketing.com/llm-news/multi-llm-semantic-collapse-study/)
+- [LLM Monitoring Tools: 12 Options Compared for Brand Monitoring and AI Apps](https://llmsmarketing.com/blog/llm-monitoring-tools/)
 - [Google Core Update Recovery: What to Do After November 2026 and Before December's Update](https://llmsmarketing.com/blog/google-core-update-recovery/)
 - [How to Choose an SEO Consultant: Questions, Costs and Red Flags](https://llmsmarketing.com/blog/how-to-choose-an-seo-consultant/)
 - [What Does a GEO Agency Do? Services, Deliverables, Costs and Red Flags](https://llmsmarketing.com/blog/what-does-a-geo-agency-do/)

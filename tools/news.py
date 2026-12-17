@@ -22,6 +22,10 @@ SITE = "https://llmsmarketing.com"
 
 # Newest first.
 NEWS = [
+    "pratham-llm-indian-army",
+    "n1n-llm-api-gateway-launch",
+    "lecun-109m-text-jepa-study",
+    "multi-llm-semantic-collapse-study",
     "how-to-reduce-llm-hallucinations",
     "india-ai-developer-base",
     "indiaai-foundation-model-startups-second-cohort",
