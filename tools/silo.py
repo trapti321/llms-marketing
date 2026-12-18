@@ -154,7 +154,6 @@ SILOS = [
             "ai-agents-for-marketing",
             "best-llm-for-business-and-marketing",
             "ai-advertising",
-            "companies-that-outsource",
         ],
         "services": [("/services/ai-lead-agents/", "AI Lead Agents"), ("/services/marketing-automation/", "Marketing Automation"), ("/services/email-marketing/", "Email Marketing")],
     },

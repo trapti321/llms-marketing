@@ -22,7 +22,6 @@ export default defineConfig({
         blogPost3: resolve(__dirname, 'blog/ai-search-visibility-how-to-show-up-in-chatgpt-perplexity-and-gemini/index.html'),
         blogPost4: resolve(__dirname, 'blog/how-to-get-your-brand-recommended-by-chatgpt/index.html'),
         blogPost5: resolve(__dirname, 'blog/geo-vs-seo/index.html'),
-        blogPost12: resolve(__dirname, 'blog/companies-that-outsource/index.html'),
         blogPost13: resolve(__dirname, 'blog/how-to-choose-a-law-firm-seo-company/index.html'),
         blogPost14: resolve(__dirname, 'blog/google-ads-vs-seo-for-dentists/index.html'),
         blogPost15: resolve(__dirname, 'blog/daycare-seo/index.html'),
