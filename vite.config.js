@@ -211,7 +211,6 @@ export default defineConfig({
         ServicesTechnicalSeo: resolve(__dirname, 'services/technical-seo/index.html'),
         ServicesLinkBuilding: resolve(__dirname, 'services/link-building/index.html'),
         ServicesEnterpriseSeo: resolve(__dirname, 'services/enterprise-seo/index.html'),
-        blogPost28: resolve(__dirname, 'blog/uploadblog-com-review/index.html'),
         blogPost27: resolve(__dirname, 'blog/advanced-core-web-vitals/index.html'),
         blogPost11: resolve(__dirname, 'blog/seo-for-gyms/index.html'),
         blogPost10: resolve(__dirname, 'blog/generative-engine-optimization-for-dentists/index.html'),

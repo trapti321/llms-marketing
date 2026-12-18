@@ -84,7 +84,6 @@ SILOS = [
             "chatgpt-business-hub",
             "image-search-techniques",
             "seo-for-influencers",
-            "uploadblog-com-review",
             "advanced-core-web-vitals",
             "video-seo",
             "how-to-seo-a-website",
