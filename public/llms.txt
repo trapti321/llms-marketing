@@ -106,6 +106,9 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [How to Rank on Claude: What Anthropic Documents, What Studies Show and What to Do](https://llmsmarketing.com/blog/how-to-rank-on-claude/)
+- [How AI Decides Which Brands to Recommend, and Why Yours Is Missing](https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/)
+- [What Is YouTube SEO? How It Works, Why It Matters and How to Do It](https://llmsmarketing.com/blog/what-is-youtube-seo/)
 - [PRATHAM LLM: Indian Army Gets a Military AI Model That Runs Offline](https://llmsmarketing.com/llm-news/pratham-llm-indian-army/)
 - [n1n Launches an LLM API Gateway With One Key for 500+ Models: What to Check First](https://llmsmarketing.com/llm-news/n1n-llm-api-gateway-launch/)
 - [LeCun Study: 109M-Parameter Text JEPA Aligns With Vision Models Better Than LLMs up to 72B](https://llmsmarketing.com/llm-news/lecun-109m-text-jepa-study/)
@@ -138,7 +141,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [How to Reduce LLM Hallucinations: 8 Techniques Ranked by Effort and Impact](https://llmsmarketing.com/llm-news/how-to-reduce-llm-hallucinations/)
 - [India's AI Developer Base Is Huge: What Google Said in 2024 and What the Data Shows Now](https://llmsmarketing.com/llm-news/india-ai-developer-base/)
 - [IndiaAI Foundation Model Startups: The Second Cohort Rush and What Happened Next](https://llmsmarketing.com/llm-news/indiaai-foundation-model-startups-second-cohort/)
-- [Best LLM SEO Agencies in 2026: 10 Firms Compared by Specialty](https://llmsmarketing.com/blog/best-llm-seo-agencies/)
+- [Best LLM SEO Agencies for 2027: 11 Firms Compared, With B2B Picks](https://llmsmarketing.com/blog/best-llm-seo-agencies/)
 - [LLM SEO and GEO for Startups: A Stage-by-Stage Playbook](https://llmsmarketing.com/blog/llm-seo-for-startups/)
 - [Why Did My Google Rankings Drop? A 30-Minute Triage Guide to Find the Cause](https://llmsmarketing.com/blog/why-did-my-google-rankings-drop/)
 - [How to Know if SEO Is Working: A Self-Check for Business Owners](https://llmsmarketing.com/blog/how-to-know-if-seo-is-working/)

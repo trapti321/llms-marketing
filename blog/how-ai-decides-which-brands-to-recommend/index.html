@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How AI Decides Which Brands to Recommend (and Skips Yours)</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/">
+  <meta name="description" content="How AI decides which brands to recommend: the stages from question to shortlist, brand mentions vs citations, why AI picks competitors, and how to test it.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/">
+  <meta property="og:title" content="How AI Decides Which Brands to Recommend, and Why Yours Is Missing">
+  <meta property="og:description" content="The stages between a question and an AI shortlist, what is documented and what is inferred, a diagnosis table for missing brands, and a repeat-sampled test you can run.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/blog/how-ai-decides-which-brands-to-recommend.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration on a dark navy grid of a green question bubble feeding a glowing funnel, with several white and blue company tiles drifting above it and three tiles, one starred in yellow, landing on a white shortlist card">
+  <meta property="article:published_time" content="2026-12-18">
+  <meta property="article:modified_time" content="2026-12-18">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How AI Decides Which Brands to Recommend, and Why Yours Is Missing">
+  <meta name="twitter:description" content="The stages between a question and an AI shortlist, what is documented and what is inferred, a diagnosis table for missing brands, and a repeat-sampled test you can run.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/blog/how-ai-decides-which-brands-to-recommend.jpg">
+  <meta name="twitter:image:alt" content="Illustration on a dark navy grid of a green question bubble feeding a glowing funnel, with several white and blue company tiles drifting above it and three tiles, one starred in yellow, landing on a white shortlist card">
+  <link rel="preload" as="image" href="/assets/images/blog/how-ai-decides-which-brands-to-recommend.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261215a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/#article",
+      "headline": "How AI Decides Which Brands to Recommend, and Why Yours Is Missing",
+      "name": "How AI Decides Which Brands to Recommend (and Skips Yours)",
+      "description": "How AI decides which brands to recommend: the stages from question to shortlist, brand mentions vs citations, why AI picks competitors, and how to test it.",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/how-ai-decides-which-brands-to-recommend.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/how-ai-decides-which-brands-to-recommend-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/how-ai-decides-which-brands-to-recommend-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/how-ai-decides-which-brands-to-recommend-stages.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/how-ai-decides-which-brands-to-recommend-mentions-citations.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/how-ai-decides-which-brands-to-recommend-sample-size.jpg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "wordCount": 2800,
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/"
+      },
+      "keywords": [
+        "how AI decides which brands to recommend",
+        "how AI chooses brands",
+        "AI brand recommendations",
+        "why AI recommends competitors",
+        "brand mentions vs citations in AI"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "AI brand recommendations"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative engine optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Large language model"
+        }
+      ],
+      "citation": [
+        "https://help.openai.com/en/articles/9237897-chatgpt-search",
+        "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+        "https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
+        "https://arxiv.org/abs/2611.07614",
+        "https://developers.openai.com/api/docs/bots",
+        "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+        "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+        "https://www.semrush.com/blog/the-ghost-citations-study/",
+        "https://ahrefs.com/blog/ai-overview-brand-correlation/",
+        "https://ahrefs.com/blog/ai-brand-visibility-correlations/",
+        "https://arxiv.org/abs/2406.13997",
+        "https://communicateonline.me/news/ai-brand-recommendations-vary-marketers-warned-on-tracking-tools/",
+        "https://eco.sapo.pt/2026/03/18/a-inconsistencia-da-ia-na-recomendacao-de-marcas-e-produtos/",
+        "https://support.google.com/webmasters/answer/16984139",
+        "https://www.seroundtable.com/chatgpt-business-hub-42505.html",
+        "https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does AI decide which brands to recommend?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI assistants interpret the question, then use knowledge from training, live web search or both. They may split the question into several searches, retrieve pages they can access and write an answer naming brands that appear to fit. Well-known brands have an advantage in published studies. No platform discloses a full formula for choosing brands, so the final selection step remains partly inferred."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does AI recommend my competitors and not my business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The usual causes are blocked or unindexed pages, unclear positioning, little independent evidence, or a competitor the model simply knows better. Sample the same buyer questions many times, look at the pages cited in those answers, and note whether your brand is absent, cited without being named, or described incorrectly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a brand mention and a citation in AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A mention is your brand name in the answer text. A citation is a link to your page as a source. In a June 2026 Semrush study of 3,981 domain appearances, 61.7% were cited without being named, 25.1% were named without a link, and 13.2% were both. Only a mention presents you as an option."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many times should I run a prompt to measure AI visibility?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plan for dozens of answers per engine, not one. With 60 runs and a 50% mention rate, the 95% range is still about 38% to 62%. With 10 runs and no mentions, the true rate could be as high as 28%. Use several natural phrasings, spread runs over days, and report a range instead of a single rank."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you pay to be recommended by ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in the answer itself, according to OpenAI. Its help center says ads do not influence ChatGPT's answers, run on separate systems and are clearly labeled. You can buy ads in ChatGPT, but that is a separate placement from an organic recommendation. OpenAI also says placement in search results is not guaranteed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does schema markup make AI recommend a brand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no documented evidence that schema markup alone makes AI recommend a brand. Google says structured data is not required for generative AI search and that no special schema.org markup is needed, though it remains useful for rich results and general SEO. Accurate visible content, crawl access and independent evidence deserve attention first."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-silo="breadcrumb">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://llmsmarketing.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://llmsmarketing.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AI Search & GEO",
+        "item": "https://llmsmarketing.com/blog/category/ai-search-geo/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "How AI Decides Which Brands to Recommend, and Why Yours Is Missing",
+        "item": "https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a><a href="/seo-for-architecture-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Architecture Firms</strong></a><a href="/seo-for-cosmetic-dentists/" class="nav-dd-link nav-dd-link--compact"><strong>Cosmetic Dentists</strong></a><a href="/seo-for-logistics-companies/" class="nav-dd-link nav-dd-link--compact"><strong>Logistics Companies</strong></a><a href="/geo-for-family-law-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Family Law Firms</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+    <main class="post-detail-container">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></nav>
+      <div class="post-meta"><a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></div>
+      <h1>How AI Decides Which Brands to Recommend, and Why Yours Is Missing</h1>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-18">December 18, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-18">December 18, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">12 min read</span>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fhow-ai-decides-which-brands-to-recommend%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fhow-ai-decides-which-brands-to-recommend%2F&amp;text=How%20AI%20Decides%20Which%20Brands%20to%20Recommend%20%28and%20Skips%20Yours%29" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fhow-ai-decides-which-brands-to-recommend%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=How%20AI%20Decides%20Which%20Brands%20to%20Recommend%20%28and%20Skips%20Yours%29&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fhow-ai-decides-which-brands-to-recommend%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture><source srcset="/assets/images/blog/how-ai-decides-which-brands-to-recommend.webp" type="image/webp"><img src="/assets/images/blog/how-ai-decides-which-brands-to-recommend.jpg" alt="Illustration on a dark navy grid of a green question bubble feeding a glowing funnel, with several white and blue company tiles drifting above it and three tiles, one starred in yellow, landing on a white shortlist card" width="1600" height="900" fetchpriority="high" decoding="async" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border);"></picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <div class="post-tldr" role="note" aria-label="Key takeaways"><p class="post-tldr-title">TL;DR: how AI decides which brands to recommend</p><ul>
+        <li>AI assistants decide which brands to recommend by interpreting the question, drawing on training knowledge, live search or both, then writing an answer around the brands they recognize and can support.</li>
+        <li>Being cited and being named are different outcomes. In a June 2026 Semrush study, 62% of appearances were source links with no brand name in the answer.</li>
+        <li>Lists change from run to run. Measure how often you appear, not your position in one.</li>
+        <li>Find the stage where you drop out before fixing anything.</li>
+      </ul></div>
+
+      <p class="define-answer">How AI decides which brands to recommend: the assistant interprets the question, may rewrite it into several searches, retrieves pages it can access, and writes an answer naming brands that fit. Brands already familiar from training data have an advantage. No provider publishes a ranking formula for brand recommendations, and placement is never guaranteed.</p>
+
+      <p>If ChatGPT, Claude, Perplexity or Google AI Mode names three competitors and skips you, "we need more content" is a guess. This guide separates what platforms document from what researchers have measured and what is still inference, then shows how to find the stage where your brand falls out.</p>
+
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Table of Contents</summary>
+          <ol>
+          <li><a href="#how-ai-decides">How Does AI Turn a Question Into a Brand Shortlist?</a></li>
+          <li><a href="#mentions-vs-citations">What Is the Difference Between a Brand Mention and a Citation in AI?</a></li>
+          <li><a href="#evidence">What Evidence Is Linked to AI Brand Recommendations?</a></li>
+          <li><a href="#why-competitors">Why Does AI Recommend Competitors and Not You?</a></li>
+          <li><a href="#prompt-test">How Do You Test AI Brand Recommendations Reliably?</a></li>
+          <li><a href="#example">A Hypothetical Example: A Payroll Provider in Ohio</a></li>
+          <li><a href="#what-no-one-knows">What Can No One Know About AI Brand Recommendations?</a></li>
+          <li><a href="#key-takeaways">Key Takeaways</a></li>
+          <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          <li><a href="#methodology">Methodology and Sources</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free AI visibility check and more articles">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free AI visibility check</span>
+            <p class="rail-title">Is AI naming your competitors instead?</p>
+            <p class="rail-text">Send us your site and five buyer questions. We will check how ChatGPT, Perplexity and Google AI Mode answer them and tell you where your brand drops out.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-post" class="rail-link">Or get a written check <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Keep reading</p>
+            <ul class="rail-list">
+            <li><a href="/blog/how-to-get-your-brand-recommended-by-chatgpt/">How to Get Your Brand Recommended by ChatGPT: A Step-by-Step Guide</a></li>
+            <li><a href="/blog/why-branding-matters/">Why Branding Matters in 2026: Trust, Pricing Power, Search Demand and AI Answers</a></li>
+            <li><a href="/blog/llm-visibility/">LLM Visibility: What It Is, How Tools Measure It and How to Improve It</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+
+      <h2 id="how-ai-decides">How Does AI Turn a Question Into a Brand Shortlist?</h2>
+
+      <p>AI turns a question into a shortlist in five broad stages: interpretation, a search-or-memory decision, query fan-out, retrieval and synthesis. This is our simplified model: platforms document parts of it, but the final choice of brand is mostly inferred.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/how-ai-decides-which-brands-to-recommend-stages.webp" type="image/webp">
+          <img src="/assets/images/blog/how-ai-decides-which-brands-to-recommend-stages.jpg" alt="Five-stage diagram: interpretation, memory or search, query fan-out, retrieval and synthesis, with a marker showing each stage as documented, partly documented or mostly inferred" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Our simplified five-stage model. Platforms describe the early stages in more detail than the final choice of brands.</figcaption>
+      </figure>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Five stages from question to shortlist: documented vs inferred</caption>
+          <thead><tr><th scope="col">Stage</th><th scope="col">Documented by the platform</th><th scope="col">Inferred or unknown</th><th scope="col">How a brand drops out</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1. Interpretation</th><td>ChatGPT may use <a href="https://help.openai.com/en/articles/9237897-chatgpt-search" target="_blank" rel="noopener">approximate location and saved memories</a> when it searches.</td><td>How a model maps "payroll for restaurants" to a category and a set of brands.</td><td>Nothing ties you to the category, audience or place in the question.</td></tr>
+            <tr><th scope="row">2. Memory or search</th><td>ChatGPT may search automatically; Claude <a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool" target="_blank" rel="noopener">determines when to search</a> from the prompt. Perplexity <a href="https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work" target="_blank" rel="noopener">searches the web in real time</a>.</td><td>The exact triggers, and how much memory shapes an answer that also used search.</td><td>No search runs and the model does not know you.</td></tr>
+            <tr><th scope="row">3. Query fan-out</th><td>Google runs <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">concurrent, related queries</a>. ChatGPT typically rewrites a question into one or more targeted queries when it uses a search partner.</td><td>Which queries ran for a given user.</td><td>You answer the headline question but none of the narrower ones.</td></tr>
+            <tr><th scope="row">4. Retrieval</th><td>Each engine has access rules (see below).</td><td>Ranking factors and weights.</td><td>You are blocked, not indexed, or outranked by pages that leave you out.</td></tr>
+            <tr><th scope="row">5. Synthesis</th><td>Google says the model writes from results it found, then <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality" target="_blank" rel="noopener">links pages that support the response</a>.</td><td>Why one supported brand is named and another is not, and in what order.</td><td>Your page is used as a source, but your brand is never presented as an option.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="training-vs-retrieval">Training knowledge vs live retrieval</h3>
+
+      <p>Training knowledge is what the model absorbed before you asked. Live retrieval is what it looks up now. A brand can be strong in one and absent in the other.</p>
+
+      <p>The best evidence we found on how they interact is a <a href="https://arxiv.org/abs/2611.07614" target="_blank" rel="noopener">November 2026 preprint</a> that collected 19,200 answers to 80 Italian consumer questions from OpenAI, Google and Perplexity models, with search on and off. Three results matter:</p>
+
+      <ul>
+        <li><strong>Search did not level the field.</strong> Popular brands were mentioned more often, and the size of that tilt was nearly identical with search on and off.</li>
+        <li><strong>Known names can enter before any page is read.</strong> In travel, 45% of the most popular brands mentioned by the OpenAI model were already in its first search action, against 7% of the least popular.</li>
+        <li><strong>Search is not a given.</strong> With search available, the Gemini model used it in 44% of calls, the OpenAI model in 98% and Perplexity in 100%.</li>
+      </ul>
+
+      <p>The evidence is narrow: a preprint, Italian queries only, run through APIs instead of the consumer apps.</p>
+
+      <h3 id="access-rules">The access rules each engine does publish</h3>
+
+      <ul>
+        <li><strong>ChatGPT:</strong> sites that opt out of <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OAI-SearchBot</a> are not shown in ChatGPT search answers, though they can appear as navigational links.</li>
+        <li><strong>Google AI Overviews and AI Mode:</strong> a page must be indexed and eligible to show with a snippet, and the site must be <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">included in Search generative AI features</a> in Search Console.</li>
+        <li><strong>Perplexity:</strong> recommends allowing <a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers" target="_blank" rel="noopener">PerplexityBot</a>, which surfaces and links sites in its results.</li>
+        <li><strong>Claude:</strong> Anthropic says blocking <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">Claude-SearchBot</a> may reduce a site's visibility in user search results. See <a href="/blog/how-to-rank-on-claude/">how to rank on Claude</a>.</li>
+      </ul>
+
+            <h2 id="mentions-vs-citations">What Is the Difference Between a Brand Mention and a Citation in AI?</h2>
+
+      <p>A brand mention means the AI names your company in the answer text. A citation means it links to your page as a source. You can have either without the other, and only the mention tells a buyer that you are an option.</p>
+
+      <p>Semrush and Kevin Indig measured the gap in a <a href="https://www.semrush.com/blog/the-ghost-citations-study/" target="_blank" rel="noopener">June 2026 study</a> of 3,981 domain appearances from 115 prompts in 14 countries. ChatGPT leaned toward citing (87% of appearances cited, 20.7% named). Gemini leaned the other way (83.7% named, 21.4% cited).</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/how-ai-decides-which-brands-to-recommend-mentions-citations.webp" type="image/webp">
+          <img src="/assets/images/blog/how-ai-decides-which-brands-to-recommend-mentions-citations.jpg" alt="Stacked bar of 3,981 domain appearances in AI answers: 61.7 percent cited but not named, 13.2 percent cited and named, 25.1 percent named but not cited" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>How domains appeared in AI answers across ChatGPT, Gemini, AI Overviews and AI Mode. Data: Semrush and Kevin Indig, June 2026 (3,981 appearances, 115 prompts).</figcaption>
+      </figure>
+
+      <p>A brand can play five roles. Label yours before you fix anything.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Five roles a brand can play in an AI answer, and what to fix</caption>
+          <thead><tr><th scope="col">Role</th><th scope="col">What it looks like</th><th scope="col">What it suggests</th><th scope="col">What to fix</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cited source</th><td>Your guide is linked; your company is not named.</td><td>Your content is useful, but nothing on the page connects it to what you sell.</td><td>State who you are and what you offer on the cited page; link it to the matching service page.</td></tr>
+            <tr><th scope="row">Mentioned</th><td>"Other options include..."</td><td>You are known in the category, without a reason to be picked.</td><td>Publish who you are best for, with limits, prices and proof.</td></tr>
+            <tr><th scope="row">Compared</th><td>You appear in a table beside rivals.</td><td>You are in the consideration set. Accuracy now decides.</td><td>Correct wrong facts at their source; keep specifications and pricing current.</td></tr>
+            <tr><th scope="row">Recommended</th><td>"For a small restaurant group, choose..."</td><td>The answer ties you to a specific need.</td><td>Protect it: keep the evidence fresh, then test nearby needs.</td></tr>
+            <tr><th scope="row">Qualified or negative</th><td>"Good, but reviewers report slow support."</td><td>The model found a caveat, fair or outdated.</td><td>Fix the real problem first, then update the record through <a href="/services/online-reputation-management/">reviews and reputation work</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="evidence">What Evidence Is Linked to AI Brand Recommendations?</h2>
+
+      <p>Studies link AI brand recommendations to how widely a brand is known and discussed, more than to on-page wording. Most of that evidence is correlational.</p>
+
+      <ul>
+        <li><strong>Web mentions track with visibility.</strong> Ahrefs studied 75,000 brands in <a href="https://ahrefs.com/blog/ai-overview-brand-correlation/" target="_blank" rel="noopener">May 2025</a> and found a 0.664 correlation between branded web mentions and AI Overview mentions, against 0.218 for backlinks.</li>
+        <li><strong>YouTube mentions track slightly more.</strong> Its <a href="https://ahrefs.com/blog/ai-brand-visibility-correlations/" target="_blank" rel="noopener">December 2025 follow-up</a> put YouTube mentions at about 0.737 across ChatGPT, AI Mode and AI Overviews. (New to video? See <a href="/blog/what-is-youtube-seo/">what YouTube SEO is</a>.) Ahrefs notes in both studies that correlation is not causation, and both covered only domains with a Domain Rating above 40.</li>
+        <li><strong>Models favor established names.</strong> A paper accepted at <a href="https://arxiv.org/abs/2406.13997" target="_blank" rel="noopener">EMNLP 2024</a> found that language models disproportionately associated global brands with positive attributes.</li>
+        <li><strong>Recognition has a measurable effect.</strong> The same <a href="https://arxiv.org/abs/2611.07614" target="_blank" rel="noopener">2026 preprint</a> ran 38,400 controlled rankings of five product pages. An identical page ranked 3.21 on average under its real brand and 3.65 under an invented one. Rewriting the page without changing its facts moved it about 0.02 positions (not statistically significant).</li>
+      </ul>
+
+      <p>The preprint also found that in 36.2% of checked mentions, the brand's name appeared only on third-party pages among the returned sources.</p>
+
+      <p>That is not a reason to buy mentions. Google's AI optimization guide says seeking inauthentic mentions "isn't as helpful as it might seem," and that optimizing for generative AI search is "still SEO."</p>
+
+      <h2 id="why-competitors">Why Does AI Recommend Competitors and Not You?</h2>
+
+      <p>AI usually recommends competitors for one of four reasons: it cannot access your pages, it cannot tell that you fit the question, it finds too little independent evidence, or it knows the competitor's name better.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Diagnosis table: why your brand is absent from AI answers</caption>
+          <thead><tr><th scope="col">Symptom</th><th scope="col">Likely cause</th><th scope="col">Check</th><th scope="col">Fix</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Never cited in one engine, cited in others</th><td>Crawler blocked by robots.txt, a firewall or a CDN</td><td>Run the <a href="/free-tools/ai-crawler-checker/">AI crawler checker</a>; review server logs for blocked bots</td><td>Allow the search crawler for that engine</td></tr>
+            <tr><th scope="row">Absent from Google's AI features only</th><td>Not indexed, no snippet allowed, or site excluded</td><td>URL Inspection, snippet tags and the generative AI setting in Search Console</td><td>Restore indexing and snippet eligibility</td></tr>
+            <tr><th scope="row">Cited, but not named</th><td>Informational page with no link to your offer</td><td>Can a stranger tell from that page what you sell?</td><td>Add a plain statement of offer and audience</td></tr>
+            <tr><th scope="row">Described as the wrong kind of company</th><td>Conflicting or outdated descriptions</td><td>Compare your site, profiles and directories line by line</td><td>Align them; see <a href="/blog/schema-entity-optimization-llms/">entity optimization for LLMs</a></td></tr>
+            <tr><th scope="row">Named for your brand query, missing from "best" queries</th><td>Weak association with the category or too little third-party evidence</td><td>List the pages cited in those answers. Are you on them?</td><td>Earn legitimate inclusion through <a href="/services/digital-pr/">digital PR</a> and reviews</td></tr>
+            <tr><th scope="row">Present with search, absent without it</th><td>The model does not know you from training</td><td>Run the prompt with search on and off, where possible</td><td>Build recognition over time; no quick fix is documented</td></tr>
+            <tr><th scope="row">Present last week, gone today</th><td>Normal answer variation</td><td>Repeat the prompt</td><td>None until a sampled test confirms it</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>These causes are our practitioner reading, not platform documentation. For tactics after diagnosis, use our guides to <a href="/blog/how-to-get-your-brand-recommended-by-chatgpt/">getting your brand recommended by ChatGPT</a> and <a href="/blog/ai-search-visibility-how-to-show-up-in-chatgpt-perplexity-and-gemini/">showing up in ChatGPT, Perplexity and Gemini</a>.</p>
+
+      <h2 id="prompt-test">How Do You Test AI Brand Recommendations Reliably?</h2>
+
+      <p>Test AI brand recommendations by running the same buyer intents many times per engine and recording the share of answers that name you. One screenshot is one draw from many possible lists.</p>
+
+      <p>SparkToro and Gumshoe.ai showed how much lists vary. In late 2025, <a href="https://communicateonline.me/news/ai-brand-recommendations-vary-marketers-warned-on-tracking-tools/" target="_blank" rel="noopener">600 volunteers collected 2,961 responses</a> to 12 prompts in ChatGPT, Claude and Google's AI search tools. The chance of ChatGPT or Google returning the same brand list twice was below 1 in 100. Presence was steadier than order: in one <a href="https://eco.sapo.pt/2026/03/18/a-inconsistencia-da-ia-na-recomendacao-de-marcas-e-produtos/" target="_blank" rel="noopener">cancer hospital prompt</a>, City of Hope appeared in 69 of 71 answers but came first in only 25. The study was not peer reviewed, and Gumshoe.ai sells AI tracking.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/how-ai-decides-which-brands-to-recommend-sample-size.webp" type="image/webp">
+          <img src="/assets/images/blog/how-ai-decides-which-brands-to-recommend-sample-size.jpg" alt="Chart of 95 percent ranges for a brand named in half of all runs: 24 to 76 percent at 10 runs, 30 to 70 at 20 runs, 38 to 62 at 60 runs and 40 to 60 at 100 runs" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>How the plausible range narrows as you add runs, for a brand named in half of them. Our calculation (Wilson 95% interval).</figcaption>
+      </figure>
+
+      <ol>
+        <li><strong>Pick five buyer intents.</strong> Use questions from sales calls, not slogans. Mix broad and specific ones.</li>
+        <li><strong>Write four natural phrasings of each.</strong> Real people word the same need very differently.</li>
+        <li><strong>Fix the conditions.</strong> Use a fresh chat with memory and personalization off where possible. Note the engine, model, location, date and whether search ran.</li>
+        <li><strong>Run each phrasing five times per engine.</strong> That gives 100 answers per engine. Spread runs over several days.</li>
+        <li><strong>Log each answer.</strong> Record brands named, your role from the table above, pages cited and any factual errors.</li>
+        <li><strong>Report mention rate with a range.</strong> Thirty mentions in 60 runs is 50%, but the 95% range is about 38% to 62%. Zero in 10 still allows a true rate as high as 28%.</li>
+        <li><strong>Change one thing, wait, then repeat the identical test.</strong> Keep some untouched prompts as a comparison.</li>
+      </ol>
+
+      <p>Those ranges are our own Wilson interval calculations and assume independent runs, so real uncertainty is usually wider. For ongoing tracking, compare <a href="/blog/llm-monitoring-tools/">LLM monitoring tools</a> or learn how <a href="/blog/llm-visibility/">LLM visibility</a> is scored.</p>
+
+      <p>Add first-party data too. Search Console has a <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener">generative AI performance report</a> for Google, and OpenAI's beta Business Hub shows businesses <a href="https://www.seroundtable.com/chatgpt-business-hub-42505.html" target="_blank" rel="noopener">mentions and website clicks</a> from ChatGPT.</p>
+
+      <h2 id="example">A Hypothetical Example: A Payroll Provider in Ohio</h2>
+
+      <p>The company and every number in this example are invented to show the method. They are not client results.</p>
+
+      <p>A Columbus, Ohio company sells payroll software to restaurants with 20 to 100 employees. ChatGPT names three national brands when asked for the "best payroll software for restaurants." Before rewriting anything, the team samples 60 answers:</p>
+
+      <ul>
+        <li>The company is cited in 18 of 60 answers (30%), always for its tip-reporting guide.</li>
+        <li>It is named as a provider in 3 of 60 (5%, with a 95% range of about 2% to 14%).</li>
+        <li>The leading competitor is named in 39 of 60 (65%).</li>
+      </ul>
+
+      <p><strong>The diagnosis:</strong> access works, because the guide is cited. The drop happens at synthesis. The guide never says the company sells payroll, and the comparison pages cited beside it do not list it.</p>
+
+      <p><strong>The fix:</strong> state the offer on the guide, publish a page for multi-location restaurants with prices and limits, and invite independent reviews.</p>
+
+      <p><strong>The retest:</strong> eight weeks later it is named in 12 of 60 (20%). That exceeds typical sampling noise, but a model update could also explain it. The untouched prompts help tell the two apart.</p>
+
+      <h2 id="what-no-one-knows">What Can No One Know About AI Brand Recommendations?</h2>
+
+      <p>No one outside the platforms can know the full recipe. These points stay unknown:</p>
+
+      <ul>
+        <li><strong>The weights.</strong> OpenAI says ChatGPT search uses multiple factors and that <a href="https://help.openai.com/en/articles/9237897-chatgpt-search" target="_blank" rel="noopener">"placement is not guaranteed."</a></li>
+        <li><strong>What one buyer saw.</strong> Wording, memory, location and model version can differ.</li>
+        <li><strong>Why a model named a brand.</strong> A cited page shows support, not cause. Asking the assistant why produces another generated answer, not a log.</li>
+        <li><strong>When training knowledge will update.</strong> We found no provider that tells brands when new coverage will be learned.</li>
+      </ul>
+
+      <p>Hold vendors, including us, to the same standard: ask for sample sizes, dates and raw answers. See our <a href="/blog/best-llm-seo-agencies/">LLM SEO agency comparison</a>.</p>
+
+      <h2 id="key-takeaways">Key Takeaways</h2>
+
+      <ul>
+        <li>AI brand recommendations draw on training knowledge, live retrieval or both, and known names have a head start.</li>
+        <li>Crawler access and indexing make you eligible. Clear fit and independent evidence give AI a reason to name you.</li>
+        <li>Track mentions and citations separately, per engine, across dozens of runs.</li>
+        <li>Diagnose the stage first: access, relevance, evidence or recognition.</li>
+      </ul>
+
+      <p>Want help? See our <a href="/services/ai-search-visibility/">AI search visibility service</a>.</p>
+
+      <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+      <h3 id="faq-1">How does AI decide which brands to recommend?</h3>
+      <p>AI assistants interpret the question, then use knowledge from training, live web search or both. They may split the question into several searches, retrieve pages they can access and write an answer naming brands that appear to fit. Well-known brands have an advantage in published studies. No platform discloses a full formula for choosing brands, so the final selection step remains partly inferred.</p>
+
+      <h3 id="faq-2">Why does AI recommend my competitors and not my business?</h3>
+      <p>The usual causes are blocked or unindexed pages, unclear positioning, little independent evidence, or a competitor the model simply knows better. Sample the same buyer questions many times, look at the pages cited in those answers, and note whether your brand is absent, cited without being named, or described incorrectly.</p>
+
+      <h3 id="faq-3">What is the difference between a brand mention and a citation in AI?</h3>
+      <p>A mention is your brand name in the answer text. A citation is a link to your page as a source. In a June 2026 Semrush study of 3,981 domain appearances, 61.7% were cited without being named, 25.1% were named without a link, and 13.2% were both. Only a mention presents you as an option.</p>
+
+      <h3 id="faq-4">How many times should I run a prompt to measure AI visibility?</h3>
+      <p>Plan for dozens of answers per engine, not one. With 60 runs and a 50% mention rate, the 95% range is still about 38% to 62%. With 10 runs and no mentions, the true rate could be as high as 28%. Use several natural phrasings, spread runs over days, and report a range instead of a single rank.</p>
+
+      <h3 id="faq-5">Can you pay to be recommended by ChatGPT?</h3>
+      <p>Not in the answer itself, according to OpenAI. Its help center says <a href="https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt" target="_blank" rel="noopener">ads do not influence ChatGPT's answers</a>, run on separate systems and are clearly labeled. You can buy ads in ChatGPT, but that is a separate placement from an organic recommendation. OpenAI also says placement in search results is not guaranteed.</p>
+
+      <h3 id="faq-6">Does schema markup make AI recommend a brand?</h3>
+      <p>There is no documented evidence that schema markup alone makes AI recommend a brand. Google says structured data is not required for generative AI search and that no special schema.org markup is needed, though it remains useful for rich results and general SEO. Accurate visible content, crawl access and independent evidence deserve attention first.</p>
+
+      <h2 id="methodology">Methodology and Sources</h2>
+
+      <aside class="post-note">
+        <p><strong>How we researched this:</strong> on December 18, 2026 we read the OpenAI, Google, Perplexity and Anthropic documentation and the Semrush, Ahrefs and arXiv studies linked above. SparkToro's site did not allow our automated access, so its figures come from the published coverage we link. We ran no prompt study of our own. The stages, roles and diagnosis table are our own.</p>
+      </aside>
+
+      <!-- silo:start -->
+      <aside class="silo-nav" aria-labelledby="silo-nav-title">
+        <p class="silo-eyebrow">Part of our AI Search &amp; GEO guides</p>
+        <h2 id="silo-nav-title">More on <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></h2>
+        <ul class="silo-list">
+          <li><a href="/blog/competitor-traffic-analysis/">How to Steal Traffic From Competitors (Ethically): A 9-Step Competitor Traffic Analysis Playbook</a></li>
+          <li><a href="/blog/seo-visibility-score/">SEO Visibility Score: What It Is, What Counts as Good and How to Improve It</a></li>
+          <li><a href="/blog/geo-vs-seo/">GEO vs SEO: What Changes When AI Answers the Query?</a></li>
+          <li><a href="/blog/llm-seo-for-startups/">LLM SEO and GEO for Startups: A Stage-by-Stage Playbook</a></li>
+          <li><a href="/blog/llm-monitoring-tools/">LLM Monitoring Tools: 12 Options Compared for Brand Monitoring and AI Apps</a></li>
+          <li><a href="/blog/best-llm-seo-agencies/">Best LLM SEO Agencies for 2027: 11 Firms Compared, With B2B Picks</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/ai-search-visibility/">AI Search Visibility</a> · <a href="/services/ai-seo/">AI SEO &amp; Content</a> · <a href="/blog/category/ai-search-geo/" class="silo-all">All AI Search &amp; GEO guides →</a></p>
+      </aside>
+      <!-- silo:end -->
+
+      <section class="lead-box" aria-labelledby="lead-title-post">
+        <span class="lead-eyebrow">Free AI visibility check</span>
+        <h2 id="lead-title-post" class="lead-title">Find out where AI drops your brand</h2>
+        <p class="lead-text">Send your website and the questions your buyers ask. I'll run them in ChatGPT, Perplexity and Google AI Mode, note whether you are named, cited or missing, then reply personally with the first thing I would check or fix.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="blog-how-ai-decides-which-brands-to-recommend">
+          <input type="hidden" name="_subject" value="New blog lead: how AI decides which brands to recommend">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-post" class="form-label">Name</label>
+              <input type="text" id="lead-name-post" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-post" class="form-label">Work email</label>
+              <input type="email" id="lead-email-post" class="form-control" name="email" placeholder="you@company.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-post" class="form-label">Website</label>
+              <input type="text" id="lead-website-post" class="form-control" name="website" placeholder="yourcompany.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-post" class="form-label">Top buyer questions and main competitors <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-post" class="form-control" name="message" rows="3" placeholder="e.g. best payroll software for restaurants; we keep losing to two national brands"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Check</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fhow-ai-decides-which-brands-to-recommend%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fhow-ai-decides-which-brands-to-recommend%2F&amp;text=How%20AI%20Decides%20Which%20Brands%20to%20Recommend%20%28and%20Skips%20Yours%29" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fhow-ai-decides-which-brands-to-recommend%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=How%20AI%20Decides%20Which%20Brands%20to%20Recommend%20%28and%20Skips%20Yours%29&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fhow-ai-decides-which-brands-to-recommend%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">Written by</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. The work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More articles</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+            <p>Founder: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/llms-marketing/" class="linkedin-link" aria-label="LLM's Marketing on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
