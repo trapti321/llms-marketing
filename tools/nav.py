@@ -191,6 +191,23 @@ def industries_mega(path):
     cols.append(col("Locations", LOCATIONS, path))
     return "".join(cols) + '<a href="/industries/" class="nav-dd-all">All industries and locations →</a>'
 
+# Company profiles: shown as badges in the footer (and on /about-us/ and /contact/). (name, url, brand color, svg)
+PROFILES = [
+    ("LinkedIn", "https://www.linkedin.com/company/llms-marketing/", "#0a66c2", '<path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/>'),
+    ("X", "https://x.com/llmsmarketing", "#000000", '<path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/>'),
+    ("Clutch", "https://clutch.co/profile/llms-marketing", "#17313b", '<path d="M17.6 16.2A7 7 0 1 1 17.6 7.8" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#ff3d2e"/>'),
+    ("Trustpilot", "https://www.trustpilot.com/review/llmsmarketing.com", "#00b67a", '<path d="m12 1.8 2.75 7.05 7.55.42-5.86 4.78 1.94 7.31L12 17.25l-6.38 4.11 1.94-7.31L1.7 9.27l7.55-.42L12 1.8Z"/>'),
+    ("Product Hunt", "https://www.producthunt.com/@llmsmarketing", "#da552f", '<path fill-rule="evenodd" d="M7 4h6.4a5 5 0 0 1 0 10H10.2v6H7V4Zm3.2 3v4h3a2 2 0 0 0 0-4h-3Z"/>'),
+]
+
+
+def profile_badges():
+    return '<ul class="profile-badges">' + "".join(
+        f'<li><a href="{u}" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM\'s Marketing on {n} (opens in a new tab)">'
+        f'<span class="profile-badge-icon" style="background:{c}"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">{s}</svg></span>{n}</a></li>'
+        for n, u, c, s in PROFILES) + '</ul>'
+
+
 def footer():
     cols = "".join(f'''
         <div class="footer-col">
@@ -212,15 +229,16 @@ def footer():
           </div>
         </div>{cols}
       </div>
+      <div class="footer-profiles">
+        <span class="footer-profiles-label">Find us on</span>
+        {profile_badges()}
+      </div>
       <div class="footer-bottom">
         <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
         <div class="footer-bottom-links">
           <a href="/privacy-policy/">Privacy</a>
           <a href="/sitemap.xml">Sitemap</a>
           <a href="/contact/">Contact</a>
-        </div>
-        <div class="footer-socials">
-          <a href="https://www.linkedin.com/company/llms-marketing/" class="linkedin-link" aria-label="LLM's Marketing on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
         </div>
       </div>
     </div>
