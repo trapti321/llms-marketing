@@ -11,6 +11,8 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - Brands investing in brand building for AI visibility
 
 ## Services
+- [ChatGPT SEO Agency Services](https://llmsmarketing.com/services/chatgpt-seo-agency/): ChatGPT SEO agency for US companies: crawler access, answer-ready pages, Business Hub, product feeds and honest measurement. No guaranteed placements.
+- [BigCommerce SEO Services and Audits](https://llmsmarketing.com/services/bigcommerce-seo/): BigCommerce SEO services for US stores: audits, URL settings, filters, canonicals, product schema, redirects, speed and AI shopping visibility. Get a review.
 - [SEO Website Design Services](https://llmsmarketing.com/services/website-design/): SEO website design for US businesses: keyword-mapped architecture, fast Core Web Vitals, WCAG 2.2 accessibility, schema and redirect-safe redesigns.
 - [Shopify Plus Agency Services](https://llmsmarketing.com/services/shopify-plus-agency/): Shopify Plus agency for US DTC and CPG brands: SEO-safe migration from Magento, SFCC, BigCommerce or WooCommerce, plus Markets, B2B and AI search growth.
 - [Generative Engine Optimization Services](https://llmsmarketing.com/services/generative-engine-optimization/): Generative engine optimization services: prompt-set research, citation-gap analysis, entity work and content restructuring so AI engines can cite your brand.
@@ -106,6 +108,9 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [403 Forbidden Error: What It Means, Why It Happens and How to Fix It](https://llmsmarketing.com/blog/403-forbidden-error/)
+- [SEO Competitor Analysis: A Step-by-Step Method With a Scorecard Template and Worked Example](https://llmsmarketing.com/blog/seo-competitor-analysis/)
+- [How to Drop a Pin on Google Maps on Android, iPhone and Computer (and Fix Your Business Pin)](https://llmsmarketing.com/blog/how-to-drop-a-pin-on-google-maps/)
 - [How to Rank on Claude: What Anthropic Documents, What Studies Show and What to Do](https://llmsmarketing.com/blog/how-to-rank-on-claude/)
 - [How AI Decides Which Brands to Recommend, and Why Yours Is Missing](https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/)
 - [What Is YouTube SEO? How It Works, Why It Matters and How to Do It](https://llmsmarketing.com/blog/what-is-youtube-seo/)
