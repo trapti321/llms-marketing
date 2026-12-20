@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GA4 for Dental Practices: Privacy-First Setup Guide (2026)</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://llmsmarketing.com/blog/ga4-for-dental-practices/">
+  <meta name="description" content="GA4 for dental practices, privacy first: what HIPAA, HHS and Google say, which pages to leave untagged, setup steps, safe event names and a monthly report.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/blog/ga4-for-dental-practices/">
+  <meta property="og:title" content="GA4 for Dental Practices: Privacy-First Setup Guide (2026)">
+  <meta property="og:description" content="A privacy-first guide to Google Analytics 4 for US dental practices: what Google, HHS and the FTC say, which pages to leave untagged, safe event names and a monthly report template.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration on a dark navy grid of a white browser window with a rising bar chart and a blue shield holding a white tooth, linked by dotted lines to a green phone tile, a white search tile, an orange map pin tile and a yellow report tile">
+  <meta property="article:published_time" content="2026-12-20">
+  <meta property="article:modified_time" content="2026-12-20">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GA4 for Dental Practices: Privacy-First Setup Guide (2026)">
+  <meta name="twitter:description" content="A privacy-first guide to Google Analytics 4 for US dental practices: what Google, HHS and the FTC say, which pages to leave untagged, safe event names and a monthly report template.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices.jpg">
+  <meta name="twitter:image:alt" content="Illustration on a dark navy grid of a white browser window with a rising bar chart and a blue shield holding a white tooth, linked by dotted lines to a green phone tile, a white search tile, an orange map pin tile and a yellow report tile">
+  <link rel="preload" as="image" href="/assets/images/blog/ga4-for-dental-practices.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261219a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://llmsmarketing.com/blog/ga4-for-dental-practices/#article",
+      "headline": "GA4 for Dental Practices: What to Track, What to Leave Alone and How to Set It Up",
+      "name": "GA4 for Dental Practices: Privacy-First Setup Guide (2026)",
+      "description": "GA4 for dental practices, privacy first: what HIPAA, HHS and Google say, which pages to leave untagged, setup steps, safe event names and a monthly report.",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices-page-zones.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices-report-sources.jpg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "wordCount": 2813,
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/blog/ga4-for-dental-practices/"
+      },
+      "keywords": [
+        "GA4 for dental practices",
+        "Google Analytics for dentists",
+        "dental website analytics"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Google Analytics 4 for dental practices"
+        },
+        {
+          "@type": "Thing",
+          "name": "Dental website analytics"
+        }
+      ],
+      "citation": [
+        "https://support.google.com/analytics/answer/13297105",
+        "https://www.hklaw.com/en/insights/publications/2024/06/american-hospital-assn-v-becerra-are-tracking-tools-ok-again",
+        "https://www.ebglaw.com/health-law-advisor/ocr-withdraws-appeal-of-district-court-order-declaring-unlawful-and-vacating-the-proscribed-combination-portion-of-its-hipaa-online-tracking-technologies-guidance",
+        "https://www.hipaajournal.com/texas-judge-vacates-ocr-website-tracking-technology-guidance/",
+        "https://www.dlapiper.com/en-ca/insights/publications/2024/04/ocr-updates-guidance-on-tracking-technology-key-takeaways",
+        "https://www.dwt.com/blogs/privacy--security-law-blog/2023/03/ftc-pixel-tracking-health-goodrx-betterhelp",
+        "https://themarkup.org/pixel-hunt/2024/04/22/cerebral-to-pay-7-million-fine-and-limit-health-data-use-for-ads-under-federal-order",
+        "https://www.govinfosecurity.com/hims-hers-seeks-dismissal-ftc-states-data-privacy-case-a-33209",
+        "https://ag.ny.gov/press-release/2023/attorney-general-james-secures-300000-newyork-presbyterian-hospital-failing",
+        "https://www.hklaw.com/en/insights/publications/2026/08/the-pixel-problem-advertising-triggers-health-data-obligations",
+        "https://www.dentistryiq.com/dentistry/research-and-news/news/55307953/aspen-dental-reaches-187m-settlement-in-data-tracking-case",
+        "https://www.claimdepot.com/settlements/di-settlement",
+        "https://support.google.com/analytics/answer/1011397",
+        "https://support.google.com/analytics/answer/14077171",
+        "https://support.google.com/analytics/answer/9216061",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Referrer-Policy",
+        "https://support.google.com/analytics/answer/13544947",
+        "https://support.google.com/analytics/answer/9445345",
+        "https://support.google.com/analytics/answer/12017362",
+        "https://support.google.com/analytics/answer/7667196",
+        "https://support.google.com/analytics/answer/13128484",
+        "https://support.google.com/analytics/answer/13316687",
+        "https://support.google.com/analytics/answer/10071811",
+        "https://news.bloombergtax.com/ip-law/patients-advance-lawsuit-over-dental-data-sharing-with-google",
+        "https://support.google.com/analytics/answer/9164320",
+        "https://support.google.com/analytics/answer/9756891",
+        "https://support.google.com/webmasters/answer/16984139",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://support.google.com/business/answer/9918094",
+        "https://support.google.com/webmasters/answer/7576553",
+        "https://www.crowell.com/en/insights/client-alerts/hhs-ocr-issues-a-bulletin-on-hipaa-requirements-for-tracking-health-information-when-using-online-technologies"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Google Analytics 4 HIPAA compliant for a dental practice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google makes no claim that it is. Its help page says Google Analytics does not come with a Business Associate Agreement, and HIPAA-regulated customers must not expose protected health information to it. A practice may use GA4 only on pages that are not HIPAA-covered. Which pages qualify is a legal question for your own privacy counsel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can dentists put GA4 on treatment pages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leave treatment pages untagged unless your counsel approves them in writing. A June 2024 federal ruling vacated part of the HHS guidance on public health pages, but Google still says pages about the provision of health care are more likely to be HIPAA-covered and should not carry its tags if they are."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I track online bookings in GA4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We advise against it. Appointment pages can reveal who is seeking care and why, and dental scheduling tools have already drawn privacy lawsuits. Keep GA4 off the scheduler, do not connect its domain through cross-domain measurement, and take monthly booking totals from the scheduling or practice management system instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does turning on consent or a cookie banner solve the HIPAA problem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, not on its own. Law firm Crowell, summarizing the HHS bulletin, says website privacy policies, notices and terms are not sufficient for HIPAA, and that vendor disclosures need a signed agreement or an individual authorization. Google also bars sending health information to Analytics whatever your banner says."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I see ChatGPT visitors in GA4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Reports, then Traffic acquisition, and look for the AI Assistant channel in the default channel group. Google added it in May 2026 for recognized assistants such as ChatGPT, Gemini and Claude. It excludes Google AI Overviews and AI Mode, and it can only count visits that land on pages where your GA4 tag is allowed to run."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-silo="breadcrumb">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://llmsmarketing.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://llmsmarketing.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Local & Industry SEO",
+        "item": "https://llmsmarketing.com/blog/category/local-industry-seo/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "GA4 for Dental Practices: What to Track, What to Leave Alone and How to Set It Up",
+        "item": "https://llmsmarketing.com/blog/ga4-for-dental-practices/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/bigcommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>BigCommerce SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/chatgpt-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>ChatGPT SEO Agency</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a><a href="/seo-for-architecture-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Architecture Firms</strong></a><a href="/seo-for-cosmetic-dentists/" class="nav-dd-link nav-dd-link--compact"><strong>Cosmetic Dentists</strong></a><a href="/seo-for-logistics-companies/" class="nav-dd-link nav-dd-link--compact"><strong>Logistics Companies</strong></a><a href="/geo-for-family-law-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Family Law Firms</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+    <main class="post-detail-container">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <a href="/blog/category/local-industry-seo/">Local &amp; Industry SEO</a></nav>
+      <div class="post-meta"><a href="/blog/category/local-industry-seo/">Local &amp; Industry SEO</a></div>
+      <h1>GA4 for Dental Practices: What to Track, What to Leave Alone and How to Set It Up</h1>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-20">December 20, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-20">December 20, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">12 min read</span>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fga4-for-dental-practices%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fga4-for-dental-practices%2F&amp;text=GA4%20for%20Dental%20Practices%3A%20Privacy-First%20Setup%20Guide" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fga4-for-dental-practices%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=GA4%20for%20Dental%20Practices%3A%20Privacy-First%20Setup%20Guide&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fga4-for-dental-practices%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/ga4-for-dental-practices/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture><source srcset="/assets/images/blog/ga4-for-dental-practices.webp" type="image/webp"><img src="/assets/images/blog/ga4-for-dental-practices.jpg" alt="Illustration on a dark navy grid of a white browser window with a rising bar chart and a blue shield holding a white tooth, linked by dotted lines to a green phone tile, a white search tile, an orange map pin tile and a yellow report tile" width="1600" height="900" fetchpriority="high" decoding="async" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border);"></picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <div class="post-tldr" role="note" aria-label="Key takeaways"><p class="post-tldr-title">TL;DR: GA4 for dental practices</p><ul>
+        <li>GA4 for dental practices means using Google Analytics 4 only on approved, non-clinical pages to see how people find the site, while patient and booking data stays in other systems.</li>
+        <li>Google offers no Business Associate Agreement for Analytics and bars sending it protected health information.</li>
+        <li>Keep GA4 off portals, intake forms, schedulers and treatment pages by default.</li>
+        <li>Search Console, Business Profile and your practice management system carry less risk.</li>
+      </ul></div>
+
+      <p class="define-answer">GA4 for dental practices is a limited Google Analytics 4 setup that measures traffic sources and non-clinical actions on approved public pages. It should not run on patient portals, intake forms or appointment pages, because Google does not sign a Business Associate Agreement for Analytics and prohibits sending it protected health information.</p>
+
+      <p>This guide to Google Analytics for dentists covers the rules first, then a smaller dental website analytics setup that still shows whether your marketing works.</p>
+
+      <aside class="post-note">
+        <p><strong>General information, not legal advice.</strong> We are marketers, not lawyers. Parts of this area are unsettled. Have a health care privacy attorney approve your page list and settings before any tag goes live.</p>
+      </aside>
+
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Table of Contents</summary>
+          <ol>
+          <li><a href="#privacy-first">Is GA4 Allowed on a Dental Website?</a></li>
+          <li><a href="#what-to-measure">What to Measure and What Not To</a></li>
+          <li><a href="#setup">GA4 Setup in 10 Steps</a></li>
+          <li><a href="#event-names">Safe Event Names</a></li>
+          <li><a href="#calls-scheduler">Calls and Online Schedulers</a></li>
+          <li><a href="#ai-referrals">AI Assistant Referrals</a></li>
+          <li><a href="#monthly-report">Monthly Report Template</a></li>
+          <li><a href="#reading-numbers">Reading the Numbers: An Example</a></li>
+          <li><a href="#mistakes">Common Mistakes</a></li>
+          <li><a href="#alternatives">Lower-Risk Alternatives</a></li>
+          <li><a href="#key-takeaways">Key Takeaways</a></li>
+          <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          <li><a href="#methodology">Methodology and Sources</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free measurement review and more articles">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free measurement review</span>
+            <p class="rail-title">Not sure where your tags are firing?</p>
+            <p class="rail-text">Send us your website. We will list the marketing tags we can see on your public pages so you can review them with your counsel.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-post" class="rail-link">Or get a written review <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Keep reading</p>
+            <ul class="rail-list">
+            <li><a href="/blog/generative-engine-optimization-for-dentists/">Generative Engine Optimization for Dentists: How to Get Your Practice Recommended by AI (and Prove It Worked)</a></li>
+            <li><a href="/blog/marketing-small-dental-practice/">Marketing a Small Dental Practice: A Budget-Tiered Plan to Win and Keep Patients</a></li>
+            <li><a href="/blog/therapist-website-design/">Therapist Website Design: What a US Private Practice Site Needs in 2026</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <h2 id="privacy-first">Is GA4 Allowed on a Dental Practice Website?</h2>
+
+      <p>Sometimes, and only on some pages. Google permits HIPAA-regulated customers to use Analytics only on pages that are not HIPAA-covered, and deciding which those are is your responsibility.</p>
+
+      <h3>What Google says</h3>
+      <p>Google's <a href="https://support.google.com/analytics/answer/13297105" target="_blank" rel="noopener">HIPAA and Google Analytics help page</a> is direct. Google "makes no representations that Google Analytics satisfies HIPAA requirements and does not offer Business Associate Agreements in connection with this service." Regulated customers must not expose anything that may be protected health information (PHI). Google adds that:</p>
+      <ul>
+        <li>login-protected pages are likely HIPAA-covered and should not be tagged;</li>
+        <li>public pages related to providing health care are more likely to be covered, and covered pages should not be tagged;</li>
+        <li>your legal team should identify the pages that do not relate to health care services.</li>
+      </ul>
+
+      <h3>What HHS says, and what a court struck down</h3>
+      <p>The HHS Office for Civil Rights (OCR) issued its <a href="https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/hipaa-online-tracking/index.html" target="_blank" rel="noopener">online tracking technologies bulletin</a> in 2022 and revised it on March 18, 2024. On June 20, 2024, the federal court in <em>American Hospital Association v. Becerra</em> (N.D. Tex.) <a href="https://www.hklaw.com/en/insights/publications/2024/06/american-hospital-assn-v-becerra-are-tracking-tools-ok-again" target="_blank" rel="noopener">vacated one part of it</a>: the position that HIPAA duties arise when a tool connects a person's IP address with a visit to a public page about specific health conditions or providers. HHS <a href="https://www.ebglaw.com/health-law-advisor/ocr-withdraws-appeal-of-district-court-order-declaring-unlawful-and-vacating-the-proscribed-combination-portion-of-its-hipaa-online-tracking-technologies-guidance" target="_blank" rel="noopener">withdrew its appeal on August 29, 2024</a>, and a notice on the bulletin said the agency was evaluating its next steps.</p>
+      <p>The rest was not vacated. The ruling <a href="https://www.hipaajournal.com/texas-judge-vacates-ocr-website-tracking-technology-guidance/" target="_blank" rel="noopener">did not change the guidance on authenticated pages</a> such as patient portals. The revised bulletin also gave <a href="https://www.dlapiper.com/en-ca/insights/publications/2024/04/ocr-updates-guidance-on-tracking-technology-key-takeaways" target="_blank" rel="noopener">making an appointment with a provider</a> as an example of a visit that relates to a person's health. We found no replacement bulletin as of December 20, 2026.</p>
+
+      <h3>The FTC, states and private lawsuits</h3>
+      <p>The ruling concerned HIPAA guidance. It did not settle these exposures:</p>
+      <ul>
+        <li><strong>FTC.</strong> In 2023 the agency reached settlements over health data shared with advertisers with <a href="https://www.dwt.com/blogs/privacy--security-law-blog/2023/03/ftc-pixel-tracking-health-goodrx-betterhelp" target="_blank" rel="noopener">GoodRx ($1.5 million) and BetterHelp ($7.8 million)</a>. In 2024 <a href="https://themarkup.org/pixel-hunt/2024/04/22/cerebral-to-pay-7-million-fine-and-limit-health-data-use-for-ads-under-federal-order" target="_blank" rel="noopener">Cerebral agreed to pay $7 million</a> over ad sharing and cancellation practices. In 2026 the FTC, California and Utah sued Hims &amp; Hers, which disputes the claims; a <a href="https://www.govinfosecurity.com/hims-hers-seeks-dismissal-ftc-states-data-privacy-case-a-33209" target="_blank" rel="noopener">hearing on its motion to dismiss is set for January 7, 2027</a>.</li>
+        <li><strong>States.</strong> New York's attorney general secured <a href="https://ag.ny.gov/press-release/2023/attorney-general-james-secures-300000-newyork-presbyterian-hospital-failing" target="_blank" rel="noopener">$300,000 from NewYork-Presbyterian Hospital</a> in December 2023, noting that scheduling could put a doctor or condition into URLs sent to third parties. <a href="https://www.hklaw.com/en/insights/publications/2026/08/the-pixel-problem-advertising-triggers-health-data-obligations" target="_blank" rel="noopener">Washington, Nevada, Connecticut and other states</a> also have consumer health data rules.</li>
+        <li><strong>Dental lawsuits.</strong> Aspen Dental agreed to a <a href="https://www.dentistryiq.com/dentistry/research-and-news/news/55307953/aspen-dental-reaches-187m-settlement-in-data-tracking-case" target="_blank" rel="noopener">reported $18.7 million settlement</a> in 2025 over alleged tracking on its website, and denies wrongdoing. Scheduling software company Dental Intelligence agreed to a <a href="https://www.claimdepot.com/settlements/di-settlement" target="_blank" rel="noopener">$5.75 million settlement</a> over its LocalMed portal, also without admitting wrongdoing; final approval is set to be heard March 25, 2027.</li>
+      </ul>
+
+      <p><strong>What is unsettled:</strong> whether HHS will issue new guidance, when a visit to a public treatment page becomes health information, and how wiretap and state privacy claims apply to ordinary analytics. When in doubt, our view is to leave the tag off.</p>
+
+      <h2 id="what-to-measure">What Should a Dental Practice Measure, and What Should It Not?</h2>
+
+      <p>Measure how people find the practice and how many become patients, in monthly totals. Do not use GA4 to record who wanted which treatment, who booked or what anyone typed.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/ga4-for-dental-practices-page-zones.webp" type="image/webp">
+          <img src="/assets/images/blog/ga4-for-dental-practices-page-zones.jpg" alt="Three-column chart titled Where a GA4 tag belongs on a dental site. Keep GA4 off: patient portal and login, intake and health forms, appointment and scheduler pages, payment pages, treatment and condition pages. Counsel decides first: home page, location and contact pages, dentist profile pages, insurance pages, phone number clicks. Usual candidates: careers pages, practice history, community news, press and media page, non-clinical policies. Default rule: no tag until the page is on an approved list" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>A conservative starting map. Your privacy counsel makes the final call on every page.</figcaption>
+      </figure>
+
+      <p>The trade-off: with treatment pages untagged, GA4 will not show which service page persuaded someone. Search Console can still show which treatment pages earn Google clicks, without a tag. If only a careers page gets approved, GA4 may not be worth running.</p>
+
+      <h2 id="setup">How Do You Set Up GA4 for a Dental Practice?</h2>
+
+      <p>Start with the page list, not the tag, then turn off collection you do not need. Menu names were checked in Google Analytics Help on December 20, 2026.</p>
+
+      <ol>
+        <li><strong>Audit what is already there.</strong> List every tag, pixel, chat widget and embedded form on the site.</li>
+        <li><strong>Get an approved page list.</strong> Counsel signs off by URL. Everything else stays untagged, including new pages.</li>
+        <li><strong>Create the property and set its industry category to Health.</strong> Google then <a href="https://support.google.com/analytics/answer/1011397" target="_blank" rel="noopener">makes the "Google products &amp; services" data sharing option unavailable</a> and <a href="https://support.google.com/analytics/answer/14077171" target="_blank" rel="noopener">does not offer user-provided data collection</a>. This reduces sharing; it does not make GA4 HIPAA compliant.</li>
+        <li><strong>Install the Google tag on approved pages only.</strong> Use an allowlist, never a sitewide template.</li>
+        <li><strong>Trim enhanced measurement.</strong> In Admin, Data streams, open your web stream. <a href="https://support.google.com/analytics/answer/9216061" target="_blank" rel="noopener">Form interactions, site search, outbound clicks and file downloads</a> can send form names, search terms, link URLs and file names, so switch them off.</li>
+        <li><strong>Check URLs, titles and referrers.</strong> GA4 page views send the page URL and the previous page's URL. Someone moving from an untagged implants page to a tagged careers page could pass the implants URL as the referrer. Ask your developer about a <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Referrer-Policy" target="_blank" rel="noopener">Referrer-Policy</a> that sends only the domain, then test it.</li>
+        <li><strong>Turn on data redaction.</strong> In the web stream, choose Redact data. <a href="https://support.google.com/analytics/answer/13544947" target="_blank" rel="noopener">Email redaction is on by default for new properties</a>; add query parameters such as name, phone and reason. Google calls email redaction best effort, and the tool is not built to catch names or treatments in page paths. Treat it as a backstop.</li>
+        <li><strong>Keep advertising features off.</strong> Leave <a href="https://support.google.com/analytics/answer/9445345" target="_blank" rel="noopener">Google signals</a> off, disable ads personalization, and do not link Google Ads or build remarketing audiences. Switch off <a href="https://support.google.com/analytics/answer/12017362" target="_blank" rel="noopener">granular location and device data</a> for the US too.</li>
+        <li><strong>Set data retention.</strong> Standard properties offer <a href="https://support.google.com/analytics/answer/7667196" target="_blank" rel="noopener">2 or 14 months for user and event data</a>. Two months is the lower-data choice. It limits explorations and funnel reports, not standard reports.</li>
+        <li><strong>Test, then mark key events.</strong> Use DebugView to read every parameter being sent. Then go to Admin, Data display, Events and <a href="https://support.google.com/analytics/answer/13128484" target="_blank" rel="noopener">star the events that matter</a>.</li>
+      </ol>
+
+      <h2 id="event-names">Which GA4 Event Names Are Safe for a Dental Site?</h2>
+
+      <p>Use names that describe a button, never a person, symptom or treatment. Add no custom parameters without approval, because GA4 already attaches the page URL, referrer and title to each event.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <thead><tr><th scope="col">Event</th><th scope="col">When it fires</th><th scope="col">Key event?</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code>careers_apply_click</code></th><td>Apply button on the careers page</td><td>Yes</td><td>Candidate for approved pages</td></tr>
+            <tr><th scope="row"><code>directions_click</code></th><td>Map link on an approved page</td><td>Yes, if approved</td><td>Counsel decides</td></tr>
+            <tr><th scope="row"><code>phone_click</code></th><td>Phone link on an approved page</td><td>Yes, if approved</td><td>Counsel decides</td></tr>
+            <tr><th scope="row"><code>book_click</code>, <code>appointment_submit</code></th><td>Any booking action</td><td>No</td><td>Do not send</td></tr>
+            <tr><th scope="row"><code>implant_form</code>, <code>emergency_call</code></th><td>Any action that names care</td><td>No</td><td>Do not send</td></tr>
+            <tr><th scope="row"><code>portal_login</code>, <code>new_patient</code></th><td>Any action that shows patient status</td><td>No</td><td>Do not send</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Apply the same rule to campaign links: <code>utm_campaign=spring_mailer</code> is safer than a name containing a procedure, and no UTM should identify a patient. Google's <a href="https://support.google.com/analytics/answer/13316687" target="_blank" rel="noopener">event naming rules</a> allow letters, numbers and underscores, starting with a letter.</p>
+
+      <h2 id="calls-scheduler">How Should You Handle Calls and Online Schedulers?</h2>
+
+      <p>Count calls in your phone system and bookings in your scheduler, then report monthly totals. Do not pass either back to GA4.</p>
+
+      <h3>Phone calls</h3>
+      <p>A phone click is not a call, and it cannot say whether anyone answered. Your phone system can show answered, missed and first-time calls. If you want tracking numbers or recordings, the vendor may handle patient information, so ask whether it will sign a Business Associate Agreement (BAA) first.</p>
+
+      <h3>Online schedulers and cross-domain measurement</h3>
+      <p>Many schedulers live on another company's domain. GA4 <a href="https://support.google.com/analytics/answer/10071811" target="_blank" rel="noopener">cross-domain measurement</a> joins those visits by adding a <code>_gl</code> value to links, and it needs the same tag ID on both domains. That would put GA4 on the booking page, so we do not recommend it. In March 2026 a federal court in Illinois let <a href="https://news.bloombergtax.com/ip-law/patients-advance-lawsuit-over-dental-data-sharing-with-google" target="_blank" rel="noopener">some claims proceed against scheduling software and dental practice defendants</a> accused of sharing patients' data with Google.</p>
+      <p>Ask your scheduler vendor in writing which third-party tags run in its widget, whether it signs a BAA, and whether it exports monthly totals.</p>
+
+      <p>Server-side tagging, hashing or renaming events does not change this advice. If a page or action is off limits, do not send it by another route.</p>
+
+      <h2 id="ai-referrals">Can GA4 Show Patients Coming From ChatGPT and Other AI Assistants?</h2>
+
+      <p>It shows visits, not patients. On May 13, 2026, Google <a href="https://support.google.com/analytics/answer/9164320" target="_blank" rel="noopener">added an AI Assistant channel</a> to the default channel group, assigning the medium "ai-assistant" when the referrer matches a recognized assistant.</p>
+
+      <p>Two limits matter. First, the channel <a href="https://support.google.com/analytics/answer/9756891" target="_blank" rel="noopener">excludes Google AI Overviews and AI Mode</a>; use Search Console's <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener">generative AI performance report</a>, which shows clicks and impressions from both. Second, GA4 sees only tagged pages, so visits that land on an untagged treatment page are missed. Asking "How did you hear about us?" fills part of that gap.</p>
+
+      <p>Running GA4 does not improve how you appear in AI answers. Google says optimizing for generative AI search is <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">"still SEO"</a>: helpful, original, crawlable pages. Our guide to <a href="/blog/generative-engine-optimization-for-dentists/">generative engine optimization for dentists</a> covers that work.</p>
+
+      <h2 id="monthly-report">What Should a Monthly Dental Marketing Report Include?</h2>
+
+      <p>One page, from found to booked to seen, using totals only and the same sources every month.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <thead><tr><th scope="col">Question</th><th scope="col">Metric</th><th scope="col">Source</th><th scope="col">This month / last month</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Are we being found?</th><td>Google clicks and impressions, branded and non-branded</td><td>Search Console</td><td>__ / __</td></tr>
+            <tr><th scope="row">Are we visible in Google AI features?</th><td>Clicks and impressions in AI Overviews and AI Mode</td><td>Search Console</td><td>__ / __</td></tr>
+            <tr><th scope="row">Are local searchers acting?</th><td>Calls, directions and website clicks</td><td>Business Profile</td><td>__ / __</td></tr>
+            <tr><th scope="row">Where do site visits start?</th><td>Sessions by channel, including AI Assistant (approved pages only)</td><td>GA4</td><td>__ / __</td></tr>
+            <tr><th scope="row">Do we answer the phone?</th><td>First-time calls, percent answered</td><td>Phone system</td><td>__ / __</td></tr>
+            <tr><th scope="row">Did they book and show up?</th><td>New patient bookings and completed first visits</td><td>Scheduler, practice management system</td><td>__ / __</td></tr>
+            <tr><th scope="row">What brought them in?</th><td>New patients by stated source</td><td>Practice management system</td><td>__ / __</td></tr>
+            <tr><th scope="row">What did it cost?</th><td>Marketing spend per new patient</td><td>Accounting</td><td>__ / __</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/blog/ga4-for-dental-practices-report-sources.webp" type="image/webp">
+          <img src="/assets/images/blog/ga4-for-dental-practices-report-sources.jpg" alt="Three-column chart titled Where each number should come from. Being found: Search Console and Business Profile. Approved site pages: GA4 sessions by channel and non-clinical key events. Becoming a patient: phone system, scheduler totals and practice management system new patients by source. Note: join them as monthly totals, never by matching individual people" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Each stage has its own system of record. Only totals meet in the report.</figcaption>
+      </figure>
+
+      <p>End with one decision for next month. The <a href="/blog/dental-marketing-funnel/">dental marketing funnel</a> explains what to fix at each stage, and our <a href="/blog/seo-report/">SEO report template</a> covers the search rows. Group sources with only one or two patients as "other" before sharing outside the practice.</p>
+
+      <h2 id="reading-numbers">How Do You Read the Numbers? A Hypothetical Example</h2>
+
+      <p>Compare stages to find the biggest leak. These figures are invented to show the method. They are not client results or benchmarks.</p>
+
+      <aside class="post-note">
+        <p><strong>Hypothetical practice, one month:</strong> 90 calls from Business Profile, 120 first-time calls in the phone system, 84 answered, 40 new patients booked, 34 seen. Stated source of those 34: Google 15, referrals 11, insurance directory 5, other 3. Search marketing spend: $3,000.</p>
+      </aside>
+
+      <ul>
+        <li><strong>Answer rate:</strong> 84 of 120 is 70%. Thirty-six calls went unanswered, so phone coverage comes before more ad spend.</li>
+        <li><strong>Show rate:</strong> 34 of 40 is 85%, a smaller leak.</li>
+        <li><strong>Cost:</strong> $3,000 divided by 15 patients who named Google is $200 each. That is an estimate, because stated sources rely on memory.</li>
+        <li><strong>Mismatch:</strong> Business Profile's 90 counts <a href="https://support.google.com/business/answer/9918094" target="_blank" rel="noopener">clicks on the call button</a>, not connected calls.</li>
+      </ul>
+
+      <p>GA4 is not needed for that analysis.</p>
+
+      <h2 id="mistakes">What Are the Most Common GA4 Mistakes on Dental Websites?</h2>
+
+      <p>Most come from using a standard small business setup on a health care site.</p>
+
+      <ul>
+        <li><strong>Sitewide tag installation.</strong> A plugin puts GA4 on forms and portals without anyone deciding to.</li>
+        <li><strong>Treatment names in events, URLs or UTMs.</strong></li>
+        <li><strong>Assuming "anonymous" means safe.</strong> Page URLs plus identifiers have drawn regulators.</li>
+        <li><strong>A privacy policy that does not match the tags.</strong> Broken privacy promises are central to the FTC's recent theory.</li>
+        <li><strong>Forgetting other tags.</strong> Ad pixels, heatmaps and chat need the same review.</li>
+        <li><strong>Treating the 2024 ruling as permission.</strong> It vacated part of one bulletin. It changed neither HIPAA's rules nor Google's policy.</li>
+      </ul>
+
+      <h2 id="alternatives">What Are the Lower-Risk Alternatives to GA4?</h2>
+
+      <p>Several sources answer the same questions with less exposure. Lower risk is not zero risk, so include them in counsel's review.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <thead><tr><th scope="col">Option</th><th scope="col">What it answers</th><th scope="col">What to watch</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://support.google.com/webmasters/answer/7576553" target="_blank" rel="noopener">Google Search Console</a></th><td>Queries, clicks and impressions by page, with no tracking tag on your pages</td><td>Google Search only; no calls or bookings</td></tr>
+            <tr><th scope="row"><a href="https://support.google.com/business/answer/9918094" target="_blank" rel="noopener">Business Profile performance</a></th><td>Profile views, calls, directions and website clicks</td><td>Counts clicks, not patients</td></tr>
+            <tr><th scope="row">Practice management source field</th><td>New patients by stated source</td><td>Depends on staff asking every time; share totals only</td></tr>
+            <tr><th scope="row">Server logs</th><td>Page requests and crawler visits, without a browser tag</td><td>Logs hold IP addresses; check access, retention and your host's contract</td></tr>
+            <tr><th scope="row">Analytics vendors that sign a BAA</th><td>Fuller website behavior data</td><td>A BAA is necessary in some cases, not a guarantee; counsel should review scope, subcontractors and data use</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>We do not endorse a vendor here. Ask each one what it collects, who else receives it and how it is deleted.</p>
+
+      <p>Our view: start with the first three rows and add GA4 only if a question remains. For the visibility side, see our <a href="/services/local-seo/">local SEO services</a>, <a href="/seo-for-cosmetic-dentists/">SEO for cosmetic dentists</a> and <a href="/our-services/">all marketing services</a>.</p>
+
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Google offers no BAA for Analytics, so PHI must never reach GA4.</li>
+        <li>The June 2024 ruling narrowed HHS guidance on public pages. It left portal guidance, FTC authority and state law in place.</li>
+        <li>Tag by approved list, with portals, forms, schedulers and treatment pages off.</li>
+        <li>Count calls, bookings and patients in the systems that already hold them.</li>
+      </ul>
+
+      <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+      <h3 id="faq-1">Is Google Analytics 4 HIPAA compliant for a dental practice?</h3>
+      <p>Google makes no claim that it is. Its help page says Google Analytics does not come with a Business Associate Agreement, and HIPAA-regulated customers must not expose protected health information to it. A practice may use GA4 only on pages that are not HIPAA-covered. Which pages qualify is a legal question for your own privacy counsel.</p>
+
+      <h3 id="faq-2">Can dentists put GA4 on treatment pages?</h3>
+      <p>Leave treatment pages untagged unless your counsel approves them in writing. A June 2024 federal ruling vacated part of the HHS guidance on public health pages, but Google still says pages about the provision of health care are more likely to be HIPAA-covered and should not carry its tags if they are.</p>
+
+      <h3 id="faq-3">Can I track online bookings in GA4?</h3>
+      <p>We advise against it. Appointment pages can reveal who is seeking care and why, and dental scheduling tools have already drawn privacy lawsuits. Keep GA4 off the scheduler, do not connect its domain through cross-domain measurement, and take monthly booking totals from the scheduling or practice management system instead.</p>
+
+      <h3 id="faq-4">Does turning on consent or a cookie banner solve the HIPAA problem?</h3>
+      <p>No, not on its own. Law firm <a href="https://www.crowell.com/en/insights/client-alerts/hhs-ocr-issues-a-bulletin-on-hipaa-requirements-for-tracking-health-information-when-using-online-technologies" target="_blank" rel="noopener">Crowell</a>, summarizing the HHS bulletin, says website privacy policies, notices and terms are not sufficient for HIPAA, and that vendor disclosures need a signed agreement or an individual authorization. Google also bars sending health information to Analytics whatever your banner says.</p>
+
+      <h3 id="faq-5">How do I see ChatGPT visitors in GA4?</h3>
+      <p>Open Reports, then Traffic acquisition, and look for the AI Assistant channel in the default channel group. Google added it in May 2026 for recognized assistants such as ChatGPT, Gemini and Claude. It excludes Google AI Overviews and AI Mode, and it can only count visits that land on pages where your GA4 tag is allowed to run.</p>
+
+      <h2 id="methodology">Methodology and Sources</h2>
+
+      <aside class="post-note">
+        <p><strong>How we checked:</strong> on December 20, 2026 we opened the Google Analytics, Search Console and Business Profile help pages linked above, the New York attorney general's release, and published law firm and news reports on the court ruling, FTC cases and settlements. HHS.gov did not load for our research tools, so our description of the bulletin relies on law firm summaries. Read the current HHS page before acting. Settlements are not findings of liability. Page recommendations are our own view.</p>
+      </aside>
+
+      <h2 id="where-to-start">Where to Start</h2>
+
+      <p>This week, list every tag and the pages it runs on. Turn off anything on a portal, form or scheduler page, then take the list to your privacy counsel.</p>
+
+      <p>For help with the marketing side, <a href="/book-a-call/">book a free call</a> or use the form below. Your attorney decides what is permitted.</p>
+
+      <!-- silo:start -->
+      <aside class="silo-nav" aria-labelledby="silo-nav-title">
+        <p class="silo-eyebrow">Part of our Local &amp; Industry SEO guides</p>
+        <h2 id="silo-nav-title">More on <a href="/blog/category/local-industry-seo/">Local &amp; Industry SEO</a></h2>
+        <ul class="silo-list">
+          <li><a href="/blog/seo-for-gyms/">SEO for Gyms: How to Win the Map Pack and AI Search in 2026</a></li>
+          <li><a href="/blog/seo-for-dermatologists/">SEO for Dermatologists: How Dermatology Practices Win Local, Medical and Cosmetic Search</a></li>
+          <li><a href="/blog/how-long-does-medical-seo-take/">How Long Does It Take for Medical SEO to Work? A Month-by-Month Timeline</a></li>
+          <li><a href="/blog/dental-marketing-funnel/">Dental Marketing Funnel: From First Search to Booked, Seated and Recalled Patients</a></li>
+          <li><a href="/blog/google-ads-vs-seo-for-dentists/">Google Ads vs SEO for Dentists: Costs, Timelines and a Budget Plan for Your Practice</a></li>
+          <li><a href="/blog/seo-for-yoga-studios/">SEO for Yoga Studios: How to Get Found by New Students and Fill Your Classes</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/ai-seo/">AI SEO &amp; Content</a> · <a href="/industries/">Industries we serve</a> · <a href="/blog/category/local-industry-seo/" class="silo-all">All Local &amp; Industry SEO guides →</a></p>
+      </aside>
+      <!-- silo:end -->
+
+      <section class="lead-box" aria-labelledby="lead-title-post">
+        <span class="lead-eyebrow">Free measurement review</span>
+        <h2 id="lead-title-post" class="lead-title">Want a clear view of what your dental website is tracking?</h2>
+        <p class="lead-text">Send your website. I'll list the marketing tags visible on your public pages and reply personally with a simple report outline you can review with your privacy counsel. This is marketing help, not legal advice. Please do not include any patient information.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="blog-ga4-for-dental-practices">
+          <input type="hidden" name="_subject" value="New blog lead: GA4 for dental practices">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/blog/ga4-for-dental-practices/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-post" class="form-label">Name</label>
+              <input type="text" id="lead-name-post" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-post" class="form-label">Work email</label>
+              <input type="email" id="lead-email-post" class="form-control" name="email" placeholder="you@yourpractice.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-post" class="form-label">Website</label>
+              <input type="text" id="lead-website-post" class="form-control" name="website" placeholder="yourpractice.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-post" class="form-label">What you want to measure <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-post" class="form-control" name="message" rows="3" placeholder="e.g. which channels bring new patients (no patient details, please)"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Review</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fga4-for-dental-practices%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fga4-for-dental-practices%2F&amp;text=GA4%20for%20Dental%20Practices%3A%20Privacy-First%20Setup%20Guide" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fga4-for-dental-practices%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=GA4%20for%20Dental%20Practices%3A%20Privacy-First%20Setup%20Guide&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fga4-for-dental-practices%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/ga4-for-dental-practices/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">Written by</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. The work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More articles</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:info@llmsmarketing.com">info@llmsmarketing.com</a></p>
+            <p>Founder: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-profiles">
+        <span class="footer-profiles-label">Find us on</span>
+        <ul class="profile-badges"><li><a href="https://www.linkedin.com/company/llms-marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on LinkedIn (opens in a new tab)"><span class="profile-badge-icon" style="background:#0a66c2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></span>LinkedIn</a></li><li><a href="https://x.com/llmsmarketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on X (opens in a new tab)"><span class="profile-badge-icon" style="background:#000000"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></span>X</a></li><li><a href="https://clutch.co/profile/llms-marketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Clutch (opens in a new tab)"><span class="profile-badge-icon" style="background:#17313b"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.6 16.2A7 7 0 1 1 17.6 7.8" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#ff3d2e"/></svg></span>Clutch</a></li><li><a href="https://www.trustpilot.com/review/llmsmarketing.com" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Trustpilot (opens in a new tab)"><span class="profile-badge-icon" style="background:#00b67a"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 1.8 2.75 7.05 7.55.42-5.86 4.78 1.94 7.31L12 17.25l-6.38 4.11 1.94-7.31L1.7 9.27l7.55-.42L12 1.8Z"/></svg></span>Trustpilot</a></li><li><a href="https://www.producthunt.com/@llmsmarketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Product Hunt (opens in a new tab)"><span class="profile-badge-icon" style="background:#da552f"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M7 4h6.4a5 5 0 0 1 0 10H10.2v6H7V4Zm3.2 3v4h3a2 2 0 0 0 0-4h-3Z"/></svg></span>Product Hunt</a></li></ul>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

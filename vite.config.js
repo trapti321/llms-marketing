@@ -5,6 +5,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        city_la_jolla_seo: resolve(__dirname, 'seo-by-city/la-jolla-seo/index.html'),
         city_rancho_cucamonga_seo_agency: resolve(__dirname, 'seo-by-city/rancho-cucamonga-seo-agency/index.html'),
         city_burlington_vt_seo: resolve(__dirname, 'seo-by-city/burlington-vt-seo/index.html'),
         city_waterloo_iowa_seo: resolve(__dirname, 'seo-by-city/waterloo-iowa-seo/index.html'),
@@ -205,6 +206,12 @@ export default defineConfig({
         blogPost147: resolve(__dirname, 'blog/how-to-drop-a-pin-on-google-maps/index.html'),
         Services_chatgpt_seo_agency: resolve(__dirname, 'services/chatgpt-seo-agency/index.html'),
         Services_bigcommerce_seo: resolve(__dirname, 'services/bigcommerce-seo/index.html'),
+        blogPost148: resolve(__dirname, 'blog/dental-marketing-funnel/index.html'),
+        blogPost149: resolve(__dirname, 'blog/ga4-for-dental-practices/index.html'),
+        blogPost150: resolve(__dirname, 'blog/medicare-health-insurance-digital-marketing/index.html'),
+        blogPost151: resolve(__dirname, 'blog/home-service-marketing-florida/index.html'),
+        blogPost152: resolve(__dirname, 'blog/call-to-action-phrases/index.html'),
+        blogPost153: resolve(__dirname, 'blog/experiential-marketing-measurement/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),

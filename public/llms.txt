@@ -108,6 +108,12 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [Dental Marketing Funnel: From First Search to Booked, Seated and Recalled Patients](https://llmsmarketing.com/blog/dental-marketing-funnel/)
+- [GA4 for Dental Practices: What to Track, What to Leave Alone and How to Set It Up](https://llmsmarketing.com/blog/ga4-for-dental-practices/)
+- [Medicare and Health Insurance Digital Marketing: Channels, Rules and How to Choose a Company](https://llmsmarketing.com/blog/medicare-health-insurance-digital-marketing/)
+- [Home Service Marketing in Florida: Seasons, Rules and Channels That Book Jobs](https://llmsmarketing.com/blog/home-service-marketing-florida/)
+- [Best Call to Action Phrases: 120 CTA Examples by Goal, Industry and Channel](https://llmsmarketing.com/blog/call-to-action-phrases/)
+- [Measuring Experiential Marketing Success: 10 Best Tips, KPIs and a Worked ROI Example](https://llmsmarketing.com/blog/experiential-marketing-measurement/)
 - [403 Forbidden Error: What It Means, Why It Happens and How to Fix It](https://llmsmarketing.com/blog/403-forbidden-error/)
 - [SEO Competitor Analysis: A Step-by-Step Method With a Scorecard Template and Worked Example](https://llmsmarketing.com/blog/seo-competitor-analysis/)
 - [How to Drop a Pin on Google Maps on Android, iPhone and Computer (and Fix Your Business Pin)](https://llmsmarketing.com/blog/how-to-drop-a-pin-on-google-maps/)
@@ -155,7 +161,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [How to Calculate Marketing ROI: The Formula, Worked Examples and a Free Calculator](https://llmsmarketing.com/blog/how-to-calculate-marketing-roi/)
 - [LLM Marketing Strategy: A 90-Day Playbook for Using LLMs and Getting Found by Them](https://llmsmarketing.com/blog/llm-marketing-strategy/)
 - [SEO Content Writing: A Step-by-Step Process for Content That Ranks on Google and Gets Cited by AI](https://llmsmarketing.com/blog/seo-content-writing/)
-- [Off-Page SEO in 2026: Techniques Ranked by Effort, Impact and Risk, Plus a Monthly Checklist](https://llmsmarketing.com/blog/off-page-seo/)
+- [Off-Page SEO in 2026 and 2027: New Techniques, What Still Works and a Monthly Checklist](https://llmsmarketing.com/blog/off-page-seo/)
 - [About Us Page Examples: 6 Real Pages, a Structure Checklist and a Fill-In Template](https://llmsmarketing.com/blog/about-us-page-examples/)
 - [Meet the Team Page Examples: 6 Real Team Pages and What Each Gets Right](https://llmsmarketing.com/blog/meet-the-team-page-examples/)
 - [Healthcare Content Marketing: A Practical System for Practices, Clinics and Health Systems](https://llmsmarketing.com/blog/healthcare-content-marketing/)
@@ -259,6 +265,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [SEO agency in Chicago, IL](https://llmsmarketing.com/seo-by-city/chicago-seo-agency/)
 - [SEO agency in New York, NY](https://llmsmarketing.com/seo-by-city/new-york-seo-agency/)
 - [SEO agency in Rancho Cucamonga, CA](https://llmsmarketing.com/seo-by-city/rancho-cucamonga-seo-agency/)
+- [SEO agency in La Jolla, CA](https://llmsmarketing.com/seo-by-city/la-jolla-seo/)
 - [SEO agency in Miami, FL](https://llmsmarketing.com/seo-by-city/miami-seo-agency/)
 - [SEO agency in West Palm Beach, FL](https://llmsmarketing.com/seo-by-city/west-palm-beach-seo-agency/)
 - [SEO agency in Waterloo, IA](https://llmsmarketing.com/seo-by-city/waterloo-iowa-seo/)

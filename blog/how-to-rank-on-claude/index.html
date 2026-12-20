@@ -530,7 +530,7 @@ Disallow: /</code></pre>
 
       <ol>
         <li><strong>Manual prompt set.</strong> Run the same prompts monthly in fresh chats, at least three times each. Log mention (yes or no), your cited URL, competitors named, third-party domains cited and whether Claude searched. Report the share of runs, not the position.</li>
-        <li><strong>GA4 referrals.</strong> In Traffic acquisition, search session source for <code>claude.ai</code>. GA4's <a href="https://support.google.com/analytics/answer/9756891?hl=en" target="_blank" rel="noopener">AI Assistant channel</a> lists ChatGPT, Gemini, Deepseek, Copilot and Grok as examples but does not name Claude, so check both that channel and Referral. Visits without a referrer will not be identified.</li>
+        <li><strong>GA4 referrals.</strong> In Traffic acquisition, search session source for <code>claude.ai</code>. GA4 also has an AI Assistant channel, and Google's <a href="https://support.google.com/analytics/answer/9164320?hl=en" target="_blank" rel="noopener">release notes</a> name Claude among the chatbots it recognizes. The channel depends on the referrer, so check Referral too. Visits without a referrer will not be identified.</li>
         <li><strong>Server or CDN logs.</strong> Filter user agents for <code>Claude-SearchBot</code>, <code>Claude-User</code> and <code>ClaudeBot</code>, and verify them against <a href="https://claude.com/crawling/bots.json" target="_blank" rel="noopener">Anthropic's published IP list</a>. A Claude-User hit shows a page was requested, not that it was cited.</li>
       </ol>
 
