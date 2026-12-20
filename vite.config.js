@@ -212,6 +212,8 @@ export default defineConfig({
         blogPost151: resolve(__dirname, 'blog/home-service-marketing-florida/index.html'),
         blogPost152: resolve(__dirname, 'blog/call-to-action-phrases/index.html'),
         blogPost153: resolve(__dirname, 'blog/experiential-marketing-measurement/index.html'),
+        blogPost154: resolve(__dirname, 'blog/best-geo-tools-for-small-business/index.html'),
+        blogPost155: resolve(__dirname, 'blog/glorvix-com/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),
