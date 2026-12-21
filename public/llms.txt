@@ -104,6 +104,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 
 ## Research reports
 - [Reports, trends and insights hub](https://llmsmarketing.com/report/): original research on AI search, LLM marketing and SEO for U.S. marketers
+- [The Future of Artificial Intelligence](https://llmsmarketing.com/report/future-of-artificial-intelligence/): graded review of 21 sources on AI trends, latest developments, AI models, agents, jobs, trust, energy and regulation, with scenarios to 2030
 - [AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)](https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/): Original study of AI crawler blocking and llms.txt adoption across the top 1,000 websites: 22.4% block GPTBot, 12.0% block OAI-SearchBot, 24.0% serve llms.txt.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
@@ -136,6 +137,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [How to Rank on Claude: What Anthropic Documents, What Studies Show and What to Do](https://llmsmarketing.com/blog/how-to-rank-on-claude/)
 - [How AI Decides Which Brands to Recommend, and Why Yours Is Missing](https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/)
 - [What Is YouTube SEO? How It Works, Why It Matters and How to Do It](https://llmsmarketing.com/blog/what-is-youtube-seo/)
+- [The Future of Large Language Models: 7 Trends, Current Prices and What Marketers Should Do](https://llmsmarketing.com/llm-news/future-of-large-language-models/)
 - [PRATHAM LLM: Indian Army Gets a Military AI Model That Runs Offline](https://llmsmarketing.com/llm-news/pratham-llm-indian-army/)
 - [n1n Launches an LLM API Gateway With One Key for 500+ Models: What to Check First](https://llmsmarketing.com/llm-news/n1n-llm-api-gateway-launch/)
 - [LeCun Study: 109M-Parameter Text JEPA Aligns With Vision Models Better Than LLMs up to 72B](https://llmsmarketing.com/llm-news/lecun-109m-text-jepa-study/)

@@ -283,6 +283,8 @@ export default defineConfig({
         ourTeamRedirect: resolve(__dirname, 'our-team/index.html'),
         brandMarketingRedirect: resolve(__dirname, 'category/blog/brand-marketing/index.html'),
         reportsHub: resolve(__dirname, 'report/index.html'),
+        reportFutureAi2026: resolve(__dirname, 'report/future-of-artificial-intelligence/index.html'),
+        newsFutureLlms: resolve(__dirname, 'llm-news/future-of-large-language-models/index.html'),
         reportCrawlerAccess2026: resolve(__dirname, 'report/llm-crawler-access-llms-txt-2026/index.html'),
         reportAiSearch2026: resolve(__dirname, 'report/state-of-ai-search-llm-marketing-2026/index.html'),
         thankYou: resolve(__dirname, 'thank-you/index.html')
