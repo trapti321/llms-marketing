@@ -33,7 +33,7 @@
   <meta property="og:image:height" content="900">
   <meta property="og:image:alt" content="Illustration on a dark navy grid of a white AI answer card with a highlighted line and three source chips, linked by dotted lines to three robot tiles in orange, blue and green on the left and to document, search and star tiles on the right">
   <meta property="article:published_time" content="2026-12-18">
-  <meta property="article:modified_time" content="2026-12-18">
+  <meta property="article:modified_time" content="2026-12-21">
   <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How to Rank on Claude: What Anthropic Documents, What Studies Show and What to Do">
@@ -91,8 +91,8 @@
         }
       ],
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-18",
-      "wordCount": 2817,
+      "dateModified": "2026-12-21",
+      "wordCount": 3258,
       "inLanguage": "en",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -103,7 +103,8 @@
         "Claude SEO",
         "how to get cited by Claude",
         "Claude search visibility",
-        "ClaudeBot vs Claude-SearchBot"
+        "ClaudeBot vs Claude-SearchBot",
+        "brand citations in Claude"
       ],
       "about": [
         {
@@ -124,6 +125,7 @@
         }
       ],
       "citation": [
+        "https://ahrefs.com/blog/query-fan-out-chatgpt/",
         "https://arxiv.org/abs/2601.16858",
         "https://arxiv.org/abs/2605.23921",
         "https://claude.com/crawling/bots.json",
@@ -213,6 +215,14 @@
             "@type": "Answer",
             "text": "Anthropic publishes no timeline for recrawling a site or for changes to appear in answers. Technical fixes such as robots.txt can be made in a day, but independent coverage usually takes months to earn. We suggest running the same prompts monthly, at least three times each, and judging the trend over a quarter rather than reacting to one answer."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check brand citations in Claude?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn on web search in Claude, then ask the same category and brand questions in fresh chats, three times each. Open each answer's citations and log whether your domain appears, which page is cited and which third-party sites describe you. Add claude.ai referrals in GA4 and Claude-User hits in your server logs to confirm the trend."
+          }
         }
       ]
     }
@@ -289,14 +299,14 @@
       <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></nav>
       <div class="post-meta"><a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></div>
       <h1>How to Rank on Claude: What Anthropic Documents, What Studies Show and What to Do</h1>
-      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-18">December 18, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-18">December 18, 2026</time></span></p>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-18">December 18, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-21">December 21, 2026</time></span></p>
       <div class="post-byline">
         <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
           <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
           <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
         </a>
         <span class="byline-detail">SEO Consultant &amp; Founder</span>
-        <span class="byline-detail">12 min read</span>
+        <span class="byline-detail">14 min read</span>
       </div>
       <div class="share-bar">
         <span class="share-label">Share</span>
@@ -335,6 +345,7 @@
           <li><a href="#how-claude-finds-sources">How Does Claude Find and Cite Sources?</a></li>
           <li><a href="#claude-robots">ClaudeBot vs Claude-SearchBot vs Claude-User</a></li>
           <li><a href="#what-claude-cites">What Does Claude Cite? The Studies</a></li>
+          <li><a href="#brand-citations">How to Get Brand Citations in Claude</a></li>
           <li><a href="#claude-vs-chatgpt-vs-google">Claude vs ChatGPT vs Google AI Mode</a></li>
           <li><a href="#how-to-rank-steps">How to Rank on Claude: 8 Steps</a></li>
           <li><a href="#measure">How to Measure Claude Visibility</a></li>
@@ -476,6 +487,25 @@ Disallow: /</code></pre>
 
       <p><strong>Our view:</strong> for commercial topics, a brand site alone is rarely enough. Our guide to <a href="/blog/how-ai-decides-which-brands-to-recommend/">how AI decides which brands to recommend</a> goes deeper.</p>
 
+      <h2 id="brand-citations">How Do You Get Brand Citations in Claude?</h2>
+
+      <p>Brand citations in Claude come from web search: Claude links a source only when it searches, so you need to be findable, fetchable and described by the kinds of sites it already cites. A brand named from training data alone carries no link.</p>
+
+      <p><strong>Documented: when citations appear.</strong> Anthropic's <a href="https://support.claude.com/en/articles/10684626-enable-and-use-web-search" target="_blank" rel="noopener">web search help article</a> says users can switch web search on or off from the "+" menu, that on the newer Claude experience "Claude searches the web when it helps" with no toggle, and that responses using search include citations. For developers, the <a href="https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool" target="_blank" rel="noopener">web search tool documentation</a> says "Citations are always enabled for web search," and lets an app restrict results with <code>allowed_domains</code> or <code>blocked_domains</code>. So a Claude-powered app may never be able to cite you, whatever you do.</p>
+
+      <p><strong>Study: what gets cited.</strong> The studies above point the same way: established institutions (97.8% of citations in the Jacques et al. health study), earned media (65% in Chen et al.) and almost no social platforms (Muck Rack counted zero Reddit and YouTube citations). Claude also cited in only 55% to 59% of responses, so many brand prompts will produce no links at all.</p>
+
+      <p><strong>How to check your brand citations in Claude:</strong></p>
+
+      <ol>
+        <li>Turn web search on, or add "search the web" to the prompt, so the test matches how buyers get links.</li>
+        <li>Ask category prompts ("best payroll software for restaurants") and brand prompts ("is [brand] good for restaurants?") in fresh chats, three runs each.</li>
+        <li>Log whether your domain is cited, which page, and which third-party domains describe you.</li>
+        <li>Check GA4 for <code>claude.ai</code> referrals and your logs for Claude-User hits on the same pages.</li>
+      </ol>
+
+      <p><strong>Our view: practical steps.</strong> Make your own pages the best source for facts about you (pricing, features, locations, dated), keep them in plain HTML, and allow Claude-SearchBot and Claude-User. Then target the third-party domains Claude cited in your log: trade publications, associations, review sites and research. In ChatGPT, <a href="https://ahrefs.com/blog/query-fan-out-chatgpt/" target="_blank" rel="noopener">Ahrefs found</a> factual questions cite official sites more often than comparison questions do. No study has checked this for Claude, but plan for both: official pages for facts, independent coverage for comparisons. No one can guarantee a Claude citation.</p>
+
       <h2 id="claude-vs-chatgpt-vs-google">How Is Claude Different From ChatGPT and Google AI Mode?</h2>
 
       <p>The biggest differences are where each assistant gets its sources and what it reports back to you. Google and OpenAI now offer some first-party reporting for businesses. We found none from Anthropic.</p>
@@ -595,10 +625,13 @@ Disallow: /</code></pre>
       <h3 id="faq-6">How long does it take to show up in Claude?</h3>
       <p>Anthropic publishes no timeline for recrawling a site or for changes to appear in answers. Technical fixes such as robots.txt can be made in a day, but independent coverage usually takes months to earn. We suggest running the same prompts monthly, at least three times each, and judging the trend over a quarter rather than reacting to one answer.</p>
 
+      <h3 id="faq-7">How do I check brand citations in Claude?</h3>
+      <p>Turn on web search in Claude, then ask the same category and brand questions in fresh chats, three times each. Open each answer's citations and log whether your domain appears, which page is cited and which third-party sites describe you. Add claude.ai referrals in GA4 and Claude-User hits in your server logs to confirm the trend.</p>
+
       <h2 id="methodology">Methodology and Sources</h2>
 
       <aside class="post-note">
-        <p><strong>How we researched this:</strong> on December 18, 2026 we opened Anthropic's crawler, web search, web fetch and subprocessor pages, plus documentation from Google, OpenAI and Brave. We read four studies of Claude citations and one study of answer consistency as reported by Search Engine Journal. "None found" means not found in those pages. Anthropic can change any of this, so check the linked pages before acting.</p>
+        <p><strong>How we researched this:</strong> on December 18, 2026 we opened Anthropic's crawler, web search, web fetch and subprocessor pages, plus documentation from Google, OpenAI and Brave. We read four studies of Claude citations and one study of answer consistency as reported by Search Engine Journal. "None found" means not found in those pages. On December 21, 2026 we rechecked Anthropic's web search help and developer pages for the brand citations section. Anthropic can change any of this, so check the linked pages before acting.</p>
       </aside>
 
       <h2 id="where-to-start">Where to Start</h2>
@@ -612,12 +645,12 @@ Disallow: /</code></pre>
         <p class="silo-eyebrow">Part of our AI Search &amp; GEO guides</p>
         <h2 id="silo-nav-title">More on <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></h2>
         <ul class="silo-list">
+          <li><a href="/blog/sites-cited-by-chatgpt/">Top Sites Cited by ChatGPT: What 5 Studies Show and How to Earn Mentions</a></li>
           <li><a href="/blog/llm-seo/">LLM SEO: How to Get Your Pages Found and Cited by ChatGPT, Google AI Mode and Perplexity</a></li>
           <li><a href="/blog/seo-for-influencers/">SEO for Influencers: How Creators Get Found on Google, YouTube, Instagram and AI Search</a></li>
           <li><a href="/blog/seo-competitor-analysis/">SEO Competitor Analysis: A Step-by-Step Method With a Scorecard Template and Worked Example</a></li>
           <li><a href="/blog/competitor-traffic-analysis/">How to Steal Traffic From Competitors (Ethically): A 9-Step Competitor Traffic Analysis Playbook</a></li>
           <li><a href="/blog/website-redesign-seo/">Website Redesign SEO: A Checklist to Redesign Without Losing Rankings</a></li>
-          <li><a href="/blog/how-ai-decides-which-brands-to-recommend/">How AI Decides Which Brands to Recommend, and Why Yours Is Missing</a></li>
         </ul>
         <p class="silo-links"><span>Related:</span> <a href="/services/ai-search-visibility/">AI Search Visibility</a> · <a href="/services/ai-seo/">AI SEO &amp; Content</a> · <a href="/blog/category/ai-search-geo/" class="silo-all">All AI Search &amp; GEO guides →</a></p>
       </aside>
