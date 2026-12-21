@@ -226,6 +226,8 @@ export default defineConfig({
         blogPost165: resolve(__dirname, 'blog/web-development-companies-in-usa/index.html'),
         blogPost166: resolve(__dirname, 'blog/instagram-reels-editors/index.html'),
         blogPost167: resolve(__dirname, 'blog/b2b-podcast-content-strategy/index.html'),
+        blogPost168: resolve(__dirname, 'blog/ai-video-clippers/index.html'),
+        blogPost169: resolve(__dirname, 'blog/ai-color-grading-brand-videos/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),
