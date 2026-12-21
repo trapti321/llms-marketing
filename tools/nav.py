@@ -197,7 +197,7 @@ PROFILES = [
     ("X", "https://x.com/llmsmarketing", "#000000", '<path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/>'),
     ("Clutch", "https://clutch.co/profile/llms-marketing", "#17313b", '<path d="M17.6 16.2A7 7 0 1 1 17.6 7.8" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#ff3d2e"/>'),
     ("Trustpilot", "https://www.trustpilot.com/review/llmsmarketing.com", "#00b67a", '<path d="m12 1.8 2.75 7.05 7.55.42-5.86 4.78 1.94 7.31L12 17.25l-6.38 4.11 1.94-7.31L1.7 9.27l7.55-.42L12 1.8Z"/>'),
-    ("Product Hunt", "https://www.producthunt.com/@llmsmarketing", "#da552f", '<path fill-rule="evenodd" d="M7 4h6.4a5 5 0 0 1 0 10H10.2v6H7V4Zm3.2 3v4h3a2 2 0 0 0 0-4h-3Z"/>'),
+    ("Instagram", "https://www.instagram.com/llms_marketing/", "#d62976", '<rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.1" cy="6.9" r="1.35"/>'),
 ]
 
 
