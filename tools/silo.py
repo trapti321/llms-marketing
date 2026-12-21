@@ -118,6 +118,7 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "b2b-podcast-content-strategy",
             "instagram-reels-editors",
             "ui-ux-design-companies-in-usa",
             "mobile-app-development-companies-in-usa",
