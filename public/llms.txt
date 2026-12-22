@@ -109,6 +109,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [Top 10 Marketing Agencies in Chicago for 2027, Matched to the Job You Need Done](https://llmsmarketing.com/blog/top-marketing-agencies-in-chicago/)
 - [5 Best AI Video Clippers for Repurposing Webinars and Long-Form Marketing Content](https://llmsmarketing.com/blog/ai-video-clippers/)
 - [How AI Color Grading Helps Brands Maintain Visual Consistency Across Marketing Videos](https://llmsmarketing.com/blog/ai-color-grading-brand-videos/)
 - [How B2B Marketers Can Build a Podcast Content Strategy With AI Editing Tools](https://llmsmarketing.com/blog/b2b-podcast-content-strategy/)
@@ -278,7 +279,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 
 ## SEO by City
 
-- [SEO by City: local SEO programs for US businesses](https://llmsmarketing.com/seo-by-city/)
+- [SEO by City: local SEO programs for US and Canadian businesses](https://llmsmarketing.com/seo-by-city/)
 - [SEO agency in Seattle, WA](https://llmsmarketing.com/seo-by-city/seattle-seo-agency/)
 - [SEO agency in Chicago, IL](https://llmsmarketing.com/seo-by-city/chicago-seo-agency/)
 - [SEO agency in New York, NY](https://llmsmarketing.com/seo-by-city/new-york-seo-agency/)
@@ -288,6 +289,15 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [SEO agency in West Palm Beach, FL](https://llmsmarketing.com/seo-by-city/west-palm-beach-seo-agency/)
 - [SEO agency in Waterloo, IA](https://llmsmarketing.com/seo-by-city/waterloo-iowa-seo/)
 - [SEO agency in Burlington, VT](https://llmsmarketing.com/seo-by-city/burlington-vt-seo/)
+- [SEO agency in Los Angeles, CA](https://llmsmarketing.com/seo-by-city/los-angeles-seo-agency/)
+- [SEO agency in Houston, TX](https://llmsmarketing.com/seo-by-city/houston-seo-agency/)
+- [SEO agency in Dallas, TX](https://llmsmarketing.com/seo-by-city/dallas-seo-agency/)
+- [SEO agency in Toronto, ON](https://llmsmarketing.com/seo-by-city/toronto-seo-agency/)
+- [SEO agency in Mississauga, ON](https://llmsmarketing.com/seo-by-city/mississauga-seo-agency/)
+- [SEO agency in Brampton, ON](https://llmsmarketing.com/seo-by-city/brampton-seo-agency/)
+- [SEO agency in Montreal, QC](https://llmsmarketing.com/seo-by-city/montreal-seo-agency/)
+- [SEO agency in Vancouver, BC](https://llmsmarketing.com/seo-by-city/vancouver-seo-agency/)
+- [SEO agency in Calgary, AB](https://llmsmarketing.com/seo-by-city/calgary-seo-agency/)
 
 ## Company
 - [About](https://llmsmarketing.com/about-us/)

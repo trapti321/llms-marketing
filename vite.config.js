@@ -5,6 +5,15 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        city_calgary_seo_agency: resolve(__dirname, 'seo-by-city/calgary-seo-agency/index.html'),
+        city_vancouver_seo_agency: resolve(__dirname, 'seo-by-city/vancouver-seo-agency/index.html'),
+        city_montreal_seo_agency: resolve(__dirname, 'seo-by-city/montreal-seo-agency/index.html'),
+        city_brampton_seo_agency: resolve(__dirname, 'seo-by-city/brampton-seo-agency/index.html'),
+        city_mississauga_seo_agency: resolve(__dirname, 'seo-by-city/mississauga-seo-agency/index.html'),
+        city_toronto_seo_agency: resolve(__dirname, 'seo-by-city/toronto-seo-agency/index.html'),
+        city_dallas_seo_agency: resolve(__dirname, 'seo-by-city/dallas-seo-agency/index.html'),
+        city_houston_seo_agency: resolve(__dirname, 'seo-by-city/houston-seo-agency/index.html'),
+        city_los_angeles_seo_agency: resolve(__dirname, 'seo-by-city/los-angeles-seo-agency/index.html'),
         city_la_jolla_seo: resolve(__dirname, 'seo-by-city/la-jolla-seo/index.html'),
         city_rancho_cucamonga_seo_agency: resolve(__dirname, 'seo-by-city/rancho-cucamonga-seo-agency/index.html'),
         city_burlington_vt_seo: resolve(__dirname, 'seo-by-city/burlington-vt-seo/index.html'),
@@ -228,6 +237,7 @@ export default defineConfig({
         blogPost167: resolve(__dirname, 'blog/b2b-podcast-content-strategy/index.html'),
         blogPost168: resolve(__dirname, 'blog/ai-video-clippers/index.html'),
         blogPost169: resolve(__dirname, 'blog/ai-color-grading-brand-videos/index.html'),
+        blogPost170: resolve(__dirname, 'blog/top-marketing-agencies-in-chicago/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),

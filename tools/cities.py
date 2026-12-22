@@ -18,7 +18,7 @@ SITE = "https://llmsmarketing.com"
 HUB = "/seo-by-city/"
 TEMPLATE = "seo-for-hvac/index.html"
 
-REGIONS = ["Pacific & Northwest", "Mountain & Southwest", "Texas & South Central", "Midwest", "Southeast", "Northeast & Mid-Atlantic"]
+REGIONS = ["Pacific & Northwest", "Mountain & Southwest", "Texas & South Central", "Midwest", "Southeast", "Northeast & Mid-Atlantic", "Canada"]
 
 # slug -> page lives at /seo-by-city/<slug>/ unless "url" is given.
 CITIES = [
@@ -43,6 +43,24 @@ CITIES = [
      "blurb": "Waterloo and Cedar Falls: separate town pages, Cedar Valley service areas and Iowa's consumer data privacy law."},
     {"slug": "burlington-vt-seo", "city": "Burlington", "state": "VT", "region": "Northeast & Mid-Atlantic",
      "blurb": "Burlington and Chittenden County: town pages, Lake Champlain seasons, Vermont's billboard ban and consumer protection law."},
+    {"slug": "los-angeles-seo-agency", "city": "Los Angeles", "state": "CA", "region": "Pacific & Northwest",
+     "blurb": "Los Angeles city and county: 88 cities, City of LA neighborhoods, Spanish and Korean search, and California's honest pricing law."},
+    {"slug": "houston-seo-agency", "city": "Houston", "state": "TX", "region": "Texas & South Central",
+     "blurb": "Houston and its suburbs: Inside the Loop to the Grand Parkway, Spanish-language search, storm-season profiles and Texas privacy rules."},
+    {"slug": "dallas-seo-agency", "city": "Dallas", "state": "TX", "region": "Texas & South Central",
+     "blurb": "Dallas and its suburbs: city vs. metro pages, Fortune 1000 B2B buyers across 11 cities, hail-season plans and Texas privacy and deductible rules."},
+    {"slug": "toronto-seo-agency", "city": "Toronto", "state": "ON", "region": "Canada",
+     "blurb": "Toronto and the GTA: North York, Scarborough and Etobicoke names, dense downtown map results, multilingual pages and Canadian ad rules."},
+    {"slug": "mississauga-seo-agency", "city": "Mississauga", "state": "ON", "region": "Canada",
+     "blurb": "Mississauga and Peel: neighborhood map pack, head-office and B2B search from the corporate centres, and Canada's anti-spam and pricing rules."},
+    {"slug": "brampton-seo-agency", "city": "Brampton", "state": "ON", "region": "Canada",
+     "blurb": "Brampton and Peel Region: multilingual Punjabi and Hindi search, service areas across Mississauga and Caledon, and Canada's CASL and review rules."},
+    {"slug": "montreal-seo-agency", "city": "Montreal", "state": "QC", "region": "Canada",
+     "blurb": "Montreal and the island: separate French and English pages with hreflang, borough targeting, Quebec's French language law and Law 25 privacy rules."},
+    {"slug": "vancouver-seo-agency", "city": "Vancouver", "state": "BC", "region": "Canada",
+     "blurb": "Vancouver and Metro Vancouver: separate city pages for Burnaby, Richmond, Surrey and the North Shore, multilingual search and BC privacy rules."},
+    {"slug": "calgary-seo-agency", "city": "Calgary", "state": "AB", "region": "Canada",
+     "blurb": "Calgary and nearby towns: quadrant addresses, hail and Stampede season pages, Alberta's PIPA and federal anti-spam and pricing rules."},
 ]
 
 esc = lambda s: html.escape(s, quote=True)
@@ -152,7 +170,7 @@ def sync():
         write(sm, s)
     for lt in ("llms.txt", "public/llms.txt"):
         s = read(lt)
-        lines = [f"- [SEO by City: local SEO programs for US businesses]({SITE}{HUB})"] + \
+        lines = [f"- [SEO by City: local SEO programs for US and Canadian businesses]({SITE}{HUB})"] + \
                 [f"- [SEO agency in {c['city']}, {c['state']}]({SITE}{url_of(c)})" for c in CITIES if not c.get("url")]
         sec = "## SEO by City\n\n" + "\n".join(lines) + "\n"
         if "## SEO by City" in s:

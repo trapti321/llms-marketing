@@ -118,6 +118,7 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "top-marketing-agencies-in-chicago",
             "ai-video-clippers",
             "ai-color-grading-brand-videos",
             "b2b-podcast-content-strategy",
@@ -273,6 +274,15 @@ PAGE_SILO = {
     "seo-by-city/seattle-seo-agency": "local-industry-seo",
     "seo-by-city/chicago-seo-agency": "local-industry-seo",
     "seo-by-city/west-palm-beach-seo-agency": "local-industry-seo",
+    "seo-by-city/los-angeles-seo-agency": "local-industry-seo",
+    "seo-by-city/houston-seo-agency": "local-industry-seo",
+    "seo-by-city/dallas-seo-agency": "local-industry-seo",
+    "seo-by-city/toronto-seo-agency": "local-industry-seo",
+    "seo-by-city/mississauga-seo-agency": "local-industry-seo",
+    "seo-by-city/brampton-seo-agency": "local-industry-seo",
+    "seo-by-city/montreal-seo-agency": "local-industry-seo",
+    "seo-by-city/vancouver-seo-agency": "local-industry-seo",
+    "seo-by-city/calgary-seo-agency": "local-industry-seo",
 }
 
 esc = lambda s: html.escape(s, quote=True)
