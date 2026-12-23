@@ -5,6 +5,13 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost176: resolve(__dirname, 'blog/google-ai-mode-seo-checklist/index.html'),
+        blogPost175: resolve(__dirname, 'blog/gemini-seo/index.html'),
+        blogPost174: resolve(__dirname, 'blog/perplexity-seo/index.html'),
+        blogPost173: resolve(__dirname, 'blog/track-ai-search-traffic/index.html'),
+        Services_google_ai_mode_optimization: resolve(__dirname, 'services/google-ai-mode-optimization/index.html'),
+        Services_ai_visibility_tracking: resolve(__dirname, 'services/ai-visibility-tracking/index.html'),
+        Services_entity_optimization: resolve(__dirname, 'services/entity-optimization/index.html'),
         city_calgary_seo_agency: resolve(__dirname, 'seo-by-city/calgary-seo-agency/index.html'),
         city_vancouver_seo_agency: resolve(__dirname, 'seo-by-city/vancouver-seo-agency/index.html'),
         city_montreal_seo_agency: resolve(__dirname, 'seo-by-city/montreal-seo-agency/index.html'),

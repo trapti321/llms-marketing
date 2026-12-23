@@ -37,6 +37,10 @@ SILOS = [
             "Start with the pillar guide on LLM marketing, then go deeper into recommendations, AI search visibility, structured data and how search itself is changing. For done-for-you help, see our <a href=\"/services/ai-search-visibility/\">AI search visibility service</a>, and for the data behind these guides, read our <a href=\"/report/state-of-ai-search-llm-marketing-2026/\">State of AI Search 2026 report</a>.",
         ],
         "posts": [
+            "google-ai-mode-seo-checklist",
+            "gemini-seo",
+            "perplexity-seo",
+            "track-ai-search-traffic",
             "optimize-brand-for-llms",
             "topics-vs-keywords",
             "first-page-sage-alternatives",
@@ -247,6 +251,9 @@ POST_INDUSTRY = {
 PAGE_SILO = {
     "services/ai-search-visibility": "ai-search-geo",
     "services/ai-seo": "ai-search-geo",
+    "services/entity-optimization": "ai-search-geo",
+    "services/ai-visibility-tracking": "ai-search-geo",
+    "services/google-ai-mode-optimization": "ai-search-geo",
     "services/ai-lead-agents": "ai-marketing",
     "services/marketing-automation": "ai-marketing",
     "services/email-marketing": "ai-marketing",

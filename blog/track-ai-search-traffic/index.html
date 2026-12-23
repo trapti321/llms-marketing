@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Track AI Search Traffic in Search Console and GA4</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://llmsmarketing.com/blog/track-ai-search-traffic/">
+  <meta name="description" content="Track AI search traffic step by step: Search Console&#x27;s AI clicks report, GA4&#x27;s AI Assistant channel, a custom regex, UK googsrc tags and one dashboard.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/blog/track-ai-search-traffic/">
+  <meta property="og:title" content="How to Track AI Search Traffic in Google Search Console and GA4">
+  <meta property="og:description" content="Track AI search traffic step by step: Search Console&#x27;s AI clicks report, GA4&#x27;s AI Assistant channel, a custom regex, UK googsrc tags and one dashboard.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/blog/track-ai-search-traffic.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration on a dark navy grid of a rising line chart inside a browser window, linked by dotted lines to small tiles for a chat bubble, a magnifying glass, a sparkle and a funnel">
+  <meta property="article:published_time" content="2026-12-23">
+  <meta property="article:modified_time" content="2026-12-23">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Track AI Search Traffic in Google Search Console and GA4">
+  <meta name="twitter:description" content="Track AI search traffic step by step: Search Console&#x27;s AI clicks report, GA4&#x27;s AI Assistant channel, a custom regex, UK googsrc tags and one dashboard.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/blog/track-ai-search-traffic.jpg">
+  <meta name="twitter:image:alt" content="Illustration on a dark navy grid of a rising line chart inside a browser window, linked by dotted lines to small tiles for a chat bubble, a magnifying glass, a sparkle and a funnel">
+  <link rel="preload" as="image" href="/assets/images/blog/track-ai-search-traffic.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261223a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://llmsmarketing.com/blog/track-ai-search-traffic/#article",
+      "headline": "How to Track AI Search Traffic in Google Search Console and GA4",
+      "name": "How to Track AI Search Traffic in Search Console and GA4",
+      "description": "Track AI search traffic step by step: Search Console's AI clicks report, GA4's AI Assistant channel, a custom regex, UK googsrc tags and one dashboard.",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/track-ai-search-traffic.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/track-ai-search-traffic-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/track-ai-search-traffic-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/track-ai-search-traffic-map.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/track-ai-search-traffic-channel.jpg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "wordCount": 3854,
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/blog/track-ai-search-traffic/"
+      },
+      "keywords": [
+        "track AI search traffic",
+        "AI traffic in GA4",
+        "Search Console generative AI report",
+        "AI Overviews clicks",
+        "AI Mode traffic",
+        "GA4 AI Assistant channel",
+        "ChatGPT referral traffic",
+        "utm_source=chatgpt.com",
+        "googsrc=ai-uk"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Web analytics"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative AI search"
+        }
+      ],
+      "citation": [
+        "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+        "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+        "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+        "https://support.google.com/webmasters/answer/16984139",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic",
+        "https://support.google.com/analytics/answer/9756891",
+        "https://support.google.com/analytics/answer/13051316",
+        "https://support.google.com/analytics/answer/9164320",
+        "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview",
+        "https://www.leadfeeder.com/blog/marketing-analytics/utm-source-chatgpt/",
+        "https://www.practicalecommerce.com/new-ga4-channel-tracks-ai-traffic"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      },
+      "articleSection": "AI Search & GEO",
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Google Search Console",
+          "url": "https://search.google.com/search-console/about"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Google Analytics 4",
+          "url": "https://marketingplatform.google.com/about/analytics/"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Bing Webmaster Tools",
+          "url": "https://www.bing.com/webmasters/"
+        },
+        {
+          "@type": "Organization",
+          "name": "OpenAI",
+          "url": "https://openai.com/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Google",
+          "url": "https://www.google.com/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I see AI Overviews traffic in Google Analytics 4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not separately. GA4 records clicks from AI Overviews and AI Mode as Organic Search because they arrive with the same google.com referrer as regular results, and the AI Assistant channel explicitly excludes them. Use the generative AI performance report in Search Console to count those clicks. UK traffic is the exception: Google adds googsrc=ai-uk to the landing URL."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I track ChatGPT traffic in GA4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Reports, Acquisition, Traffic acquisition and look at the AI Assistant channel, then switch to Session source / medium to find chatgpt.com. ChatGPT also adds utm_source=chatgpt.com to cited links from web search. For a stable definition, create a custom channel group with an AI assistants channel placed above Referral."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Search Console show which queries trigger my AI Overviews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not individual queries. Google says AI queries are too often unique to expose while meeting its privacy standards. Instead, the Search Console Insights report is adding a generative AI card with query groups and impression share ranges, rolling out gradually from December 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my AI traffic in GA4 lower than Search Console AI clicks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They count different things. Search Console counts clicks from Google's AI features, which GA4 files under Organic Search. GA4 also loses visits when consent banners, ad blockers or privacy settings stop the tag, and when redirects drop referrers or parameters. Compare trends over time rather than expecting the numbers to match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Gemini traffic included in the Search Console AI report?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Search Console's help page says the report covers AI Overviews and AI Mode on Google Search and does not include data from the Gemini app or other non-Search Google products. Gemini app visits with a referrer appear in GA4, usually as gemini.google.com in the AI Assistant channel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good regex for an AI traffic channel in GA4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A readable starting point is .*(chatgpt\\.com|openai\\.com|perplexity|gemini\\.google\\.com|claude\\.ai|copilot\\.microsoft\\.com|deepseek|grok|meta\\.ai|mistral\\.ai).* applied to Source, combined with Medium exactly matching ai-assistant. Confirm the hostnames in your own Traffic acquisition report before saving, and review the list every quarter."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-silo="breadcrumb">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://llmsmarketing.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://llmsmarketing.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AI Search & GEO",
+        "item": "https://llmsmarketing.com/blog/category/ai-search-geo/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "How to Track AI Search Traffic in Google Search Console and GA4",
+        "item": "https://llmsmarketing.com/blog/track-ai-search-traffic/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/bigcommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>BigCommerce SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/chatgpt-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>ChatGPT SEO Agency</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/google-ai-mode-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Google AI Mode Optimization</strong></a><a href="/services/entity-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Entity Optimization</strong></a><a href="/services/ai-visibility-tracking/" class="nav-dd-link nav-dd-link--compact"><strong>AI Visibility Tracking</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a><a href="/seo-for-architecture-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Architecture Firms</strong></a><a href="/seo-for-cosmetic-dentists/" class="nav-dd-link nav-dd-link--compact"><strong>Cosmetic Dentists</strong></a><a href="/seo-for-logistics-companies/" class="nav-dd-link nav-dd-link--compact"><strong>Logistics Companies</strong></a><a href="/geo-for-family-law-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Family Law Firms</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+    <main class="post-detail-container">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></nav>
+      <div class="post-meta"><a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></div>
+      <h1>How to Track AI Search Traffic in Google Search Console and GA4</h1>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-23">December 23, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-23">December 23, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">16 min read</span>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Ftrack-ai-search-traffic%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Ftrack-ai-search-traffic%2F&amp;text=How%20to%20Track%20AI%20Search%20Traffic%20in%20Search%20Console%20and%20GA4" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Ftrack-ai-search-traffic%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=How%20to%20Track%20AI%20Search%20Traffic%20in%20Search%20Console%20and%20GA4&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Ftrack-ai-search-traffic%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/track-ai-search-traffic/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture><source srcset="/assets/images/blog/track-ai-search-traffic.webp" type="image/webp"><img src="/assets/images/blog/track-ai-search-traffic.jpg" alt="Illustration on a dark navy grid of a rising line chart inside a browser window, linked by dotted lines to small tiles for a chat bubble, a magnifying glass, a sparkle and a funnel" width="1600" height="900" fetchpriority="high" decoding="async" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border);"></picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <div class="post-tldr" role="note" aria-label="Key takeaways"><p class="post-tldr-title">TL;DR: tracking AI search traffic</p><ul>
+        <li>AI search traffic lands in two places. Clicks from Google's AI Overviews and AI Mode are counted as Google organic search in GA4, so you measure them in Search Console's generative AI performance report, which has shown clicks and CTR since December 1, 2026.</li>
+        <li>Clicks from ChatGPT, Gemini, Claude, Copilot and other assistants land in GA4's AI Assistant channel when a referrer or tag survives. Build your own AI channel next to it so you can see and audit every source.</li>
+        <li>Expect gaps. Apps that strip referrers, copied links and people who search your name later never show up as AI traffic. Report AI clicks, AI landing pages, key events from AI sessions and branded search trend together.</li>
+      </ul></div>
+
+      <p class="define-answer">To track AI search traffic, use two tools for two kinds of clicks. In Google Search Console, open the generative AI performance report to see clicks, impressions and CTR from AI Overviews and AI Mode by page, country, device and date. In GA4, read the default AI Assistant channel for visits from chatbots such as ChatGPT, Gemini, Claude and Copilot, then add a custom channel with a referrer regex you control, landing page reports and an exploration that ties those sessions to leads and revenue.</p>
+
+      <p>Most teams discover AI traffic by accident: a new referrer in GA4, a spike in "chatgpt.com" or a client asking why Search Console impressions keep rising while clicks stay flat. The data has improved a lot in 2026. Google added an AI Assistant channel to GA4 in May, and Search Console started reporting clicks from AI features in December. The catch is that the two systems count different things, so you need a setup that puts them side by side. This guide walks through that setup step by step. If you want the bigger picture of AI visibility first, including mentions that never send a click, read our <a href="/blog/llm-visibility/">LLM visibility guide</a>.</p>
+
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Table of Contents</summary>
+          <ol>
+          <li><a href="#where-it-lands">Where AI Search Traffic Lands</a></li>
+          <li><a href="#search-console">Step 1: Search Console's AI Report</a></li>
+          <li><a href="#ga4-channel">Step 2: GA4's AI Assistant Channel</a></li>
+          <li><a href="#custom-channel">Step 3: Build a Custom AI Channel</a></li>
+          <li><a href="#tags">Step 4: UTM Tags and googsrc</a></li>
+          <li><a href="#explorations">Step 5: Explorations and a Dashboard</a></li>
+          <li><a href="#bing">Step 6: Bing Webmaster Tools</a></li>
+          <li><a href="#mismatch">Why the Numbers Never Match</a></li>
+          <li><a href="#monthly-report">What to Report Each Month</a></li>
+          <li><a href="#mistakes">Common Mistakes</a></li>
+          <li><a href="#key-takeaways">Key Takeaways</a></li>
+          <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          <li><a href="#methodology">Methodology and Sources</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free call and more articles">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free AI traffic check</span>
+            <p class="rail-title">Is your AI traffic hiding in Direct?</p>
+            <p class="rail-text">We review your Search Console and GA4 setup and show you where AI clicks are landing and what you are missing.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-post" class="rail-link">Or request a written check <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Keep reading</p>
+            <ul class="rail-list">
+            <li><a href="/blog/seo-report/">SEO Report: What a Useful Monthly SEO Report Should Include (With a One-Page Template)</a></li>
+            <li><a href="/blog/enterprise-seo-statistics/">Enterprise SEO Statistics 2026: Search Share, AI Overviews, CTR, Traffic and Budgets</a></li>
+            <li><a href="/blog/llmo-checklist/">LLMO Checklist: 30 LLM Optimization Checks to Get Found and Cited by AI Assistants</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <h2 id="where-it-lands">Where Does AI Search Traffic Show Up?</h2>
+
+      <p>"AI search traffic" covers two different kinds of clicks, and Google's own tools treat them differently. The first kind comes from AI features inside Google Search: AI Overviews and AI Mode. The second comes from standalone assistants such as ChatGPT, the Gemini app, Claude, Microsoft Copilot and Perplexity. Knowing which bucket a click falls into tells you which report to open.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Where each kind of AI click is recorded</caption>
+          <thead><tr><th scope="col">Where the click starts</th><th scope="col">How GA4 usually records it</th><th scope="col">Where to measure it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Google AI Overviews and AI Mode</th><td>Organic Search (google / organic), mixed in with regular results</td><td>Search Console generative AI performance report</td></tr>
+            <tr><th scope="row">Google AI features, UK users only</th><td>Organic Search, with <code>googsrc=ai-uk</code> on the landing page URL</td><td>GA4 filter on page location, plus Search Console</td></tr>
+            <tr><th scope="row">ChatGPT, Gemini app, Claude, Copilot, Perplexity and similar</th><td>AI Assistant channel (medium ai-assistant) when a referrer or tag is present</td><td>GA4 Traffic acquisition and a custom AI channel</td></tr>
+            <tr><th scope="row">Assistant apps that strip the referrer</th><td>Direct</td><td>Not measurable as AI; watch branded search and Direct trends</td></tr>
+            <tr><th scope="row">Citations in Copilot and Bing AI summaries</th><td>Clicks appear by referrer; citations themselves do not</td><td>Bing Webmaster Tools AI Performance</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>That first row is the one most teams miss. GA4's own <a href="https://support.google.com/analytics/answer/9756891" target="_blank" rel="noopener">default channel definitions</a> say the AI Assistant channel "excludes Google's AI Overviews and AI Mode." Those visits arrive with the same google.com referrer as a normal search result, as Google explains in its guide to <a href="https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic" target="_blank" rel="noopener">identifying Google Search traffic in analytics and logs</a>. GA4 cannot split them out, so Search Console is the only first-party place to count them.</p>
+
+      <figure class="post-figure">
+        <picture><source srcset="/assets/images/blog/track-ai-search-traffic-map.webp" type="image/webp"><img src="/assets/images/blog/track-ai-search-traffic-map.jpg" alt="Diagram showing where AI search clicks are recorded: Google AI Overviews and AI Mode clicks flow into GA4 Organic Search and are measured in the Search Console generative AI report, while ChatGPT, Gemini, Claude, Copilot and Perplexity clicks flow into the GA4 AI Assistant channel, and app visits without a referrer fall into Direct" width="1600" height="900" loading="lazy" decoding="async"></picture>
+        <figcaption>Two kinds of AI clicks, two places to measure them. Search Console covers Google's AI features; GA4 covers standalone assistants.</figcaption>
+      </figure>
+
+      <h2 id="search-console">Step 1: Open the Generative AI Performance Report in Search Console</h2>
+
+      <p>Google launched the Search generative AI performance reports on <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" target="_blank" rel="noopener">June 3, 2026</a>, first for a subset of sites and for all websites worldwide by August 31, 2026. At launch they showed impressions only. On <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener">December 1, 2026</a> Google added clicks and average CTR to both the Search and Discover versions.</p>
+
+      <h3>What the report shows</h3>
+      <p>According to Search Console Help's page on the <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener">generative AI performance report</a>, it covers AI Overviews and AI Mode, and it measures three things:</p>
+      <ul>
+        <li><strong>Clicks:</strong> how many times a user clicked to your site from a generative AI feature in Google Search.</li>
+        <li><strong>Impressions:</strong> how many times links to your site were shown to a user in a generative AI feature.</li>
+        <li><strong>CTR:</strong> clicks divided by impressions.</li>
+      </ul>
+      <p>You can group the table by pages, countries, dates and devices, and filter by search type: "Web: text-based" for typed queries and "Web: multimodal" for searches that start from an image, such as Google Lens or Circle to Search.</p>
+
+      <h3>What it does not show</h3>
+      <ul>
+        <li><strong>No individual queries.</strong> Google says AI queries are so often one-of-a-kind that it "can't expose individual queries while meeting our strict privacy standards."</li>
+        <li><strong>No average position</strong> and no separate dimension for AI Overviews versus AI Mode; they are reported together.</li>
+        <li><strong>No Gemini app data.</strong> The help page says the report "doesn't include data from the Gemini app or other non-Search Google products." Gemini app visits show up in GA4 instead.</li>
+        <li><strong>No report at all for some sites.</strong> If the report is missing, your property probably has too few AI impressions, or you have excluded the site from generative AI features.</li>
+      </ul>
+
+      <h3>Query groups and impression share in Insights</h3>
+      <p>To fill the query gap, Google is adding a "Generative AI features" card to the <a href="https://search.google.com/search-console/performance/insights" target="_blank" rel="noopener">Search Console Insights report</a>. It groups similar queries into top, trending up and trending down groups, each with impressions and an impression share: the percentage of AI responses for that group that included at least one link to your site. Share is shown as a range (0 to 20%, 20 to 40% and so on) and only for groups with more than 100 impressions. Google says it is rolling out gradually, so you may not see it yet.</p>
+
+      <h4>How to read it in five minutes</h4>
+      <p>Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide#measure-visibility-in-generative-ai-features-with-search-console" target="_blank" rel="noopener">AI optimization guide</a> suggests a simple routine, and it works well as a monthly check:</p>
+      <ol>
+        <li>Sort the Pages tab by CTR and study the pages with the highest CTR. What do they answer that others do not?</li>
+        <li>Use Compare mode against the previous period to see which pages earn AI clicks consistently and which ones spike and fade.</li>
+        <li>Open the Insights card and note query groups that are trending up. They are content ideas.</li>
+        <li>Check impression share for the topics that matter most to revenue. A low share on a core topic is your priority list.</li>
+      </ol>
+      <p>If impressions climb while clicks stay low, the problem is usually the page, not the tracking. Our guide to <a href="/blog/search-console-impressions-no-clicks/">Search Console impressions with no clicks</a> covers the fixes, and <a href="/blog/zero-click-searches/">zero-click searches</a> explains why some answers never send a visit.</p>
+
+      <h3>Pull the same data through the API</h3>
+      <p>Since <a href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms" target="_blank" rel="noopener">December 9, 2026</a>, the Search Analytics API accepts an optional <code>scope</code> parameter. Setting it to <code>generativeAi</code> returns clicks, impressions and CTR from AI features, with history back to May 18, 2026. Position and query breakdowns are not included. A request for your top pages looks like this:</p>
+      <pre><code>{
+  "startDate": "2026-11-01",
+  "endDate": "2026-11-30",
+  "type": "web",
+  "scope": "generativeAi",
+  "dimensions": ["page"],
+  "rowLimit": 1000
+}</code></pre>
+      <p>This is how you get AI clicks into a spreadsheet, BigQuery table or dashboard without exporting by hand every month. If a property has no AI impressions in the date range, the response simply has no rows.</p>
+
+      <h2 id="ga4-channel">Step 2: Check the AI Assistant Channel in GA4</h2>
+
+      <p>On <a href="https://support.google.com/analytics/answer/9164320" target="_blank" rel="noopener">May 13, 2026</a>, Google added an AI Assistant channel to GA4's Default Channel Group. You do not have to configure anything. When the referrer matches a recognized AI assistant, GA4 sets three values automatically:</p>
+      <ul>
+        <li><strong>Medium:</strong> ai-assistant</li>
+        <li><strong>Default channel group:</strong> AI Assistant</li>
+        <li><strong>Campaign:</strong> (ai-assistant)</li>
+      </ul>
+      <p>GA4's channel definitions describe the channel as traffic "from sources like ChatGPT, Gemini, Deepseek, Copilot, or Grok." Google does not publish the full list of recognized referrers, which is one reason to build your own channel in Step 3.</p>
+
+      <h3>See AI sessions next to your other channels</h3>
+      <ol>
+        <li>Go to <strong>Reports &gt; Acquisition &gt; Traffic acquisition</strong>.</li>
+        <li>Keep the primary dimension as <strong>Session default channel group</strong> and find the AI Assistant row.</li>
+        <li>Switch the primary dimension to <strong>Session source / medium</strong> to see which assistants sent the visits, for example chatgpt.com / ai-assistant.</li>
+        <li>Compare engagement rate, key events and revenue with Organic Search. That comparison, not the raw session count, tells you whether the channel matters.</li>
+      </ol>
+
+      <h3>Find the pages AI assistants send people to</h3>
+      <p>Ann Smarty's walkthrough in <a href="https://www.practicalecommerce.com/new-ga4-channel-tracks-ai-traffic" target="_blank" rel="noopener">Practical Ecommerce</a> uses the Pages and screens report: open <strong>Reports &gt; Engagement &gt; Pages and screens</strong>, add a filter where <strong>Session default channel group</strong> exactly matches <strong>AI Assistant</strong>, then add a comparison against Organic Search. In her tests, the top AI pages and the top organic pages did not overlap. That matches what we see: assistants tend to send people to comparison pages, pricing pages and deep guides, not to the homepage.</p>
+      <p>For a cleaner list, use <strong>Landing page</strong> rather than <strong>Page location</strong>. Landing page drops the query string, so tagged and untagged visits to the same URL are counted together.</p>
+
+      <h2 id="custom-channel">Step 3: Build a Custom AI Channel You Control</h2>
+
+      <p>The default channel is a good start, but you cannot see or edit its source list. A custom channel group lets you decide exactly which referrers count as AI, add new assistants the week they appear and keep the definition stable across reports. Google documents this exact use case in its help page on <a href="https://support.google.com/analytics/answer/13051316" target="_blank" rel="noopener">custom channel groups</a>.</p>
+
+      <h3>Create the channel group</h3>
+      <ol>
+        <li>In GA4, go to <strong>Admin &gt; Data display &gt; Channel groups</strong>.</li>
+        <li>Choose <strong>Create new channel group</strong>. Starting from a copy of the default group keeps all your other channels intact.</li>
+        <li>Add a new channel named <strong>AI assistants</strong>.</li>
+        <li>Add a condition group: <strong>Medium</strong> exactly matches <code>ai-assistant</code>, <strong>OR</strong> <strong>Source</strong> matches regex (below).</li>
+        <li>Drag the AI assistants channel <strong>above Referral</strong>. Channels are evaluated in order, and Google's help page tells you to place it above Referrals so AI visits are not swallowed by that bucket.</li>
+        <li>Save, then open <strong>Traffic acquisition</strong> and pick your new group as the primary dimension.</li>
+      </ol>
+
+      <h4>A starting regex</h4>
+      <p>Google's help page gives a deliberately broad example regex. We prefer a tighter list you can read at a glance and audit:</p>
+      <pre><code>.*(chatgpt\.com|openai\.com|perplexity|gemini\.google\.com|claude\.ai|copilot\.microsoft\.com|deepseek|grok|meta\.ai|mistral\.ai).*</code></pre>
+      <p>Before you save, open Traffic acquisition with <strong>Session source</strong> as the dimension, search for each assistant and copy the exact hostnames you see in your own data. Referrer names change, and a source that is not in your regex will quietly fall back into Referral. Review the list every quarter.</p>
+
+      <h4>Limits worth knowing</h4>
+      <ul>
+        <li>Standard GA4 properties can have <strong>2</strong> custom channel groups in addition to the default; GA4 360 properties can have 5. Each group can hold up to 50 channels.</li>
+        <li>Custom channel groups apply to your reports <strong>retroactively</strong>, so you see history as soon as you save.</li>
+        <li>You can make the custom group your property's primary channel group in the same Admin screen, but that only changes data from that point forward.</li>
+      </ul>
+
+      <figure class="post-figure">
+        <picture><source srcset="/assets/images/blog/track-ai-search-traffic-channel.webp" type="image/webp"><img src="/assets/images/blog/track-ai-search-traffic-channel.jpg" alt="Diagram of a GA4 custom channel group setup in four steps: open Admin, Data display, Channel groups; add an AI assistants channel; set the rule medium exactly matches ai-assistant or source matches the AI regex; and move the channel above Referral so GA4 evaluates it first" width="1600" height="900" loading="lazy" decoding="async"></picture>
+        <figcaption>The order of channels matters: GA4 assigns each session to the first channel whose rules it matches.</figcaption>
+      </figure>
+
+      <h2 id="tags">Step 4: Handle UTM Tags and the UK googsrc Parameter</h2>
+
+      <h3>ChatGPT's utm_source tag</h3>
+      <p>ChatGPT adds <code>utm_source=chatgpt.com</code> to links it cites from web search, as Leadfeeder documents in its <a href="https://www.leadfeeder.com/blog/marketing-analytics/utm-source-chatgpt/" target="_blank" rel="noopener">November 2026 guide to the tag</a>, citing OpenAI's publisher help page. It sets only the source, with no medium or campaign. In Leadfeeder's own property, those visits were recorded as chatgpt.com / ai-assistant and landed in the AI Assistant channel. Three practical points follow:</p>
+      <ul>
+        <li><strong>Do not strip the tag</strong> with redirects or scripts. Removing it can push those visits into Direct.</li>
+        <li><strong>Keep a self-referencing canonical tag</strong> on every page so search engines index the clean URL, not the tagged copy.</li>
+        <li><strong>Expect undercounting.</strong> Leadfeeder notes that links in answers that did not use web search, and links a user explicitly asks for, often arrive without the tag. It also reported that ChatGPT links briefly stopped carrying the tag in October 2026.</li>
+      </ul>
+
+      <h3>The googsrc=ai-uk parameter</h3>
+      <p>Google adds one parameter of its own, but only in one country. Its <a href="https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic" target="_blank" rel="noopener">documentation</a> says that when users in the United Kingdom click an organic link in AI Overviews, AI Mode or AI features in Discover, the landing URL gets <code>googsrc=ai-uk</code>. It is not added to Google Ads links and does not affect crawling or ranking.</p>
+      <p>If you have UK visitors, create a GA4 exploration filtered on <strong>Page location</strong> containing <code>googsrc=ai-uk</code>, or register a custom dimension from the URL parameter. Check that your redirects keep the query string, otherwise the parameter disappears before GA4 sees it. For US traffic there is no equivalent yet, so Search Console remains the source of truth for Google's AI features.</p>
+
+      <h2 id="explorations">Step 5: Build Explorations and a Dashboard</h2>
+
+      <h3>A free-form exploration for AI sessions</h3>
+      <p>Standard reports answer "how much." An exploration answers "what happened next." Build one free-form exploration and reuse it every month:</p>
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>A reusable GA4 exploration for AI traffic</caption>
+          <thead><tr><th scope="col">Setting</th><th scope="col">What to add</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Segment</th><td>Sessions where your custom channel group equals AI assistants</td></tr>
+            <tr><th scope="row">Rows</th><td>Landing page, then Session source</td></tr>
+            <tr><th scope="row">Columns</th><td>Device category</td></tr>
+            <tr><th scope="row">Values</th><td>Sessions, Engaged sessions, Engagement rate, Key events, Total revenue (or lead value)</td></tr>
+            <tr><th scope="row">Comparison</th><td>Duplicate the tab with an Organic Search segment</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Mark your form submissions, booked calls or purchases as key events first. Without them, AI traffic stays a curiosity instead of a channel you can value. Our guide to <a href="/blog/how-to-calculate-marketing-roi/">calculating marketing ROI</a> shows how to attach a dollar value to leads.</p>
+
+      <h3>A one-page AI traffic dashboard</h3>
+      <p>Put both systems on one page so nobody has to reconcile them in a meeting. A simple Looker Studio (or spreadsheet) layout we use:</p>
+      <ol>
+        <li><strong>Top row:</strong> AI feature clicks and impressions from Search Console (via the API scope above), AI assistant sessions from GA4 and key events from those sessions, each with month-over-month change.</li>
+        <li><strong>Middle:</strong> a line chart of AI assistant sessions by source and a line chart of Search Console AI clicks over the same dates.</li>
+        <li><strong>Bottom left:</strong> top landing pages from AI assistants with engagement rate and key events.</li>
+        <li><strong>Bottom right:</strong> top pages by Search Console AI clicks and CTR, so you can see which pages win in both places.</li>
+        <li><strong>Footer note:</strong> one line on what the numbers exclude (Direct, apps without referrers, unlinked mentions).</li>
+      </ol>
+      <p>GA4 data connects to Looker Studio directly. For the Search Console AI numbers, load the API output into a sheet or BigQuery table on a schedule and connect that, since the API is where Google exposed the <code>generativeAi</code> scope.</p>
+
+      <h2 id="bing">Step 6: Add Bing Webmaster Tools for Copilot Citations</h2>
+      <p>Microsoft covers a gap Google leaves open: citations without clicks. Its <a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" target="_blank" rel="noopener">AI Performance report</a>, announced February 10, 2026, shows how often your content is cited in Microsoft Copilot, AI summaries in Bing and select partner integrations. It reports total citations, average cited pages per day, a sample of grounding queries and page-level citation counts. Add one line for it to your dashboard: citations tell you whether you are being used as a source even when nobody clicks.</p>
+
+      <h2 id="mismatch">Why Your AI Traffic Numbers Will Never Match</h2>
+      <p>Search Console clicks and GA4 sessions will not line up, and that is normal. Google's <a href="https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic" target="_blank" rel="noopener">traffic identification guide</a> lists the main reasons:</p>
+      <ul>
+        <li><strong>Blank referrers:</strong> private browsing, anti-fingerprinting settings, some new-tab behavior and moving from a native app to a browser can all remove the referrer.</li>
+        <li><strong>Blocked tags:</strong> consent choices, ad blockers and privacy extensions stop the analytics tag from firing at all.</li>
+        <li><strong>Redirects:</strong> JavaScript or meta refresh redirects can replace the referrer, and redirects that drop the query string remove tags such as <code>googsrc</code>.</li>
+        <li><strong>Different counting:</strong> Search Console records a click; GA4 records a session only after the page loads and the tag runs.</li>
+      </ul>
+      <p>Assistant apps add their own gap. Leadfeeder reports that Gemini app visits on iPhone arrive without a referrer and show up as Direct. People also read an answer, then type your brand into Google a day later. That visit is counted as organic or direct, never as AI. To catch it, watch branded queries in Search Console alongside AI sessions; a rising branded trend while AI citations grow is a strong hint that the assistants are working for you.</p>
+
+      <h2 id="monthly-report">What Should You Report on AI Search Traffic Each Month?</h2>
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>A monthly AI traffic scorecard</caption>
+          <thead><tr><th scope="col">Metric</th><th scope="col">Where it comes from</th><th scope="col">Why it matters</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">AI feature clicks and CTR</th><td>Search Console generative AI report</td><td>Your share of the traffic Google's AI answers send out</td></tr>
+            <tr><th scope="row">AI query group impression share</th><td>Search Console Insights</td><td>How often you are linked on the topics you care about</td></tr>
+            <tr><th scope="row">AI assistant sessions by source</th><td>GA4 custom AI channel</td><td>Which assistants actually send visitors</td></tr>
+            <tr><th scope="row">Key events and revenue from AI sessions</th><td>GA4 exploration</td><td>Whether the traffic converts, compared with organic</td></tr>
+            <tr><th scope="row">Top AI landing pages</th><td>GA4 and Search Console</td><td>Which pages to protect, update and expand</td></tr>
+            <tr><th scope="row">Copilot and Bing citations</th><td>Bing Webmaster Tools</td><td>Source usage that does not send clicks</td></tr>
+            <tr><th scope="row">Branded search trend</th><td>Search Console branded queries</td><td>A proxy for AI influence that analytics cannot attribute</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Traffic is only half the picture. Prompts where you are mentioned but not linked never reach either system, which is why we pair this scorecard with a prompt panel from one of the <a href="/blog/llm-monitoring-tools/">LLM monitoring tools</a>. Our <a href="/services/ai-visibility-tracking/">AI visibility tracking service</a> runs both and reports them together each month. For a full SEO reporting template, see our guide to <a href="/blog/seo-report/">building an SEO report</a>.</p>
+
+      <h2 id="mistakes">Common Mistakes When Tracking AI Search Traffic</h2>
+      <ul>
+        <li><strong>Looking for AI Overviews in GA4.</strong> They are inside Organic Search. Use Search Console.</li>
+        <li><strong>Leaving the custom channel below Referral.</strong> GA4 assigns the first match, so AI visits get labeled Referral.</li>
+        <li><strong>Copying a regex without checking your own sources.</strong> Hostnames vary; confirm them in Traffic acquisition first.</li>
+        <li><strong>Stripping UTM parameters</strong> in redirects or with "clean URL" scripts, which moves tagged AI visits into Direct.</li>
+        <li><strong>Reporting sessions without outcomes.</strong> A small, high-converting AI channel can matter more than a large one that bounces.</li>
+        <li><strong>Blocking the search crawlers</strong> that feed these clicks. If OAI-SearchBot or PerplexityBot cannot read your pages, there is little to track. Our <a href="/blog/robots-txt/">robots.txt guide</a> shows the lines to check.</li>
+      </ul>
+
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Google's AI Overviews and AI Mode clicks are counted as organic search in GA4; measure them in Search Console's generative AI performance report.</li>
+        <li>Search Console has reported AI clicks and CTR since December 1, 2026, and the API exposes the same data with <code>scope: generativeAi</code>.</li>
+        <li>GA4's AI Assistant channel (since May 13, 2026) catches chatbot referrals; a custom channel above Referral lets you control and audit the source list.</li>
+        <li>ChatGPT's <code>utm_source=chatgpt.com</code> tag helps, but it is not on every link; never strip it.</li>
+        <li><code>googsrc=ai-uk</code> identifies Google AI clicks for UK users only.</li>
+        <li>Report clicks, landing pages, key events and branded search together, and accept that some AI influence will always show up as Direct.</li>
+      </ul>
+
+      <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+      <h3 id="faq-1">Can I see AI Overviews traffic in Google Analytics 4?</h3>
+      <p>Not separately. GA4 records clicks from AI Overviews and AI Mode as Organic Search because they arrive with the same google.com referrer as regular results, and the AI Assistant channel explicitly excludes them. Use the generative AI performance report in Search Console to count those clicks. UK traffic is the exception: Google adds googsrc=ai-uk to the landing URL.</p>
+      <h3 id="faq-2">How do I track ChatGPT traffic in GA4?</h3>
+      <p>Open Reports, Acquisition, Traffic acquisition and look at the AI Assistant channel, then switch to Session source / medium to find chatgpt.com. ChatGPT also adds utm_source=chatgpt.com to cited links from web search. For a stable definition, create a custom channel group with an AI assistants channel placed above Referral.</p>
+      <h3 id="faq-3">Does Search Console show which queries trigger my AI Overviews?</h3>
+      <p>Not individual queries. Google says AI queries are too often unique to expose while meeting its privacy standards. Instead, the Search Console Insights report is adding a generative AI card with query groups and impression share ranges, rolling out gradually from December 2026.</p>
+      <h3 id="faq-4">Why is my AI traffic in GA4 lower than Search Console AI clicks?</h3>
+      <p>They count different things. Search Console counts clicks from Google's AI features, which GA4 files under Organic Search. GA4 also loses visits when consent banners, ad blockers or privacy settings stop the tag, and when redirects drop referrers or parameters. Compare trends over time rather than expecting the numbers to match.</p>
+      <h3 id="faq-5">Is Gemini traffic included in the Search Console AI report?</h3>
+      <p>No. Search Console's help page says the report covers AI Overviews and AI Mode on Google Search and does not include data from the Gemini app or other non-Search Google products. Gemini app visits with a referrer appear in GA4, usually as gemini.google.com in the AI Assistant channel.</p>
+      <h3 id="faq-6">What is a good regex for an AI traffic channel in GA4?</h3>
+      <p>A readable starting point is .*(chatgpt\.com|openai\.com|perplexity|gemini\.google\.com|claude\.ai|copilot\.microsoft\.com|deepseek|grok|meta\.ai|mistral\.ai).* applied to Source, combined with Medium exactly matching ai-assistant. Confirm the hostnames in your own Traffic acquisition report before saving, and review the list every quarter.</p>
+
+      <h2 id="methodology">Methodology and Sources</h2>
+      <aside class="post-note">
+        <p><strong>How we built this guide:</strong> on December 23, 2026 we read Google's Search Central blog posts from June 3, December 1 and December 9, 2026, the Search Console Help page for the generative AI performance report, Google's AI optimization guide and its guide to identifying Google Search traffic, GA4's default channel group, custom channel group and What's New help pages, Microsoft's announcement of AI Performance in Bing Webmaster Tools, Leadfeeder's November 30, 2026 guide to utm_source=chatgpt.com and Ann Smarty's GA4 walkthrough in Practical Ecommerce. OpenAI's publisher FAQ redirected to another page when we checked, so we cite Leadfeeder's reading of it. The regex, exploration layout and dashboard are our own working method, not Google recommendations. Interface labels can change; check Google's help pages if a menu has moved.</p>
+      </aside>
+
+      <h2 id="where-to-start">Where to Start</h2>
+      <p>Today: open Search Console's generative AI performance report and GA4's Traffic acquisition report, and write down last month's AI clicks and AI assistant sessions. This week: create the custom AI channel above Referral and mark your lead form as a key event. Next month: compare the two numbers, the landing pages and the leads. If you would rather have it set up and reported for you, see our <a href="/services/ai-visibility-tracking/">AI visibility tracking service</a>, or start with how Google's AI features choose sources in our <a href="/blog/google-ai-mode-seo-checklist/">Google AI Mode SEO checklist</a>.</p>
+
+      <!-- silo:start -->
+      <aside class="silo-nav" aria-labelledby="silo-nav-title">
+        <p class="silo-eyebrow">Part of our AI Search &amp; GEO guides</p>
+        <h2 id="silo-nav-title">More on <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></h2>
+        <ul class="silo-list">
+          <li><a href="/blog/xml-sitemap/">XML Sitemap Guide: What It Is, How to Create One and How to Fix Common Errors</a></li>
+          <li><a href="/blog/how-to-do-keyword-research/">How to Do Keyword Research in 2026: A 9-Step Process for Google and AI Search</a></li>
+          <li><a href="/blog/llm-visibility/">LLM Visibility: What It Is, How Tools Measure It and How to Improve It</a></li>
+          <li><a href="/blog/search-console-impressions-no-clicks/">Search Console Impressions but No Clicks? How to Diagnose and Fix Low CTR</a></li>
+          <li><a href="/blog/how-to-seo-a-website/">How to SEO a Website: A Step-by-Step Guide for Google and AI Search</a></li>
+          <li><a href="/blog/llm-search-optimization-platforms/">LLM Search Optimization Platforms: What They Measure, Where They Fall Short and How to Choose One</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/ai-search-visibility/">AI Search Visibility</a> · <a href="/services/ai-seo/">AI SEO &amp; Content</a> · <a href="/blog/category/ai-search-geo/" class="silo-all">All AI Search &amp; GEO guides →</a></p>
+      </aside>
+      <!-- silo:end -->
+
+      <section class="lead-box" aria-labelledby="lead-title-post">
+        <span class="lead-eyebrow">Free AI traffic check</span>
+        <h2 id="lead-title-post" class="lead-title">See how much traffic AI search really sends you</h2>
+        <p class="lead-text">Send your website and I will review your Search Console and GA4 setup, show you where AI Overviews, AI Mode and assistant clicks are landing, and reply personally with the fixes that make the numbers trustworthy.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="blog-track-ai-search-traffic">
+          <input type="hidden" name="_subject" value="New blog lead: Track AI search traffic">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/blog/track-ai-search-traffic/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-post" class="form-label">Name</label>
+              <input type="text" id="lead-name-post" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-post" class="form-label">Work email</label>
+              <input type="email" id="lead-email-post" class="form-control" name="email" placeholder="you@company.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-post" class="form-label">Website</label>
+              <input type="text" id="lead-website-post" class="form-control" name="website" placeholder="yourcompany.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-post" class="form-label">What do you want to measure? <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-post" class="form-control" name="message" rows="3" placeholder="e.g. We see chatgpt.com in GA4 but cannot tie it to leads"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Check</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Ftrack-ai-search-traffic%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Ftrack-ai-search-traffic%2F&amp;text=How%20to%20Track%20AI%20Search%20Traffic%20in%20Search%20Console%20and%20GA4" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Ftrack-ai-search-traffic%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=How%20to%20Track%20AI%20Search%20Traffic%20in%20Search%20Console%20and%20GA4&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Ftrack-ai-search-traffic%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/track-ai-search-traffic/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">Written by</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. The work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More articles</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-profiles">
+        <span class="footer-profiles-label">Find us on</span>
+        <ul class="profile-badges"><li><a href="https://www.linkedin.com/company/llms-marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on LinkedIn (opens in a new tab)"><span class="profile-badge-icon" style="background:#0a66c2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></span>LinkedIn</a></li><li><a href="https://x.com/llmsmarketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on X (opens in a new tab)"><span class="profile-badge-icon" style="background:#000000"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></span>X</a></li><li><a href="https://clutch.co/profile/llms-marketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Clutch (opens in a new tab)"><span class="profile-badge-icon" style="background:#17313b"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.6 16.2A7 7 0 1 1 17.6 7.8" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#ff3d2e"/></svg></span>Clutch</a></li><li><a href="https://www.trustpilot.com/review/llmsmarketing.com" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Trustpilot (opens in a new tab)"><span class="profile-badge-icon" style="background:#00b67a"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 1.8 2.75 7.05 7.55.42-5.86 4.78 1.94 7.31L12 17.25l-6.38 4.11 1.94-7.31L1.7 9.27l7.55-.42L12 1.8Z"/></svg></span>Trustpilot</a></li><li><a href="https://www.instagram.com/llms_marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Instagram (opens in a new tab)"><span class="profile-badge-icon" style="background:#d62976"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.1" cy="6.9" r="1.35"/></svg></span>Instagram</a></li></ul>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
