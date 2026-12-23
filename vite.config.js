@@ -239,6 +239,7 @@ export default defineConfig({
         blogPost169: resolve(__dirname, 'blog/ai-color-grading-brand-videos/index.html'),
         blogPost170: resolve(__dirname, 'blog/top-marketing-agencies-in-chicago/index.html'),
         blogPost171: resolve(__dirname, 'blog/best-seo-companies-in-dubai/index.html'),
+        blogPost172: resolve(__dirname, 'blog/optimize-brand-for-llms/index.html'),
         blogPost48: resolve(__dirname, 'blog/facebook-ads-cost/index.html'),
         blogPost49: resolve(__dirname, 'blog/google-business-profile-suspended/index.html'),
         blogPost50: resolve(__dirname, 'blog/reddit-marketing/index.html'),
