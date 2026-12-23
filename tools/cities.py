@@ -160,6 +160,23 @@ def sync():
             s = s.replace('  <section class="section-contrast final-cta">', block + '\n\n  <section class="section-contrast final-cta">', 1)
         write(p, s)
 
+    # compact list of every city page on the /industries/ hub
+    p = "industries/index.html"
+    s = read(p)
+    chips = "\n".join(f'          <li><a href="{url_of(c)}">{esc(c["city"])}, {c["state"]}</a></li>'
+                       for c in sorted(CITIES, key=lambda c: (REGIONS.index(c["region"]), c["city"])))
+    block = f'''<!-- city-links:start -->
+      <div class="city-chips reveal-fade-up">
+        <h3>Local SEO by city</h3>
+        <ul>
+{chips}
+        </ul>
+      </div>
+      <!-- city-links:end -->'''
+    s, n = re.subn(r"<!-- city-links:start -->.*?<!-- city-links:end -->", block, s, flags=re.S)
+    assert n == 1, "industries city-links markers missing"
+    write(p, s)
+
     # sitemaps, llms.txt, vite inputs
     pages = [HUB] + [url_of(c) for c in CITIES if not c.get("url")]
     for sm in ("sitemap.xml", "public/sitemap.xml"):

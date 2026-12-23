@@ -189,6 +189,7 @@ SILOS = [
             "Each guide uses real search data and official guidelines. For hands-on help in a specific industry, see the <a href=\"/industries/\">industries we work with</a>.",
         ],
         "posts": [
+            "best-seo-companies-in-dubai",
             "synup-alternatives",
             "dental-marketing-funnel",
             "ga4-for-dental-practices",
@@ -437,7 +438,7 @@ def build_hub(silo, infos, template):
   <meta property="og:description" content="{esc(silo['desc'])}">
   <meta property="og:image" content="{infos[0]['image']}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261219a">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261223a">
   <script type="application/ld+json">
 {schema}
   </script>
