@@ -5358,3 +5358,19 @@ footer.footer { background-image: radial-gradient(120% 80% at 100% 0%, rgba(36, 
 .btn-primary { box-shadow: 0 1px 0 rgba(255,255,255,0.08) inset, 0 6px 18px rgba(12, 19, 34, 0.14); }
 .btn-primary:hover { box-shadow: none; }
 .hero-title em, .hero h1 em, h1 em { background: linear-gradient(100deg, #1B40B0 0%, #2453D6 55%, #4A6FE3 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* Dataset lead magnet gate (2026-12-24) */
+.dataset-gate { margin: 32px 0; padding: 28px; border: 1px solid var(--accent-border); border-radius: 16px; background: linear-gradient(180deg, var(--accent-soft), var(--surface)); box-shadow: 0 10px 30px rgba(12, 19, 34, 0.06); }
+.dataset-gate-eyebrow { margin: 0 0 6px; font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+.dataset-gate-title { margin: 0 0 8px; font-size: 1.35rem; }
+.dataset-gate-fields { display: grid; grid-template-columns: 1fr 1.3fr auto; gap: 10px; margin-top: 14px; }
+.dataset-gate-fields .form-control { min-height: 48px; }
+.dataset-gate-fields .btn { min-height: 48px; white-space: nowrap; }
+.dataset-gate-consent { display: flex; gap: 8px; align-items: flex-start; margin-top: 12px; font-size: .9rem; color: var(--text-secondary); }
+.dataset-gate-consent input { margin-top: 4px; width: 18px; height: 18px; flex: none; }
+.dataset-gate-note { margin: 8px 0 0; font-size: .82rem; color: var(--text-muted); }
+.dataset-downloads { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 14px; }
+.dataset-downloads li { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.dataset-downloads span { font-size: .9rem; color: var(--text-secondary); }
+@media (max-width: 720px) { .dataset-gate { padding: 22px 18px; } .dataset-gate-fields { grid-template-columns: 1fr; } .dataset-downloads .btn { white-space: normal; text-align: left; } }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

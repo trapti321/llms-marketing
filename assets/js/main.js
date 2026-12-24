@@ -151,6 +151,9 @@ function initLeadTracking() {
       : 'contact';
     form.addEventListener('submit', (event) => {
       if (event.defaultPrevented) return; // page-level validation already stopped it
+      // Dataset gates post normally: FormSubmit only sends its autoresponse
+      // (the download link email) for classic, captcha-checked submissions.
+      if (form.dataset.classic === 'true') { track(formName); return; }
       event.preventDefault();
       submitLeadForm(form, () => track(formName));
     });

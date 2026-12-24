@@ -312,7 +312,8 @@ export default defineConfig({
         newsLlmTimeline2026: resolve(__dirname, 'llm-news/llm-release-timeline-2026/index.html'),
         reportCrawlerAccess2026: resolve(__dirname, 'report/llm-crawler-access-llms-txt-2026/index.html'),
         reportAiSearch2026: resolve(__dirname, 'report/state-of-ai-search-llm-marketing-2026/index.html'),
-        thankYou: resolve(__dirname, 'thank-you/index.html')
+        thankYou: resolve(__dirname, 'thank-you/index.html'),
+        thankYouData: resolve(__dirname, 'thank-you/data-c0fe452d7fae87bc/index.html')
       }
     }
   }

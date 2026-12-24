@@ -68,7 +68,7 @@ for path, s in pages.items():
     elif c.group(1) != SITE + path:
         add(f"canonical mismatch: {c.group(1)}")
     robots = re.search(r'<meta name="robots" content="([^"]*)"', head)
-    if robots and "noindex" in robots.group(1) and path not in ("/thank-you/",):
+    if robots and "noindex" in robots.group(1) and not path.startswith("/thank-you/"):
         add(f"noindex: {robots.group(1)}")
     for prop in ("og:title", "og:description", "og:image", "og:url"):
         if f'property="{prop}"' not in head:
@@ -136,9 +136,9 @@ for sm in ("sitemap.xml", "public/sitemap.xml"):
     paths = {l[len(SITE):] for l in locs}
     for p in paths - set(pages):
         issues["(site)"].append(f"{sm}: URL with no page {p}")
-    for p in set(pages) - paths - redirects - {"/thank-you/"}:
+    for p in {p for p in set(pages) - paths - redirects if not p.startswith("/thank-you/")}:
         issues["(site)"].append(f"{sm}: page missing from sitemap {p}")
-    for p in paths & (redirects | {"/thank-you/"}):
+    for p in {p for p in paths if p in redirects or p.startswith("/thank-you/")}:
         issues["(site)"].append(f"{sm}: non-indexable page in sitemap {p}")
 if open("sitemap.xml").read() != open("public/sitemap.xml").read():
     issues["(site)"].append("sitemap.xml and public/sitemap.xml differ")
@@ -158,7 +158,7 @@ for path in pages:
 
 # orphans
 for path in pages:
-    if path in ("/", "/thank-you/") or path in redirects:
+    if path == "/" or path.startswith("/thank-you/") or path in redirects:
         continue
     if not (inbound[path] - {path}):
         issues["(site)"].append(f"orphan page (no internal links in): {path}")
