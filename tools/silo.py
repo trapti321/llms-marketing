@@ -123,6 +123,7 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "auto-clicker-for-chromebook",
             "top-digital-marketing-agencies-nyc",
             "top-digital-marketing-agencies-uk",
             "top-digital-marketing-agencies-canada",
@@ -439,7 +440,7 @@ def build_hub(silo, infos, template):
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#171717">
+  <meta name="theme-color" content="#0C1322">
   <link rel="canonical" href="{SITE}{url}">
   <meta name="description" content="{esc(silo['desc'])}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">

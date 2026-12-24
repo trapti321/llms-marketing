@@ -5,6 +5,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost181: resolve(__dirname, 'blog/auto-clicker-for-chromebook/index.html'),
         blogPost180: resolve(__dirname, 'blog/top-digital-marketing-agencies-nyc/index.html'),
         blogPost179: resolve(__dirname, 'blog/top-digital-marketing-agencies-uk/index.html'),
         blogPost178: resolve(__dirname, 'blog/top-digital-marketing-agencies-canada/index.html'),
