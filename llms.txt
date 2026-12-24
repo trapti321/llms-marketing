@@ -18,7 +18,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [BigCommerce SEO Services and Audits](https://llmsmarketing.com/services/bigcommerce-seo/): BigCommerce SEO services for US stores: audits, URL settings, filters, canonicals, product schema, redirects, speed and AI shopping visibility. Get a review.
 - [SEO Website Design Services](https://llmsmarketing.com/services/website-design/): SEO website design for US businesses: keyword-mapped architecture, fast Core Web Vitals, WCAG 2.2 accessibility, schema and redirect-safe redesigns.
 - [Shopify Plus Agency Services](https://llmsmarketing.com/services/shopify-plus-agency/): Shopify Plus agency for US DTC and CPG brands: SEO-safe migration from Magento, SFCC, BigCommerce or WooCommerce, plus Markets, B2B and AI search growth.
-- [Generative Engine Optimization Services](https://llmsmarketing.com/services/generative-engine-optimization/): Generative engine optimization services: prompt-set research, citation-gap analysis, entity work and content restructuring so AI engines can cite your brand.
+- [Generative Engine Optimization Services](https://llmsmarketing.com/services/generative-engine-optimization/): GEO agency for US brands: prompt research, citation-gap analysis, entity and content work so ChatGPT, Perplexity and Google AI Mode cite you. Book a free call.
 - [AI Voice Agent Services](https://llmsmarketing.com/services/ai-voice-agents/): AI voice agents for business that answer calls 24/7, book appointments, qualify callers and hand off to your team, set up with US call compliance built in.
 - [Website Migration SEO Services](https://llmsmarketing.com/services/website-migration-seo/): Website migration SEO services for domain changes, replatforms, HTTPS moves and redesigns: redirect maps, staging QA, launch checks and 90-day monitoring.
 - [LinkedIn Ads Management](https://llmsmarketing.com/services/linkedin-ads/): LinkedIn ads management for B2B teams: ICP and account lists, Lead Gen Forms synced to your CRM, ABM layering and reporting on pipeline, not cost per lead.
@@ -180,7 +180,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [How to Reduce LLM Hallucinations: 8 Techniques Ranked by Effort and Impact](https://llmsmarketing.com/llm-news/how-to-reduce-llm-hallucinations/)
 - [India's AI Developer Base Is Huge: What Google Said in 2024 and What the Data Shows Now](https://llmsmarketing.com/llm-news/india-ai-developer-base/)
 - [IndiaAI Foundation Model Startups: The Second Cohort Rush and What Happened Next](https://llmsmarketing.com/llm-news/indiaai-foundation-model-startups-second-cohort/)
-- [Best LLM SEO Agencies for 2027: 11 Firms Compared, With B2B Picks](https://llmsmarketing.com/blog/best-llm-seo-agencies/)
+- [Best LLM SEO Companies and Agencies for 2027: 11 Firms Compared, With B2B Picks](https://llmsmarketing.com/blog/best-llm-seo-agencies/)
 - [LLM SEO and GEO for Startups: A Stage-by-Stage Playbook](https://llmsmarketing.com/blog/llm-seo-for-startups/)
 - [Why Did My Google Rankings Drop? A 30-Minute Triage Guide to Find the Cause](https://llmsmarketing.com/blog/why-did-my-google-rankings-drop/)
 - [How to Know if SEO Is Working: A Self-Check for Business Owners](https://llmsmarketing.com/blog/how-to-know-if-seo-is-working/)
@@ -194,7 +194,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [Meet the Team Page Examples: 6 Real Team Pages and What Each Gets Right](https://llmsmarketing.com/blog/meet-the-team-page-examples/)
 - [Healthcare Content Marketing: A Practical System for Practices, Clinics and Health Systems](https://llmsmarketing.com/blog/healthcare-content-marketing/)
 - [Google Ad Grants: The Complete Guide to Eligibility, Account Rules and Staying Compliant](https://llmsmarketing.com/blog/google-ad-grants/)
-- [Free Backlink Checker: 7 Free Ways to Check Backlinks, With Each Tool's Real Limits](https://llmsmarketing.com/blog/free-backlink-checker/)
+- [Free Backlink Checker: 8 Free Ways to Check Backlinks, With Each Tool's Real Limits](https://llmsmarketing.com/blog/free-backlink-checker/)
 - [LLM Visibility: What It Is, How Tools Measure It and How to Improve It](https://llmsmarketing.com/blog/llm-visibility/)
 - [LLM Market Share in 2026: Who Leads by Users, Traffic, Enterprise Spend and Referrals](https://llmsmarketing.com/blog/llm-market-share/)
 - [LLM SEO: How to Get Your Pages Found and Cited by ChatGPT, Google AI Mode and Perplexity](https://llmsmarketing.com/blog/llm-seo/)
