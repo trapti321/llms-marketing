@@ -5,6 +5,10 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost180: resolve(__dirname, 'blog/top-digital-marketing-agencies-nyc/index.html'),
+        blogPost179: resolve(__dirname, 'blog/top-digital-marketing-agencies-uk/index.html'),
+        blogPost178: resolve(__dirname, 'blog/top-digital-marketing-agencies-canada/index.html'),
+        blogPost177: resolve(__dirname, 'blog/top-digital-marketing-agencies-australia/index.html'),
         blogPost176: resolve(__dirname, 'blog/google-ai-mode-seo-checklist/index.html'),
         blogPost175: resolve(__dirname, 'blog/gemini-seo/index.html'),
         blogPost174: resolve(__dirname, 'blog/perplexity-seo/index.html'),
