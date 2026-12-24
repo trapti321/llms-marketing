@@ -505,7 +505,7 @@
 
       <h3 id="data-collection">3.2 Data collection</h3>
 
-      <p>On December 11, 2026, from a U.S. connection, we requested <code>https://&lt;domain&gt;/robots.txt</code> for each domain, falling back to the <code>www.</code> host if the first request failed. Each request used a 12-second timeout and a generic research user agent, in a single pass. For every site with a valid robots.txt, we then requested <code>/llms.txt</code> from the same host.</p>
+      <p>On December 11, 2026, from a single connection, we requested <code>https://&lt;domain&gt;/robots.txt</code> for each domain, falling back to the <code>www.</code> host if the first request failed. Each request used a 12-second timeout and a generic research user agent, in a single pass. For every site with a valid robots.txt, we then requested <code>/llms.txt</code> from the same host.</p>
 
       <h3 id="parsing-and-definitions">3.3 Parsing and definitions</h3>
 
@@ -739,7 +739,7 @@ Allow: /</code></pre>
 
       <h2 id="conclusion">8. Conclusion</h2>
 
-      <p>The world's most popular websites have not walled themselves off from AI. More than two thirds block none of the AI agents we tested, and the sites that do block are far more likely to target training crawlers than the agents that power AI search. Nearly half of GPTBot blockers still allow OAI-SearchBot, a clear sign that large publishers now separate "train on my content" from "find and cite my content." For marketers, the lesson is to make that distinction deliberately: check robots.txt and the CDN together, avoid wildcard rules that block search agents by accident, and treat llms.txt as an optional extra rather than a substitute for crawlable, citable pages.</p>
+      <p>The world's most popular websites have not walled themselves off from AI. More than two thirds block none of the AI agents we tested, and the sites that do block are far more likely to target training crawlers than the agents that power AI search. Nearly half of GPTBot blockers still allow OAI-SearchBot, a clear sign that large publishers now separate "train on my content" from "find and cite my content." For marketers, the lesson is to make that distinction deliberately: check robots.txt and the CDN together, avoid wildcard rules that block search agents by accident, and treat llms.txt as an optional extra rather than a substitute for crawlable, citable pages. Our follow-up, <a href="/report/llm-readability-top-websites-2027/">Report No. 04 on LLM readability</a>, measures what AI crawlers find once they are allowed in.</p>
 
       <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 

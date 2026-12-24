@@ -267,7 +267,7 @@
   </url>
   <url>
     <loc>https://llmsmarketing.com/report/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1484,5 +1484,10 @@
     <loc>https://llmsmarketing.com/blog/top-digital-marketing-agencies-nyc/</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://llmsmarketing.com/report/llm-readability-top-websites-2027/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.9</priority>
   </url>
 </urlset>

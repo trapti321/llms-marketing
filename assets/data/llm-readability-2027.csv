@@ -1,0 +1,1001 @@
+rank,domain,rank_band,robots_txt_check,fetch_status,http_status,final_url,html_bytes,raw_words,near_empty_raw,has_title,has_meta_description,h1_count,html_lang,has_canonical,has_open_graph,jsonld_blocks,jsonld_types,has_organization_schema,has_website_schema,sameas_count,has_microdata,meta_robots,x_robots_tag,noindex,noai_directive,rendered,rendered_words,js_only_word_share,rendered_has_title,rendered_has_meta_description,rendered_h1_count,rendered_jsonld_blocks,raw_consent_words,rendered_consent_words,render_comparison_valid,llms_txt_valid_dec11,collected_utc
+1,google.com,1-100,allowed,ok,200,https://www.google.com/,92517,44,True,True,False,0,en-IN,False,False,0,,False,False,0,True,,,False,False,True,44,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:16:57Z
+2,cloudflare.com,1-100,allowed,ok,200,https://www.cloudflare.com/,1374958,1205,False,True,True,2,en,True,True,3,Organization|SearchAction|WebPage|WebSite,True,True,3,False,,,False,False,True,1626,0.2589,True,True,2,3,0,0,True,true,2026-12-24T12:16:59Z
+3,ezviz7.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:17:01Z
+4,amazonaws.com,1-100,allowed,ok,200,https://aws.amazon.com:443/,395128,4046,False,True,True,1,en-US,True,True,2,ItemList|ListItem,False,False,0,False,,,False,False,True,2043,0.0,True,True,1,3,0,3,True,false,2026-12-24T12:17:00Z
+5,facebook.com,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:16:58Z
+6,fbcdn.net,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:16:58Z
+7,gstatic.com,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:16:58Z
+8,googleapis.com,1-100,allowed,http_404,404,https://googleapis.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:16:57Z
+9,microsoft.com,1-100,allowed,ok,200,https://www.microsoft.com/en-in,178409,496,False,True,True,1,en-IN,True,True,0,,False,False,0,False,"index, follow",,False,False,True,545,0.0899,True,True,1,0,3,3,True,false,2026-12-24T12:16:57Z
+10,youtube.com,1-100,allowed,ok,200,https://www.youtube.com/,908877,19,True,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,148,0.8716,True,True,4,0,0,0,True,false,2026-12-24T12:16:59Z
+11,akamai.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:00Z
+12,apple.com,1-100,allowed,ok,200,https://www.apple.com/,253564,1092,False,True,True,1,en-US,True,True,3,ContactPoint|Organization|SearchAction|WebPage|WebSite,True,True,5,False,,,False,False,True,1672,0.3469,True,True,1,3,0,0,True,false,2026-12-24T12:16:59Z
+13,instagram.com,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:16:57Z
+14,hicloudcam.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:01Z
+15,akamaiedge.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:16:59Z
+16,linkedin.com,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:16:59Z
+17,azure.com,1-100,allowed,ok,200,https://azure.microsoft.com/en-us,484438,2336,False,True,True,1,en-US,True,True,1,WebPage,False,False,0,False,"index, follow",,False,False,True,2417,0.0335,True,True,1,1,3,3,True,,2026-12-24T12:17:00Z
+18,centinel-analytica.com,1-100,allowed,blocked_status,403,https://www.centinelanalytica.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:17:03Z
+19,twitter.com,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:17:01Z
+20,appsflyersdk.com,1-100,allowed,blocked_status,403,https://appsflyersdk.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:16:59Z
+21,akadns.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:12Z
+22,mail.ru,1-100,allowed,ok,200,https://account.mail.ru/login?autologin_exp=v22&autologin_project=home&errorCode=11300&errorText=invalid+user&page=https%3A%2F%2Fmail.ru%2F%3Fautologin%3D1798114631&state=0a1af2cd2b934b1f80f3b840d9916e0e,936,0,True,False,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,286,1.0,True,True,0,0,0,0,True,false,2026-12-24T12:17:13Z
+23,googletagmanager.com,1-100,allowed,http_404,404,https://googletagmanager.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:10Z
+24,googlevideo.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:29:04Z
+25,gwfb.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:13Z
+26,cloudfront.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:12Z
+27,domaincontrol.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:13Z
+28,amazon.com,1-100,allowed,ok,200,https://www.amazon.com/,607370,192,False,True,True,0,en-us,True,True,0,,False,False,0,False,,,False,False,True,913,0.7897,True,True,0,0,0,0,True,false,2026-12-24T12:17:13Z
+29,office.com,1-100,allowed,ok,200,https://m365.cloud.microsoft/,334683,3209,False,True,True,1,en-US,True,True,1,ImageObject|Organization|WebPage,True,False,0,False,,,False,False,True,3199,0.0,True,True,1,1,45,45,True,,2026-12-24T12:17:13Z
+30,triplinkintl.com,1-100,allowed,ok,200,https://www.triplinkintl.com/en/home/,306676,1556,False,True,True,1,en,True,False,0,,False,False,0,False,,,False,False,True,2518,0.382,True,True,1,0,0,37,True,false,2026-12-24T12:17:18Z
+31,sharepoint.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:30:11Z
+32,aaplimg.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:12Z
+33,github.com,1-100,allowed,ok,200,https://github.com/,532689,1176,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,1211,0.0289,True,True,1,0,0,0,True,true,2026-12-24T12:17:11Z
+34,dzen.ru,1-100,allowed,ok,200,https://sso.passport.yandex.ru/push?uuid=3a1ea2eb-c93b-4b79-b7b2-6570e0f5182c&retpath=https%3A%2F%2Fdzen.ru%2F%3Fis_autologin_ya%3Dtrue,2886,0,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,1390,1.0,True,True,0,0,0,0,True,true,2026-12-24T12:17:13Z
+35,live.com,1-100,allowed,ok,200,https://outlook.live.com/mail/,14211,0,True,True,False,0,,False,False,0,,False,False,0,False,noindex,,True,False,True,97,1.0,True,False,1,0,0,0,True,,2026-12-24T12:17:12Z
+36,trafficmanager.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:13Z
+37,gtld-servers.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:13Z
+38,cloud.microsoft,1-100,allowed,ok,200,https://m365.cloud.microsoft/,334683,3209,False,True,True,1,en-US,True,True,1,ImageObject|Organization|WebPage,True,False,0,False,,,False,False,True,3199,0.0,True,True,1,1,45,45,True,,2026-12-24T12:17:14Z
+39,wikipedia.org,1-100,allowed,ok,200,https://www.wikipedia.org/,122176,2034,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,1213,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:17:15Z
+40,netflix.com,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:17:17Z
+41,office.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:16Z
+42,fastly.net,1-100,allowed,ok,200,https://www.fastly.com/,227628,1793,False,True,True,1,en,True,True,2,ContactPoint|Corporation|Organization|PostalAddress,True,False,7,False,,,False,False,True,1771,0.0,True,True,1,2,0,303,True,true,2026-12-24T12:17:17Z
+43,apple-dns.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:16Z
+44,whatsapp.net,1-100,allowed,ok,200,https://www.whatsapp.com/,257852,396,False,True,True,1,en,True,True,0,,False,False,0,False,"index,follow,noodp",,False,False,True,588,0.3265,True,True,1,0,0,0,True,false,2026-12-24T12:17:16Z
+45,x.com,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:17:14Z
+46,bing.com,1-100,allowed,ok,200,https://www.bing.com:443/?toWww=1&redig=F482B3FA1948401D9AF9DF33C547CEBA,95685,30,True,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,743,0.9596,True,True,1,0,0,0,True,false,2026-12-24T12:17:15Z
+47,pv-cdn.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:16Z
+48,doubleclick.net,1-100,allowed,ok,200,https://marketingplatform.google.com/about/enterprise/,123246,1032,False,True,True,1,en,True,True,1,BreadcrumbList|ImageObject|ListItem|Organization|Webpage,True,False,7,False,,,False,False,True,1012,0.0,True,True,1,1,3,3,True,,2026-12-24T12:17:18Z
+49,googleusercontent.com,1-100,allowed,http_404,404,https://googleusercontent.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:17Z
+50,youtu.be,1-100,allowed,ok,200,https://www.youtube.com/?feature=youtu.be,908590,19,True,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,148,0.8716,True,True,4,0,0,0,True,false,2026-12-24T12:17:15Z
+51,h264.io,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:18Z
+52,windows.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:29:07Z
+53,googlesyndication.com,1-100,allowed,ok,200,https://www.google.com/,92570,44,True,True,False,0,en-IN,False,False,0,,False,False,0,True,,,False,False,True,44,0.0,True,False,0,0,0,0,False,,2026-12-24T12:17:15Z
+54,pinterest.com,1-100,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:17:18Z
+55,cloudflare.net,1-100,allowed,ok,200,https://cloudflare.net/home/default.aspx,69372,465,False,True,False,1,en-US,False,False,0,,False,False,0,False,,,False,False,True,543,0.1436,True,False,1,0,0,282,True,,2026-12-24T12:17:18Z
+56,zoom.us,1-100,allowed,ok,200,https://www.zoom.com/,345761,1919,False,True,True,1,en,True,True,2,ContactPoint|Corporation|ImageObject|Person|PostalAddress|SearchAction|WebPage|WebSite,True,True,9,False,"index,follow",,False,False,True,2398,0.1997,True,True,1,2,2,2,True,false,2026-12-24T12:17:20Z
+57,goo.gl,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:03Z
+58,icloud.com,1-100,allowed,ok,200,https://www.icloud.com/,31867,0,True,True,True,0,en-us,True,True,1,Organization,True,False,0,False,,,False,False,True,146,1.0,True,True,1,1,0,0,True,false,2026-12-24T12:17:17Z
+59,wa.me,1-100,allowed,ok,200,https://api.whatsapp.com/,178534,189,False,True,True,1,en,False,True,0,,False,False,0,False,noindex,,True,False,True,381,0.5039,True,True,1,0,0,0,True,false,2026-12-24T12:17:18Z
+60,adobe.com,1-100,allowed,ok,200,https://www.adobe.com/,49920,951,False,True,True,1,,True,True,1,Corporation|ImageObject|Organization|PostalAddress|WebSite,True,True,6,False,,,False,False,True,2201,0.5679,True,True,1,1,0,0,True,true,2026-12-24T12:17:17Z
+61,whatsapp.com,1-100,allowed,ok,200,https://www.whatsapp.com/,257854,396,False,True,True,1,en,True,True,0,,False,False,0,False,"index,follow,noodp",,False,False,True,588,0.3265,True,True,1,0,0,0,True,false,2026-12-24T12:17:17Z
+62,wordpress.org,1-100,allowed,ok,200,https://wordpress.org/,185833,520,False,True,True,1,en-US,True,True,2,EntryPoint|ImageObject|Organization|SearchAction|WebPage|WebSite,True,True,3,False,max-image-preview:large,,False,False,True,520,0.0,True,True,1,2,0,0,True,true,2026-12-24T12:17:20Z
+63,tiktok.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:04Z
+64,microsoftonline.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:21Z
+65,gvt1.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:21Z
+66,gandi.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:31:04Z
+67,googledomains.com,1-100,allowed,ok,200,https://domains.google/,5354,84,True,True,False,0,en,True,True,0,,False,False,0,False,"index, follow",,False,False,True,84,0.0,True,False,0,0,0,0,True,,2026-12-24T12:17:20Z
+68,windowsupdate.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:23Z
+69,skype.com,1-100,allowed,ok,200,https://teams.live.com/free?source=skype,61966,203,False,True,True,1,en-us,True,True,0,,False,False,0,False,,,False,False,True,203,0.0,True,True,1,0,2,2,True,,2026-12-24T12:17:22Z
+70,yahoo.com,1-100,allowed,ok,200,https://www.yahoo.com/,1016293,1744,False,True,True,0,en-US,True,True,1,ImageObject|NewsMediaOrganization|Organization|WebSite,True,True,8,False,,,False,False,True,2136,0.1835,True,True,0,1,0,0,True,false,2026-12-24T12:17:21Z
+71,myfritz.net,1-100,allowed,ok,200,https://www.myfritz.net/devices/,6885,0,True,True,True,0,en,False,False,0,,False,False,0,False,,,False,False,True,51,1.0,True,True,1,0,0,0,True,false,2026-12-24T12:17:22Z
+72,digicert.com,1-100,allowed,ok,200,https://www.digicert.com/,72699,825,False,True,True,1,,True,True,1,ContactPoint|Organization|SearchAction|WebSite,True,True,3,False,,,False,False,True,1484,0.4441,True,True,1,1,10,12,True,true,2026-12-24T12:17:20Z
+73,a2z.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:21Z
+74,tiktokcdn.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:04Z
+75,edgekey.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:23Z
+76,lsrelayaccess.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:49Z
+77,spotify.com,1-100,allowed,ok,200,https://open.spotify.com/,336813,275,False,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,1544,0.8219,True,True,0,0,0,0,True,false,2026-12-24T12:17:22Z
+78,opera.com,1-100,allowed,ok,200,https://www.opera.com/,190698,540,False,True,True,1,en,True,True,2,ContactPoint|Country|ImageObject|Offer|Organization|PostalAddress|SoftwareApplication,True,False,7,False,,,False,False,True,549,0.0164,True,True,1,2,0,0,True,true,2026-12-24T12:17:24Z
+79,amazonvideo.com,1-100,allowed,ok,200,https://www.primevideo.com/,1455659,665,False,True,True,0,en-us,True,True,1,ItemList|ListItem|Movie|TVSeries,False,False,0,False,,,False,False,True,712,0.066,True,True,0,1,0,0,True,false,2026-12-24T12:17:25Z
+80,b-cdn.net,1-100,allowed,ok,200,https://bunny.net,80506,1535,False,True,True,0,en,False,True,1,AggregateRating|Product,False,False,1,False,,,False,False,True,2887,0.4683,True,True,0,1,0,0,True,,2026-12-24T12:17:23Z
+81,roblox.com,1-100,allowed,ok,200,https://www.roblox.com/,67224,0,True,True,True,0,en,True,True,1,Organization,True,False,6,False,,,False,False,True,246,1.0,True,True,0,1,0,0,True,false,2026-12-24T12:17:24Z
+82,vimeo.com,1-100,allowed,ok,200,https://vimeo.com/watch-home?lohp=1,1299494,836,False,True,False,1,en,False,True,0,,False,False,0,True,"noindex, nofollow",,True,False,True,836,0.0,True,False,1,0,0,0,True,false,2026-12-24T12:17:23Z
+83,aws.dev,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:25Z
+84,dotaplabs.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:26Z
+85,baidu.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:31:04Z
+86,epicgames.com,1-100,allowed,blocked_challenge,403,https://store.epicgames.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:29Z
+87,qq.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:31:04Z
+88,ntp.org,1-100,allowed,ok,200,https://www.ntp.org/,9114,169,False,True,True,0,en,True,True,0,,False,False,0,False,"index, follow",,False,False,True,175,0.0343,True,True,0,0,0,0,True,false,2026-12-24T12:17:33Z
+89,3gppnetwork.org,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:26Z
+90,tiktokv.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:31:03Z
+91,cdninstagram.com,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:27Z
+92,nginx.org,1-100,allowed,ok,200,https://nginx.org/,7682,448,False,True,False,1,,False,False,0,,False,False,0,False,,,False,False,True,448,0.0,True,False,1,0,0,0,True,false,2026-12-24T12:17:27Z
+93,intuit.com,1-100,allowed,ok,200,https://www.intuit.com/,385389,1062,False,True,True,1,en,True,True,1,Brand|BreadcrumbList|ContactPoint|ImageObject|ListItem|Occupation|Organization|Person|Place|PostalAddress|SiteNavigationElement|Thing|WPFooter|WebPage|WebSite,True,True,10,False,,,False,False,True,1107,0.0407,True,True,1,1,5,194,True,true,2026-12-24T12:17:27Z
+94,mozilla.org,1-100,allowed,ok,200,https://www.mozilla.org/en-US/,114617,1482,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,1482,0.0,True,True,1,0,52,52,True,false,2026-12-24T12:17:29Z
+95,workers.dev,1-100,allowed,ok,200,https://www.cloudflare.com/products/workers/,798863,1304,False,True,True,2,en,True,True,3,Organization|SearchAction|WebPage|WebSite,True,True,3,False,,,False,False,True,1524,0.1444,True,True,2,3,0,0,True,,2026-12-24T12:17:30Z
+96,cdn77.org,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:31Z
+97,f5.com,1-100,allowed,ok,200,https://www.f5.com/,728132,1797,False,True,True,1,en-US,True,True,1,EntryPoint|Organization|SearchAction|WebSite,True,True,5,False,"index, max-image-preview:large index, max-image-preview:large",,False,False,True,1797,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:17:30Z
+98,blogspot.com,1-100,allowed,ok,200,https://www.blogger.com/about/?bpli=1,168646,493,False,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,390,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:17:32Z
+99,t.me,1-100,allowed,ok,200,https://telegram.org/,19979,310,False,True,False,0,,False,True,0,,False,False,0,False,,,False,False,True,310,0.0,True,False,0,0,0,0,True,,2026-12-24T12:17:34Z
+100,edgesuite.net,1-100,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:36Z
+101,wordpress.com,101-500,allowed,ok,200,https://wordpress.com/,878436,2629,False,True,True,1,en,True,True,1,BreadcrumbList|ImageObject|ListItem|Organization|Person|PostalAddress|QuantitativeValue|WebPage|WebSite,True,True,7,False,,,False,False,True,2616,0.0,True,True,1,1,161,161,True,,2026-12-24T12:17:33Z
+102,nginx.com,101-500,allowed,ok,200,https://www.f5.com/products/nginx,573791,1038,False,True,True,1,en-US,True,True,1,Brand|BreadcrumbList|ListItem|Organization|Product|WebPage,True,False,0,False,"index, max-image-preview:large index, max-image-preview:large",,False,False,True,1039,0.001,True,True,1,1,0,2,True,,2026-12-24T12:17:35Z
+103,yandex.ru,101-500,allowed,ok,200,https://sso.passport.yandex.ru/push?uuid=88e59bf0-0f47-4483-95a5-25a1fb728a62&retpath=https%3A%2F%2Fdzen.ru%2F%3Fyredirect%3Dtrue%26is_autologin_ya%3Dtrue,2901,0,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,678,1.0,True,True,0,0,0,0,True,false,2026-12-24T12:17:36Z
+104,supertms.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:36Z
+105,sentry.io,101-500,allowed,ok,200,https://sentry.io/welcome/,1244585,1888,False,True,True,1,en,True,True,2,Organization|PostalAddress|WebPage,True,False,9,False,"index, follow",,False,False,True,1888,0.0,True,True,1,2,0,0,True,true,2026-12-24T12:17:35Z
+106,msn.com,101-500,allowed,ok,200,https://www.msn.com/en-in,49746,0,True,True,False,0,en-in,False,False,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,0,0,0,False,false,2026-12-24T12:17:35Z
+107,astrumu.io,101-500,allowed,ok,200,https://astrumu.io/,985,22,True,True,True,1,en,False,False,0,,False,False,0,False,,,False,False,True,22,0.0,True,True,1,0,0,0,False,false,2026-12-24T12:17:36Z
+108,chatgpt.com,101-500,allowed,ok,200,https://chatgpt.com/,347885,264,False,True,True,1,en-US,True,True,1,WebSite,False,True,0,False,"index, follow",,False,False,True,264,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:17:36Z
+109,europa.eu,101-500,allowed,ok,200,https://european-union.europa.eu/select-language?destination=/node/1,18186,61,True,True,True,0,en,True,True,0,,False,False,0,False,noindex follow,,True,False,True,892,0.9316,True,True,1,1,0,31,True,false,2026-12-24T12:17:37Z
+110,2mdn.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:39Z
+111,virginm.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:40Z
+112,ui.com,101-500,allowed,ok,200,https://ui.com/,366000,300,False,True,True,6,en,True,True,3,Organization|WebPage|WebSite,True,True,5,False,,,False,False,True,737,0.5929,True,True,6,3,0,0,True,false,2026-12-24T12:17:37Z
+113,root-servers.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:39Z
+114,w2rt6byl5nf1opmc-a.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:40Z
+115,azurefd.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:40Z
+116,reddit.com,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:17:37Z
+117,gvt2.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:41Z
+118,bit.ly,101-500,allowed,ok,200,https://bitly.com/,343440,1684,False,True,True,1,en-US,True,True,1,BreadcrumbList|ImageObject|ListItem|Organization|QuantitativeValue|ReadAction|SoftwareApplication|WebPage|WebSite,True,True,6,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1990,0.1538,True,False,1,1,0,386,True,false,2026-12-24T12:17:39Z
+119,aliyuncs.com,101-500,allowed,http_404,404,https://aliyuncs.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:43Z
+120,amazon.dev,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:42Z
+121,fastly-edge.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:43Z
+122,t-online.de,101-500,allowed,ok,200,https://www.t-online.de/,1468822,2990,False,True,True,1,de,True,True,1,ImageObject|NewsMediaOrganization|SearchAction|WebPage|WebSite,True,True,7,False,"max-snippet:-1, max-image-preview:large, max-video-preview:-1",,False,False,True,3060,0.0229,True,True,1,1,0,0,True,false,2026-12-24T12:17:43Z
+123,webex.com,101-500,allowed,blocked_challenge,403,https://www.webex.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:44Z
+124,akam.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:44Z
+125,openai.com,101-500,allowed,ok,200,https://openai.com/,456107,639,False,True,True,0,en-US,True,True,0,,False,False,0,False,"index, follow index, follow",,False,False,True,850,0.2482,True,True,0,0,0,32,True,false,2026-12-24T12:17:43Z
+126,samsung.com,101-500,allowed,ok,200,https://www.samsung.com/in/,494441,2104,False,True,True,1,en-IN,True,True,3,Brand|Corporation|ImageObject|Organization|OwnershipInfo|WebPage|WebSite,True,True,16,False,,,False,False,True,2294,0.0828,True,True,1,3,32,32,True,true,2026-12-24T12:17:46Z
+127,yandex.net,101-500,allowed,ok,200,https://ya.ru/?nr=1&redirect_ts=1798114665.00000,435897,48,True,True,True,2,ru,True,True,0,,False,False,0,False,,,False,False,True,70,0.3143,True,True,2,0,0,0,True,,2026-12-24T12:17:46Z
+128,github.io,101-500,allowed,ok,200,https://pages.github.com/,14446,681,False,True,True,3,en,True,True,1,WebSite,False,True,0,False,,,False,False,True,506,0.0,True,True,1,0,0,0,True,,2026-12-24T12:17:44Z
+129,nih.gov,101-500,allowed,blocked_status,403,https://www.nih.gov/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:46Z
+130,spo-msedge.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:48Z
+131,adobe.io,101-500,allowed,ok,200,https://developer.adobe.com/,18103,247,False,True,True,6,,True,True,0,,False,False,0,False,,,False,False,True,488,0.4939,True,True,6,0,0,0,True,false,2026-12-24T12:17:51Z
+132,dropbox.com,101-500,allowed,ok,200,https://www.dropbox.com/,643238,941,False,True,True,1,en,True,True,3,AggregateRating|BreadcrumbList|ContactPoint|Language|ListItem|Offer|Organization|PostalAddress|SoftwareApplication,True,False,3,False,all,,False,False,True,0,0.0,True,True,0,0,0,0,False,true,2026-12-24T12:17:48Z
+133,android.com,101-500,allowed,ok,200,https://www.android.com/,500822,1273,False,True,True,1,en,True,True,1,ImageObject|Organization|WebPage,True,False,0,False,,,False,False,True,1234,0.0,True,True,1,1,3,3,True,false,2026-12-24T12:17:47Z
+134,registrar-servers.com,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:17:46Z
+135,lencr.org,101-500,allowed,ok,200,https://letsencrypt.org/docs/lencr.org/,28841,580,False,True,True,5,en-US,False,True,0,,False,False,0,True,,,False,False,True,580,0.0,True,True,5,0,0,0,True,,2026-12-24T12:17:49Z
+136,office365.com,101-500,allowed,blocked_status,403,https://office365.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:50Z
+137,nflxso.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:51Z
+138,ytimg.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:50Z
+139,outlook.com,101-500,allowed,ok,200,https://outlook.live.com/mail/,14213,0,True,True,False,0,,False,False,0,,False,False,0,False,noindex,,True,False,True,97,1.0,True,False,1,0,0,0,True,,2026-12-24T12:17:53Z
+140,dns-parking.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:52Z
+141,apache.org,101-500,allowed,ok,200,https://apache.org/,48838,573,False,True,False,1,en,False,False,0,,False,False,0,False,,,False,False,True,603,0.0498,True,False,1,0,0,0,True,false,2026-12-24T12:17:51Z
+142,duckdns.org,101-500,allowed,ok,200,https://www.duckdns.org/,8410,37,True,True,True,1,,False,False,0,,False,False,0,False,,,False,False,True,37,0.0,True,True,1,0,0,0,False,,2026-12-24T12:17:53Z
+143,windows.com,101-500,allowed,ok,200,https://www.microsoft.com/en-in/windows/,124191,854,False,True,True,1,en-in,True,True,1,SearchAction|WebSite,False,True,0,True,,,False,False,True,899,0.0501,True,True,1,1,3,3,True,,2026-12-24T12:17:53Z
+144,static.microsoft,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:53Z
+145,cloudflare-dns.com,101-500,allowed,ok,200,https://one.one.one.one/dns/,229418,1100,False,True,True,9,en-US,True,True,0,,False,False,0,False,,,False,False,True,1103,0.0027,True,True,9,0,0,0,True,,2026-12-24T12:17:56Z
+146,nic.ru,101-500,allowed,ok,200,https://nic.ru/,13602,0,True,False,False,0,,False,False,0,,False,False,0,False,"noindex, noarchive",,True,False,True,643,1.0,True,True,1,0,0,0,True,,2026-12-24T12:17:55Z
+147,archive.org,101-500,allowed,ok,200,https://archive.org/,2394,0,True,True,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,1,0,0,False,false,2026-12-24T12:17:54Z
+148,tm-azurefd.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:55Z
+149,shopify.com,101-500,allowed,ok,200,https://www.shopify.com/,696526,1072,False,True,True,1,en,True,True,0,,False,False,0,True,,,False,False,True,1072,0.0,True,True,1,0,0,0,True,true,2026-12-24T12:17:54Z
+150,akamaized.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:56Z
+151,azurewebsites.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:56Z
+152,forms.gle,101-500,allowed,http_400,400,https://forms.gle/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:54Z
+153,trbcdn.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:29:06Z
+154,okcdn.ru,101-500,allowed,blocked_status,403,https://st.okcdn.ru/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:57Z
+155,mybluehost.me,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:29:04Z
+156,cnn.com,101-500,allowed,ok,200,https://www.cnn.com/,5000000,3286,False,True,True,0,en,True,True,1,NewsMediaOrganization|SearchAction|WebPage|WebSite,True,True,6,False,max-image-preview:large,,False,False,True,2461,0.0,True,True,0,1,0,2,True,false,2026-12-24T12:17:58Z
+157,crashlytics.com,101-500,allowed,ok,200,https://firebase.google.com/products/crashlytics/,516837,910,False,True,True,1,en,True,True,1,Article,False,False,0,False,,,False,False,True,900,0.0,True,True,1,1,2,2,True,,2026-12-24T12:17:57Z
+158,jomodns.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:17:59Z
+159,tumblr.com,101-500,allowed,ok,200,https://www.tumblr.com/,120599,46,True,True,True,0,en-US,True,True,0,,False,False,0,False,,,False,False,True,1923,0.9761,True,True,2,0,0,0,True,true,2026-12-24T12:17:59Z
+160,nytimes.com,101-500,allowed,blocked_challenge,403,https://www.nytimes.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:17:58Z
+161,tbcache.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:05Z
+162,ubuntu.com,101-500,allowed,ok,200,https://ubuntu.com/,196396,2181,False,True,True,1,en,True,True,1,ImageObject|Organization,True,False,10,False,,,False,False,True,2549,0.1444,True,True,1,1,4,72,True,true,2026-12-24T12:17:59Z
+163,vk.com,101-500,allowed,ok,200,https://m.vk.com/,168256,27,True,True,False,1,en,True,False,0,,False,False,0,False,,,False,False,True,36,0.25,True,True,0,0,0,0,False,false,2026-12-24T12:18:00Z
+164,discord.gg,101-500,allowed,ok,200,https://discord.com,164176,728,False,True,True,1,en,True,True,3,BreadcrumbList|ContactPoint|ImageObject|ListItem|Organization|SearchAction|WebPage|WebPageElement|WebSite,True,True,5,False,,,False,False,True,727,0.0,True,True,1,3,0,0,True,false,2026-12-24T12:17:59Z
+165,meraki.com,101-500,allowed,ok,200,https://www.cisco.com/site/us/en/about/corporate-strategy-office/acquisitions/meraki/index.html,80917,273,False,True,True,1,en-US,True,True,0,,False,False,0,True,,,False,False,True,3407,0.9199,True,True,1,0,0,0,True,,2026-12-24T12:18:04Z
+166,telegram.org,101-500,allowed,ok,200,https://telegram.org/,19980,310,False,True,False,0,,False,True,0,,False,False,0,False,,,False,False,True,310,0.0,True,False,0,0,0,0,True,,2026-12-24T12:18:00Z
+167,creativecommons.org,101-500,allowed,ok,200,https://creativecommons.org/,51030,794,False,True,False,1,en-US,True,True,1,BreadcrumbList|EntryPoint|ListItem|ReadAction|SearchAction|WebPage|WebSite,False,True,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,794,0.0,True,False,1,1,0,0,True,false,2026-12-24T12:18:02Z
+168,forter.com,101-500,allowed,ok,200,https://www.forter.com/,305433,1460,False,True,True,1,en-US,True,True,3,AggregateRating|Answer|BreadcrumbList|BusinessAudience|ContactPoint|EducationalOccupationalCredential|EntryPoint|FAQPage|ImageObject|ItemList|ListItem|Offer|OfferCatalog|Organization|Person|Place|PostalAddress|Product|QuantitativeValue|Question|Rating|ReadAction|RegisterAction|Review|Service|SoftwareApplication|SpeakableSpecification|WebPage|WebSite,True,True,11,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1933,0.2447,True,True,1,3,0,0,True,,2026-12-24T12:18:04Z
+169,ipify.org,101-500,allowed,ok,200,https://www.ipify.org/,34323,1678,False,True,True,1,en,False,False,0,,False,False,0,False,,,False,False,True,1675,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:18:03Z
+170,gravatar.com,101-500,allowed,ok,200,https://gravatar.com/,88238,647,False,True,True,1,en,True,False,0,,False,False,0,False,,,False,False,True,647,0.0,True,True,1,0,0,0,True,true,2026-12-24T12:18:02Z
+171,pages.dev,101-500,allowed,ok,200,https://www.cloudflare.com/products/pages/,642724,915,False,True,True,1,en,True,True,3,Organization|SearchAction|WebPage|WebSite,True,True,3,False,,,False,False,True,1127,0.1881,True,True,1,3,0,0,True,,2026-12-24T12:18:04Z
+172,archive.ph,101-500,allowed,ok,200,https://archive.ph/,14260,217,False,True,True,0,,True,True,1,SearchAction|WebSite,False,True,0,False,"index,nocache,noarchive",,False,False,True,217,0.0,True,True,0,1,0,0,True,,2026-12-24T12:18:05Z
+173,samsungcloud.com,101-500,allowed,ok,200,https://www.samsungcloud.com/en/login,53897,0,True,True,True,0,en,True,True,0,,False,False,0,False,"index, follow index, follow",,False,False,True,61,1.0,True,True,1,0,0,0,True,false,2026-12-24T12:18:05Z
+174,w3.org,101-500,allowed,ok,200,https://www.w3.org/,50447,828,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,837,0.0108,True,True,1,0,0,0,True,false,2026-12-24T12:18:03Z
+175,paypal.com,101-500,allowed,blocked_status,403,https://www.paypal.com/in/home,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:18:03Z
+176,reg.ru,101-500,allowed,ok,200,https://reg.ru/,13602,0,True,False,False,0,,False,False,0,,False,False,0,False,"noindex, noarchive",,True,False,True,677,1.0,True,True,1,15,0,0,True,,2026-12-24T12:18:06Z
+177,amazon-adsystem.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:05Z
+178,firefox-portal-detection.com,101-500,allowed,not_html,200,https://firefox-portal-detection.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:05Z
+179,discord.com,101-500,allowed,ok,200,https://discord.com/,164192,728,False,True,True,1,en,True,True,3,BreadcrumbList|ContactPoint|ImageObject|ListItem|Organization|SearchAction|WebPage|WebPageElement|WebSite,True,True,5,False,,,False,False,True,728,0.0,True,True,1,3,0,0,True,false,2026-12-24T12:18:04Z
+180,dnsowl.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:08Z
+181,flickr.com,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:06Z
+182,snapchat.com,101-500,allowed,ok,200,https://www.snapchat.com:443/,193564,444,False,True,True,1,en-US,True,True,0,,False,False,0,False,,,False,False,True,432,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:18:06Z
+183,hcaptcha.com,101-500,allowed,ok,200,https://www.hcaptcha.com/,194845,2948,False,True,True,1,en,False,True,4,Answer|FAQPage|Organization|Question|SoftwareApplication|WebPage|WebSite,True,True,3,False,,,False,False,True,2912,0.0,True,True,1,4,42,42,True,true,2026-12-24T12:18:05Z
+184,macromedia.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:30:00Z
+185,ksyuncdn.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:08Z
+186,pki.goog,101-500,allowed,ok,200,https://pki.goog/,13218,295,False,True,True,1,en,True,False,0,,False,False,0,False,,,False,False,True,295,0.0,True,True,1,0,0,24,True,false,2026-12-24T12:18:07Z
+187,mts.ru,101-500,allowed,ok,200,https://moskva.mts.ru/personal,1107109,1139,False,True,True,0,ru,False,False,1,SearchAction|WebSite,False,True,0,False,,,False,False,True,0,0.0,True,True,0,1,0,0,False,false,2026-12-24T12:18:44Z
+188,doi.org,101-500,allowed,ok,200,https://www.doi.org/,24214,549,False,True,False,0,en-us,False,False,0,,False,False,0,False,,,False,False,True,555,0.0108,True,False,0,0,0,0,True,,2026-12-24T12:18:09Z
+189,example.com,101-500,allowed,ok,200,https://example.com/,577,25,True,True,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,140,0.8214,True,False,0,0,0,0,True,,2026-12-24T12:18:11Z
+190,google-analytics.com,101-500,allowed,ok,200,https://marketingplatform.google.com/about/analytics/,116718,489,False,True,True,1,en,True,True,1,BreadcrumbList|ImageObject|ListItem|Organization|Webpage,True,False,7,False,,,False,False,True,694,0.2954,True,True,1,1,0,3,True,,2026-12-24T12:18:09Z
+191,telekom.net,101-500,allowed,ok,200,https://www.telekom.com/en,223613,908,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,1488,0.3898,True,True,1,0,0,0,True,,2026-12-24T12:18:13Z
+192,quickconnect.to,101-500,allowed,ok,200,https://quickconnect.to/,67074,263,False,True,True,0,,False,False,0,,False,False,0,False,,,False,False,True,251,0.0,True,True,0,0,31,29,True,,2026-12-24T12:18:12Z
+193,skyhigh.cloud,101-500,allowed,blocked_challenge,403,https://www.skyhighsecurity.com,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:11Z
+194,ax-msedge.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:13Z
+195,manulife-sinochem.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:30:07Z
+196,youtube-nocookie.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:29:08Z
+197,archive.is,101-500,allowed,ok,200,https://archive.is/,14235,217,False,True,True,0,,True,True,1,SearchAction|WebSite,False,True,0,False,"index,nocache,noarchive",,False,False,True,217,0.0,True,True,0,1,0,0,True,,2026-12-24T12:18:16Z
+198,theguardian.com,101-500,allowed,ok,200,https://www.theguardian.com/international,1538429,3399,False,True,True,0,en,True,False,0,,False,False,0,False,max-image-preview:large,bingbot: noarchive,False,False,True,3377,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:18:17Z
+199,omtrdc.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:17Z
+200,soundcloud.com,101-500,allowed,ok,200,https://soundcloud.com/,83743,43,True,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,2704,0.9841,True,True,1,0,0,2,True,false,2026-12-24T12:18:15Z
+201,nflximg.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:30:09Z
+202,playstation.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:19Z
+203,awswaf.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:21Z
+204,kaspersky.com,101-500,allowed,ok,200,https://www.kaspersky.co.in/,478688,1432,False,True,True,1,en,True,False,1,ImageObject|Organization|Person|WebPage|WebSite,True,True,5,False,,,False,False,True,1563,0.0838,True,True,1,1,0,0,True,true,2026-12-24T12:18:23Z
+205,ebay.com,101-500,allowed,blocked_status,403,https://www.ebay.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:23Z
+206,medium.com,101-500,allowed,blocked_challenge,200,https://medium.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:20Z
+207,scorecardresearch.com,101-500,allowed,ok,200,https://www.scorecardresearch.com/Home.aspx,19721,302,False,True,True,1,en,False,False,0,,False,False,0,False,"index,follow",,False,False,True,302,0.0,True,True,1,0,0,0,True,,2026-12-24T12:18:26Z
+208,wikimedia.org,101-500,allowed,ok,200,https://www.wikimedia.org/,49239,195,False,True,True,0,en,False,False,0,,False,False,0,False,"index, follow",,False,False,True,195,0.0,True,True,0,0,0,0,True,,2026-12-24T12:18:22Z
+209,unity3d.com,101-500,allowed,ok,200,https://unity.com/,580587,1111,False,True,True,1,en,True,True,1,ContactPoint|Organization|PostalAddress,True,False,9,False,"index, follow",,False,False,True,1708,0.3495,True,True,1,1,0,0,True,true,2026-12-24T12:18:25Z
+210,msedge.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:30:11Z
+211,app-measurement.com,101-500,allowed,http_404,404,https://app-measurement.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:23Z
+212,roku.com,101-500,allowed,ok,200,https://www.roku.com/,470257,1138,False,True,True,0,en-US,True,True,1,ContactPoint|Organization|PostalAddress,True,False,6,False,,,False,False,True,1129,0.0,True,True,0,1,0,48,True,true,2026-12-24T12:18:24Z
+213,ttdns2.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:26Z
+214,vk.ru,101-500,allowed,ok,200,https://m.vk.ru/,168255,27,True,True,False,1,en,True,False,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,0,0,0,False,false,2026-12-24T12:18:27Z
+215,iiko.it,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:27Z
+216,azureedge.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:27Z
+217,bbc.com,101-500,allowed,ok,200,https://www.bbc.com/,663600,2619,False,True,True,0,en-GB,True,True,1,NewsMediaOrganization|WebPage,True,False,4,False,"noodp, noydir, max-image-preview:large",bingbot: noarchive,False,False,True,2619,0.0,True,True,0,1,0,0,True,false,2026-12-24T12:18:27Z
+218,crcdn.pro,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:29Z
+219,publicnode.com,101-500,allowed,ok,200,https://publicnode.com/,207948,895,False,True,True,1,en,True,True,2,Organization|WebSite,True,True,0,False,,,False,False,True,895,0.0,True,True,1,2,0,0,True,true,2026-12-24T12:18:29Z
+220,comcast.net,101-500,allowed,blocked_challenge,403,https://www.xfinity.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:30Z
+221,godaddy.com,101-500,allowed,blocked_challenge,403,https://www.godaddy.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:27Z
+222,avcdn.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:31Z
+223,app-analytics-services.com,101-500,allowed,http_404,404,https://app-analytics-services.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:29Z
+224,sciencedirect.com,101-500,allowed,blocked_status,403,https://www.sciencedirect.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:29Z
+225,netcraze.io,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:30Z
+226,googletagservices.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:31Z
+227,withgoogle.com,101-500,allowed,ok,200,https://www.google.com/,92429,44,True,True,False,0,en-IN,False,False,0,,False,False,0,True,,,False,False,True,44,0.0,True,False,0,0,0,0,False,,2026-12-24T12:18:30Z
+228,oracle.com,101-500,allowed,blocked_status,403,https://www.oracle.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:32Z
+229,criteo.com,101-500,allowed,blocked_status,403,https://criteo.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:30Z
+230,forbes.com,101-500,allowed,blocked_challenge,403,https://forbes.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:30Z
+231,nist.gov,101-500,allowed,ok,200,https://www.nist.gov/,67914,702,False,True,True,0,en,True,True,1,Article|ImageObject,False,False,0,False,,,False,False,True,705,0.0043,True,True,0,1,0,0,True,false,2026-12-24T12:18:35Z
+232,stripe.com,101-500,allowed,ok,200,https://stripe.com/in,462429,2044,False,True,True,2,en-IN,True,True,1,ContactPoint|Organization|Person|Place|PostalAddress|WebSite,True,True,12,False,,,False,False,True,2332,0.1235,True,True,2,1,25,46,True,true,2026-12-24T12:18:31Z
+233,weather.com,101-500,allowed,ok,200,https://weather.com/en-IN/in/delhi/new-delhi/locality/teen-murti-marg-area/today?Goto=Redirected,351836,137,False,True,True,1,en-IN,True,True,3,GeoCoordinates|ImageObject|Organization|Place|PostalAddress|WebPage,True,False,6,False,max-image-preview:large,,False,False,True,445,0.6921,True,True,1,3,0,0,True,true,2026-12-24T12:18:32Z
+234,mit.edu,101-500,allowed,ok,200,https://web.mit.edu/,48153,401,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,444,0.0968,True,True,1,0,0,0,True,false,2026-12-24T12:18:32Z
+235,wsdvs.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:34Z
+236,namecheap.com,101-500,allowed,blocked_challenge,403,https://www.namecheap.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:35Z
+237,hichina.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:34Z
+238,cisco.com,101-500,allowed,ok,200,https://www.cisco.com/,193038,749,False,True,True,1,en-US,True,True,1,Corporation|SearchAction|WebSite,True,True,0,True,,,False,False,True,4076,0.8162,True,True,1,1,0,0,True,true,2026-12-24T12:18:35Z
+239,twitch.tv,101-500,allowed,ok,200,https://www.twitch.tv/,226522,0,True,True,True,0,,True,True,1,Organization,True,False,4,False,index,,False,False,True,198,1.0,True,True,0,1,0,0,True,false,2026-12-24T12:18:37Z
+240,xiaomi.com,101-500,allowed,blocked_challenge,403,https://www.mi.com,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:39Z
+241,spov-msedge.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:36Z
+242,adtrafficquality.google,101-500,allowed,blocked_status,429,https://www.google.com/sorry/index?continue=https://support.google.com/google-ads/answer/11182074&q=EhAkBQIBaD5wN7mksyqpEa3EGJmbtNkGIjBb2l_ZOgA4oAlHAFvq19HsURSMwJ1eVl7kWFycjIblY_ie8eT_6Cw6MUSpmOnLT3gyAnJSWgFDYPn-z7TgioSwWw,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:33Z
+243,cdngslb.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:30:12Z
+244,amplitude.com,101-500,allowed,ok,200,https://amplitude.com/,376530,1051,False,True,True,1,en-US,True,True,2,ContactPoint|EntryPoint|ImageObject|Offer|Organization|PostalAddress|ReadAction|Service|SoftwareApplication|VideoObject|WebPage,True,False,6,False,"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",,False,False,True,1081,0.0278,True,True,2,5,2,36,True,,2026-12-24T12:18:36Z
+245,mtgglobals.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:37Z
+246,shopifysvc.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:38Z
+247,xcal.tv,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:39Z
+248,bbc.co.uk,101-500,allowed,ok,200,https://www.bbc.co.uk/,713991,2013,False,True,True,1,en-GB,True,True,1,CollectionPage|ImageObject|ItemList|NewsMediaOrganization,True,False,0,False,max-image-preview:large,bingbot: noarchive,False,False,True,2619,0.2314,True,True,0,1,0,0,True,false,2026-12-24T12:18:37Z
+249,akamaihd.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:39Z
+250,researchgate.net,101-500,allowed,blocked_challenge,403,https://www.researchgate.net/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:38Z
+251,applovin.com,101-500,allowed,ok,200,https://applovin.com/en,439362,472,False,True,True,0,en,True,True,2,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|SearchAction|SoftwareApplication|WebPage|WebSite,True,True,3,False,"index, follow",,False,False,True,752,0.3723,True,True,0,1,0,0,True,,2026-12-24T12:18:39Z
+252,googleblog.com,101-500,allowed,ok,200,https://blog.google/,498789,2624,False,True,True,6,en-us,True,True,1,WebSite,False,True,0,False,,,False,False,True,3260,0.1951,True,True,6,1,0,0,True,,2026-12-24T12:18:46Z
+253,demdex.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:40Z
+254,sourceforge.net,101-500,allowed,ok,200,https://sourceforge.net/,119846,1711,False,True,True,1,en,True,False,3,Organization|PostalAddress|SearchAction|WebSite,True,True,3,False,,,False,False,True,1705,0.0,True,True,1,3,0,0,True,true,2026-12-24T12:18:39Z
+255,shifen.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:03Z
+256,ttvnw.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:42Z
+257,bytefcdn-oversea.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:43Z
+258,canva.com,101-500,allowed,blocked_challenge,200,https://www.canva.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:41Z
+259,t.co,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:40Z
+260,aliyuncsslbintl.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:43Z
+261,msftconnecttest.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:44Z
+262,dnsmadeeasy.com,101-500,allowed,blocked_challenge,200,https://dnsmadeeasy.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:42Z
+263,rbxcdn.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:43Z
+264,yandexcloud.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:45Z
+265,brave.com,101-500,allowed,ok,200,https://brave.com/,143566,1910,False,True,True,1,en,True,True,2,BreadcrumbList|ImageObject|ListItem|Organization|SearchAction|SoftwareApplication|WebPage|WebSite,True,True,8,False,,,False,False,True,1830,0.0,True,True,1,2,0,0,True,false,2026-12-24T12:18:43Z
+266,sfx.ms,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:45Z
+267,who.int,101-500,allowed,ok,200,https://www.who.int/,243815,970,False,True,True,1,en,True,True,3,Organization|SearchAction|WebPage|WebSite,True,True,0,False,,,False,False,True,1219,0.2043,True,True,1,3,0,0,True,false,2026-12-24T12:18:44Z
+268,onelink.me,101-500,allowed,ok,200,https://www.appsflyer.com/products/deep-linking/,441316,1550,False,True,True,1,en-US,True,True,2,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|Person|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,0,True,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1724,0.1009,True,True,1,2,0,375,True,,2026-12-24T12:18:46Z
+269,cpanel.net,101-500,allowed,ok,200,https://www.cpanel.net/,221455,664,False,True,True,1,en-US,True,True,1,AggregateOffer|Brand|BreadcrumbList|ContactPoint|ImageObject|ListItem|OpeningHoursSpecification|Organization|Product|ReadAction|WebPage|WebSite,True,True,3,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1151,0.4231,True,True,1,1,0,0,True,false,2026-12-24T12:18:49Z
+270,alibabadns.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:47Z
+271,r2zb9by05ne1mdf3-a.com,101-500,allowed,not_html,200,https://r2zb9by05ne1mdf3-a.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:18:46Z
+272,pushy.io,101-500,allowed,ok,200,https://pushy.me/,48365,760,False,True,True,3,en,False,True,0,,False,False,0,False,,,False,False,True,769,0.0117,True,True,3,0,0,0,True,,2026-12-24T12:18:49Z
+273,imdb.com,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:45Z
+274,hubspot.com,101-500,allowed,ok,200,https://www.hubspot.com/,690037,2289,False,True,True,1,en,True,True,1,AggregateRating|Brand|ImageObject|Organization|PostalAddress|Product|PropertyValue|WebPage|WebSite,True,True,7,False,,,False,False,True,2395,0.0443,True,True,1,1,0,80,True,true,2026-12-24T12:18:47Z
+275,telecid.ru,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:30:11Z
+276,linktr.ee,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:18:47Z
+277,cdn-apple.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:50Z
+278,alidns.com,101-500,allowed,ok,200,https://alidns.com/,31890,157,False,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,1363,0.8848,True,True,1,0,0,0,True,,2026-12-24T12:18:50Z
+279,wixsite.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:50Z
+280,ailawandorder.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:30:12Z
+281,mobile.de,101-500,allowed,blocked_challenge,403,https://www.mobile.de/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:49Z
+282,datadoghq.com,101-500,allowed,ok,200,https://www.datadoghq.com/,282107,1856,False,True,True,1,en,True,True,1,EntryPoint|ImageObject|Offer|Organization|Person|PostalAddress|QuantitativeValue|SearchAction|SoftwareApplication|WebSite,True,True,7,True,,,False,False,True,1548,0.0,True,True,1,0,37,0,True,,2026-12-24T12:18:48Z
+283,zendesk.com,101-500,allowed,ok,200,https://www.zendesk.com/in/#georedirect,939862,3446,False,True,True,2,en-IN,True,True,1,ContactPoint|Corporation|EntryPoint|ImageObject|Offer|Organization|PostalAddress|RegisterAction|SoftwareApplication|Thing|ViewAction|WebPage|WebSite,True,True,24,True,"index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",,False,False,True,4039,0.1468,True,True,2,7,2,345,True,true,2026-12-24T12:18:51Z
+284,anthropic.com,101-500,allowed,ok,200,https://www.anthropic.com/,182266,332,False,True,True,1,en,True,True,1,Organization,True,False,5,False,,,False,False,True,332,0.0,True,True,1,1,0,42,True,false,2026-12-24T12:18:52Z
+285,salesforce.com,101-500,allowed,ok,200,https://www.salesforce.com/in/?ir=1&bc=DB,1113129,4235,False,True,True,1,en,True,True,1,WebSite,False,True,0,False,"index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",,False,False,True,1778,0.0,True,True,1,1,0,193,True,true,2026-12-24T12:18:51Z
+286,online-metrix.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:53Z
+287,slack.com,101-500,allowed,ok,200,https://slack.com/intl/en-in/,256851,1982,False,True,True,1,en-IN,True,True,0,,False,False,0,False,,,False,False,True,1984,0.001,True,True,1,0,0,183,True,true,2026-12-24T12:18:50Z
+288,ibm.com,101-500,allowed,ok,200,https://www.ibm.com/in-en,352366,686,False,True,True,1,en,True,True,1,Corporation|WebPage,True,False,6,False,"index, follow, max-image-preview:large",,False,False,True,828,0.1715,True,True,1,1,0,0,True,false,2026-12-24T12:18:52Z
+289,nflxvideo.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:30:16Z
+290,googleadservices.com,101-500,allowed,http_404,404,https://googleadservices.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:51Z
+291,nature.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:30:13Z
+292,chatgpt.site,101-500,allowed,ok,200,https://chatgpt.com/features/sites/,202732,899,False,True,True,1,en-US,True,True,0,,False,False,0,False,,,False,False,True,899,0.0,True,True,1,0,106,106,True,,2026-12-24T12:18:54Z
+293,reuters.com,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:55Z
+294,www.gov.uk,101-500,allowed,ok,200,https://www.gov.uk/,85544,723,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,775,0.0671,True,True,1,0,90,90,True,false,2026-12-24T12:18:52Z
+295,ozon.ru,101-500,allowed,blocked_status,403,https://ozon.ru/?__rr=1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:54Z
+296,hp.com,101-500,allowed,ok,200,https://www.hp.com/in-en/home.html,542516,828,False,True,True,0,en-in,True,True,1,WebSite,False,True,0,False,"follow,index",,False,False,True,933,0.1125,True,True,0,1,0,0,True,false,2026-12-24T12:18:54Z
+297,myshopify.com,101-500,allowed,http_404,404,https://myshopify.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:53Z
+298,yccdn.ru,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:55Z
+299,ip-api.com,101-500,allowed,ok,200,https://ip-api.com/,15129,492,False,True,True,1,en,False,False,1,Offer|Organization|WebAPI,True,False,0,False,,,False,False,True,492,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:18:54Z
+300,wac-msedge.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:56Z
+301,steampowered.com,101-500,allowed,ok,200,https://store.steampowered.com/,1315263,3401,False,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,3653,0.069,True,True,0,0,0,0,True,false,2026-12-24T12:18:55Z
+302,avast.com,101-500,allowed,blocked_challenge,403,https://www.avast.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:58Z
+303,tiktokcdn-us.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:57Z
+304,vercel-dns-016.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:58Z
+305,telegram.me,101-500,allowed,ok,200,https://telegram.org/,19979,310,False,True,False,0,,False,True,0,,False,False,0,False,,,False,False,True,310,0.0,True,False,0,0,0,0,True,,2026-12-24T12:18:57Z
+306,ggpht.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:57Z
+307,launchdarkly.com,101-500,allowed,ok,200,https://launchdarkly.com/,343007,1180,False,True,True,1,en-US,True,True,1,ContactPoint|ImageObject|Organization|Person|PostalAddress,True,False,3,False,index index,,False,False,True,5552,0.7875,True,True,1,1,0,0,True,true,2026-12-24T12:18:56Z
+308,booking.com,101-500,allowed,http_202,202,https://www.booking.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:56Z
+309,jsdelivr.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:14Z
+310,springer.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:30:13Z
+311,media-amazon.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:18:59Z
+312,wsj.com,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:18:58Z
+313,grammarly.com,101-500,allowed,ok,200,https://www.grammarly.com/,545617,1138,False,True,True,1,en-US,True,True,0,,False,False,0,False,,,False,False,True,1138,0.0,True,True,1,0,9,9,True,false,2026-12-24T12:18:57Z
+314,tinyurl.com,101-500,allowed,ok,200,https://tinyurl.com/,19603,0,True,True,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,0,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:18:59Z
+315,casalemedia.com,101-500,allowed,ok,200,https://www.indexexchange.com/,114955,732,False,True,True,1,en-US,True,True,1,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,4,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,738,0.0081,True,True,1,1,0,0,True,,2026-12-24T12:19:03Z
+316,miui.com,101-500,allowed,ok,200,https://home.miui.com/,85707,5150,False,True,True,33,,False,False,0,,False,False,0,False,,,False,False,True,726,0.0,True,True,33,0,0,0,True,false,2026-12-24T12:19:03Z
+317,wiley.com,101-500,allowed,ok,200,https://www.wiley.com/en-in,516827,1889,False,True,True,1,en-IN,True,True,1,WebSite,False,True,0,True,,,False,False,True,1889,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:19:01Z
+318,launchpad.net,101-500,allowed,ok,200,https://launchpad.net/,20469,350,False,True,False,0,en,False,True,0,,False,False,0,True,,,False,False,True,350,0.0,True,False,0,0,0,0,True,false,2026-12-24T12:18:59Z
+319,vungle.com,101-500,allowed,ok,200,https://liftoff.ai/,153269,848,False,True,True,1,en-US,True,True,1,EntryPoint|ImageObject|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,3,True,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,875,0.0309,True,True,1,1,233,340,True,,2026-12-24T12:19:02Z
+320,heytapmobile.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:00Z
+321,gamepass.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:30:17Z
+322,cloudflareinsights.com,101-500,allowed,ok,200,https://cloudflareinsights.com/,498,6,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,6,0.0,False,False,0,0,0,0,False,,2026-12-24T12:18:59Z
+323,php.net,101-500,allowed,ok,200,https://www.php.net/,69572,3791,False,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,3791,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:19:01Z
+324,douyincdn.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:02Z
+325,msftncsi.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:02Z
+326,debian.org,101-500,allowed,ok,200,https://www.debian.org/,15863,290,False,True,True,4,en,False,False,0,,False,False,0,False,,,False,False,True,290,0.0,True,True,4,0,0,0,True,,2026-12-24T12:19:03Z
+327,appsflyer.com,101-500,allowed,ok,200,https://www.appsflyer.com:443/,440673,1004,False,True,True,1,en-US,True,True,3,BreadcrumbList|ContactPoint|EntryPoint|ImageObject|ListItem|Organization|Person|PostalAddress|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,8,True,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1004,0.0,True,True,1,3,13,13,True,true,2026-12-24T12:19:06Z
+328,imcmdb.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:18Z
+329,byteoversea.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:04Z
+330,myhuaweicloud.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:19:04Z
+331,vkuserphoto.ru,101-500,allowed,http_418,418,https://ps.userapi.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:06Z
+332,name-services.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:05Z
+333,alicdn.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:17Z
+334,trustpilot.com,101-500,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:19:04Z
+335,weibo.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:32:19Z
+336,amazon.co.uk,101-500,allowed,ok,200,https://www.amazon.co.uk/,742911,566,False,True,True,0,en-gb,True,True,0,,False,False,0,False,,,False,False,True,1287,0.5602,True,True,0,0,0,0,True,false,2026-12-24T12:19:21Z
+337,espn.com,101-500,allowed,ok,200,https://www.espn.com/,230104,947,False,True,True,0,en,True,True,2,EntryPoint|Organization|SearchAction|WebSite,True,True,7,True,,,False,False,True,872,0.0,True,True,0,1,0,0,True,false,2026-12-24T12:19:05Z
+338,rubiconproject.com,101-500,allowed,ok,200,https://www.magnite.com/,180216,897,False,True,True,1,en-US,True,True,2,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,6,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1, noarchive",,False,False,True,1456,0.3839,True,True,1,2,0,0,True,,2026-12-24T12:19:07Z
+339,harvard.edu,101-500,allowed,ok,200,https://www.harvard.edu/,166867,1969,False,True,True,1,en-US,True,True,1,ImageObject|Organization|WebPage,True,False,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1969,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:19:05Z
+340,dynatrace.com,101-500,allowed,ok,200,https://www.dynatrace.com/,150146,651,False,True,True,1,en,True,True,6,BreadcrumbList|ContactPoint|ImageObject|ListItem|Offer|Organization|PostalAddress|SoftwareApplication|VideoObject|WebPage|WebSite,True,True,8,False,all,,False,False,True,1197,0.4561,True,True,1,6,4,102,True,true,2026-12-24T12:19:07Z
+341,autodesk.com,101-500,allowed,blocked_challenge,403,https://www.autodesk.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:08Z
+342,on.aws,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:09Z
+343,paloaltonetworks.com,101-500,allowed,ok,200,https://www.paloaltonetworks.com,634400,1846,False,True,True,1,en-US,True,True,0,,False,False,0,False,,,False,False,True,3459,0.4663,True,True,1,0,0,0,True,true,2026-12-24T12:19:09Z
+344,okta.com,101-500,allowed,ok,200,https://www.okta.com/,442400,1896,False,True,True,3,en-US,True,True,1,Organization|PostalAddress,True,False,3,True,,,False,False,True,2560,0.2594,True,True,3,1,0,0,True,true,2026-12-24T12:19:08Z
+345,clarity.ms,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:22Z
+346,volcfcdndvs.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:11Z
+347,vedcdnlb.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:12Z
+348,nvidia.com,101-500,allowed,ok,200,https://www.nvidia.com/en-in/,778549,6033,False,True,True,2,en-in,True,True,1,ContactPoint|Corporation|PostalAddress,True,False,6,True,"noodp,noydir",,False,False,True,6770,0.1089,True,True,2,1,0,0,True,true,2026-12-24T12:19:27Z
+349,etsy.com,101-500,allowed,blocked_challenge,403,https://www.etsy.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:19:09Z
+350,cdc.gov,101-500,allowed,ok,200,https://www.cdc.gov/index.html,59961,835,False,True,False,0,en-us,True,True,0,,False,False,0,False,"index, archive",,False,False,True,837,0.0024,True,False,0,0,0,0,True,false,2026-12-24T12:19:20Z
+351,smartadserver.com,101-500,allowed,ok,200,https://www.equativ.com/,140742,1250,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,1222,0.0,True,True,1,0,0,0,True,,2026-12-24T12:19:21Z
+352,grammarly.io,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:12Z
+353,xboxlive.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:08Z
+354,tradingview.com,101-500,allowed,ok,200,https://www.tradingview.com/,989373,4567,False,True,True,1,en,True,True,1,Organization,True,False,4,False,"index, follow",,False,False,True,6377,0.2838,True,True,1,1,0,0,True,false,2026-12-24T12:19:21Z
+355,plex.direct,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:14Z
+356,steamserver.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:16Z
+357,gnu.org,101-500,allowed,ok,200,https://www.gnu.org/,32032,1146,False,True,True,0,en,False,False,0,,False,False,0,False,,,False,False,False,,,,,,,0,,False,false,2026-12-24T12:33:58Z
+358,naver.com,101-500,allowed,ok,200,https://www.naver.com/,220735,28,True,True,True,1,ko,True,True,0,,False,False,0,False,"index,nofollow",,False,False,True,817,0.9657,True,True,1,0,0,0,True,false,2026-12-24T12:19:26Z
+359,branch.io,101-500,allowed,ok,200,https://www.branch.io/,599735,875,False,True,True,1,en-US,True,True,1,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,4,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,875,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:19:22Z
+360,ea.com,101-500,allowed,ok,200,https://www.ea.com/,543734,1240,False,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,1330,0.0677,True,True,0,0,0,98,True,true,2026-12-24T12:19:27Z
+361,bilibili.com,101-500,allowed,ok,200,https://www.bilibili.com/en,174731,424,False,True,True,0,zh-CN,True,False,0,,False,False,0,False,,,False,False,True,818,0.4817,True,True,0,0,0,0,True,true,2026-12-24T12:19:33Z
+362,ok.ru,101-500,allowed,ok,200,https://ok.ru/,279627,196,False,True,True,0,en,True,True,1,BreadcrumbList|ListItem,False,False,0,True,max-image-preview:large,,False,False,True,148,0.0,True,True,0,1,0,0,True,false,2026-12-24T12:19:23Z
+363,elasticbeanstalk.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:15Z
+364,tp-link.com,101-500,allowed,ok,200,https://www.tp-link.com/in/,219495,1003,False,True,True,1,en-in,True,True,1,SearchAction|WebSite,False,True,0,False,,,False,False,True,1003,0.0,True,True,1,1,260,260,True,false,2026-12-24T12:19:25Z
+365,dell.com,101-500,allowed,ok,200,https://www.dell.com/en-in,263323,1350,False,True,True,1,en,True,True,3,Organization|PostalAddress|VideoObject,True,False,4,False,"index,follow",,False,False,True,1495,0.097,True,True,1,3,0,0,True,true,2026-12-24T12:19:29Z
+366,netease.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:10Z
+367,dotomi.com,101-500,allowed,ok,200,https://www.epsilon.com/us?redirect=dotomi,333461,356,False,True,True,1,en,True,True,3,ContactPoint|ImageObject|Organization|WebPage|WebSite,True,True,3,False,noindex,,True,False,True,1653,0.7846,True,True,2,5,0,46,True,,2026-12-24T12:19:33Z
+368,afternic.com,101-500,allowed,error,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:31:15Z
+369,dashnxdomain.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:31Z
+370,un.org,101-500,allowed,ok,200,https://www.un.org/,9873,74,True,True,False,0,,False,True,0,,False,False,0,False,,,False,False,True,74,0.0,True,False,0,0,0,0,True,false,2026-12-24T12:19:33Z
+371,checkpoint.com,101-500,allowed,ok,200,https://www.checkpoint.com/,151222,1123,False,True,True,1,en-US,True,True,2,ContactPoint|ImageObject|Organization|Person|PostalAddress|SiteNavigationElement,True,False,6,True,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1123,0.0,True,True,1,2,2,2,True,true,2026-12-24T12:19:33Z
+372,bsky.app,101-500,allowed,ok,200,https://bsky.app/,32860,0,True,True,True,1,,True,True,0,,False,False,0,False,,,False,False,True,24,1.0,True,True,1,0,0,0,False,false,2026-12-24T12:19:30Z
+373,awsglobalaccelerator.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:33Z
+374,cookiedatabase.org,101-500,allowed,blocked_challenge,403,https://cookiedatabase.org/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:19:32Z
+375,twimg.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:34Z
+376,live-video.net,101-500,allowed,ok,200,https://live-video.net/,2180,34,True,True,False,1,en,False,False,0,,False,False,0,False,,,False,False,True,34,0.0,True,False,1,0,0,0,False,,2026-12-24T12:19:32Z
+377,aliyun.com,101-500,allowed,ok,200,https://www.alibabacloud.com/,210667,215,False,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,215,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:19:40Z
+378,browser-intake-datadoghq.com,101-500,allowed,blocked_status,403,https://browser-intake-datadoghq.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:35Z
+379,cdnbuild.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:37Z
+380,nasa.gov,101-500,allowed,ok,200,https://www.nasa.gov/,357229,1526,False,True,True,0,en-US,True,True,1,Article|ImageObject|Organization|Person|SearchAction|VideoObject|WebPage|WebSite,True,True,0,False,"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",,False,False,True,1641,0.0701,True,True,0,1,0,0,True,false,2026-12-24T12:19:35Z
+381,google.cn,101-500,allowed,ok,200,http://www.google.cn/,1408,16,True,True,False,1,zh,False,False,0,,False,False,0,False,,,False,False,True,6,0.0,True,False,1,0,0,0,False,,2026-12-24T12:19:35Z
+382,allawnos.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:36Z
+383,wps.com,101-500,allowed,ok,200,https://www.wps.com/,511846,1433,False,True,True,1,en,True,True,1,AggregateRating|Answer|Brand|FAQPage|Offer|Organization|Person|Question|Rating|Review|SoftwareApplication,True,False,0,False,,,False,False,True,1433,0.0,True,True,1,2,0,0,True,true,2026-12-24T12:19:38Z
+384,stanford.edu,101-500,allowed,ok,200,https://www.stanford.edu/,788028,1546,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,1546,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:19:36Z
+385,amazon.de,101-500,allowed,ok,200,https://www.amazon.de/,815518,763,False,True,True,0,en-gb,True,True,0,,False,False,0,False,,,False,False,True,1303,0.4144,True,True,0,0,0,0,True,false,2026-12-24T12:19:40Z
+386,globo.com,101-500,allowed,blocked_status,403,https://www.globo.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:43Z
+387,weebly.com,101-500,allowed,ok,200,https://www.weebly.com/in,120213,439,False,True,True,1,en,True,True,1,Organization,True,False,7,False,,,False,False,True,441,0.0045,True,True,1,1,0,0,True,,2026-12-24T12:19:40Z
+388,dns.google,101-500,allowed,ok,200,https://dns.google/,1381,34,True,True,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,34,0.0,True,False,0,0,0,0,False,,2026-12-24T12:19:36Z
+389,userapi.com,101-500,allowed,ok,200,https://m.vk.com/,168091,27,True,True,False,1,en,True,False,0,,False,False,0,False,,,False,False,True,36,0.25,True,True,0,0,0,0,False,false,2026-12-24T12:19:40Z
+390,worldnic.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:07Z
+391,claude.ai,101-500,allowed,blocked_challenge,403,https://claude.ai/login,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:19:38Z
+392,freilassing.ru,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:07Z
+393,amazontrust.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:07Z
+394,adobe.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:31:10Z
+395,plesk.com,101-500,allowed,ok,200,https://www.plesk.com/,771613,943,False,True,True,1,en-US,True,True,1,Brand|ContactPoint|Organization|PostalAddress,True,False,0,True,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,914,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:19:43Z
+396,spotifycdn.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:41Z
+397,arubanetworks.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:14Z
+398,issuu.com,101-500,allowed,ok,200,https://issuu.com/,89935,407,False,True,True,1,en,False,False,0,,False,False,0,False,,,False,False,True,12285,0.9669,True,True,1,0,0,0,True,false,2026-12-24T12:19:42Z
+399,impervadns.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:46Z
+400,bloomberg.com,101-500,allowed,blocked_challenge,403,https://www.bloomberg.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:19:44Z
+401,tiktokv.us,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:43Z
+402,miit.gov.cn,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:48Z
+403,yandex.com,101-500,allowed,ok,200,https://yandex.com/,291711,25,True,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,25,0.0,True,True,0,0,0,0,False,false,2026-12-24T12:19:44Z
+404,max.com,101-500,allowed,ok,200,https://www.hbomax.com/,2491130,29254,False,True,True,4,en-US,True,True,1,Organization|WebSite,True,True,0,False,,,False,False,True,728,0.0,True,True,5,0,0,0,True,false,2026-12-24T12:19:45Z
+405,teamviewer.com,101-500,allowed,ok,200,https://www.teamviewer.com/apac/,1152627,1199,False,True,True,1,en,True,True,2,Organization|SearchAction|WebSite,True,True,0,False,"index,follow",,False,False,True,2049,0.4148,True,True,1,2,0,0,True,false,2026-12-24T12:19:45Z
+406,ibyteimg.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:47Z
+407,go.com,101-500,allowed,ok,200,https://www.go.com/,361051,1480,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,1480,0.0,True,True,1,0,0,349,True,false,2026-12-24T12:19:48Z
+408,taboola.com,101-500,allowed,ok,200,https://www.taboola.com/,158718,766,False,True,True,1,en-US,True,True,1,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,20,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,824,0.0704,True,True,1,1,0,0,True,,2026-12-24T12:19:45Z
+409,adnxs.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:46Z
+410,tencent-cloud.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:47Z
+411,washingtonpost.com,101-500,allowed,error,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:32:19Z
+412,adobedc.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:50Z
+413,scdn.co,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:49Z
+414,taobao.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:33:18Z
+415,gitlab.com,101-500,allowed,ok,200,https://about.gitlab.com/,230721,1172,False,True,True,1,en-US,True,True,1,Corporation|DefinedTerm|ImageObject|Organization|Person|PostalAddress|QuantitativeValue|ReadAction|WebPage|WebSite,True,True,15,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1740,0.3264,True,True,1,1,0,0,True,false,2026-12-24T12:19:47Z
+416,capcutapi.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:49Z
+417,openstreetmap.org,101-500,allowed,ok,200,https://www.openstreetmap.org/,31947,120,False,True,True,3,en,True,True,0,,False,False,0,False,,,False,False,True,162,0.2593,True,True,3,0,0,0,True,false,2026-12-24T12:19:49Z
+418,bunnyinfra.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:50Z
+419,calendly.com,101-500,allowed,ok,200,https://calendly.com/,915790,1630,False,True,True,1,en,True,True,1,ImageObject|Organization|WebSite,True,True,5,False,"index, follow",,False,False,True,1440,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:19:50Z
+420,myqcloud.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:51Z
+421,vercel-dns-017.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:51Z
+422,unsplash.com,101-500,allowed,blocked_status,403,https://unsplash.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:19:49Z
+423,bluehost.com,101-500,allowed,blocked_status,403,https://www.bluehost.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:50Z
+424,aliexpress.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:33:13Z
+425,163.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:33:13Z
+426,chinamobile.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:19Z
+427,arxiv.org,101-500,allowed,ok,200,https://arxiv.org/,37290,680,False,True,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,696,0.023,True,False,0,0,0,0,True,false,2026-12-24T12:19:51Z
+428,cursor.sh,101-500,allowed,ok,200,https://cursor.com/,252759,692,False,True,True,1,en-US,True,True,2,ContactPoint|ImageObject|Organization|WebSite,True,True,4,False,,,False,False,True,1171,0.4091,True,True,1,2,0,40,True,true,2026-12-24T12:19:51Z
+429,spaceweb.pro,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:54Z
+430,line.me,101-500,allowed,ok,200,https://www.line.me/en/,35792,78,True,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,299,0.7391,True,True,1,0,0,0,True,false,2026-12-24T12:19:53Z
+431,namebrightdns.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:55Z
+432,steamcommunity.com,101-500,allowed,ok,200,https://steamcommunity.com/,45769,303,False,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,1027,0.705,True,True,0,0,0,0,True,false,2026-12-24T12:19:52Z
+433,substack.com,101-500,allowed,ok,200,https://substack.com/,135537,307,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,0,0,0,False,true,2026-12-24T12:19:54Z
+434,tiktokcdn-eu.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:55Z
+435,samsungcloudsolution.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:56Z
+436,alibaba.com,101-500,allowed,ok,200,https://www.alibaba.com/,185895,9932,False,True,True,0,en,True,True,1,EntryPoint|SearchAction|WebSite,False,True,0,False,,,False,False,True,539,0.0,True,True,0,1,0,0,True,false,2026-12-24T12:19:58Z
+437,expireddomains.com,101-500,allowed,ok,200,https://expireddomains.com/,921345,1365,False,True,True,1,en,True,True,1,Answer|BreadcrumbList|CollectionPage|FAQPage|ListItem|Organization|Question|SearchAction|WebSite,True,True,0,False,"index,follow,max-image-preview:large,max-snippet:-1",,False,False,True,1365,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:19:56Z
+438,temu.com,101-500,allowed,ok,200,https://www.temu.com/,345991,126,False,True,True,0,en,True,True,3,Answer|EntryPoint|FAQPage|Organization|PostalAddress|Question|SearchAction|WebSite,True,True,8,False,,,False,False,True,162,0.2222,True,True,0,3,0,0,True,false,2026-12-24T12:19:59Z
+439,beian.gov.cn,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:00Z
+440,gcdn.co,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:19Z
+441,kwai-pro.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:19:59Z
+442,tiktokv.eu,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:00Z
+443,heytapdl.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:02Z
+444,opendns.com,101-500,allowed,ok,200,https://www.opendns.com:443/,13170,215,False,True,True,1,en-US,True,True,0,,False,False,0,False,"index, follow",,False,False,True,786,0.7265,True,True,1,0,0,0,True,false,2026-12-24T12:20:04Z
+445,name.com,101-500,allowed,ok,200,https://www.name.com/,358502,1023,False,True,True,1,,True,True,1,Answer|ContactPoint|Corporation|EntryPoint|Organization|Person|PostalAddress|QuantitativeValue|Question|SearchAction|WebSite,True,True,5,False,,,False,False,True,1298,0.2119,True,True,1,1,0,75,True,true,2026-12-24T12:20:03Z
+446,run.app,101-500,allowed,http_404,404,https://run.app/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:01Z
+447,duolingo.com,101-500,allowed,ok,200,https://www.duolingo.com/,11230,0,True,True,True,0,,True,True,0,,False,False,0,False,noodp,,False,False,True,360,1.0,True,True,3,1,0,0,True,false,2026-12-24T12:20:04Z
+448,mcafee.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:21Z
+449,nmrodam.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:04Z
+450,nexthink.cloud,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:06Z
+451,firetvcaptiveportal.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:24Z
+452,indeed.com,101-500,allowed,blocked_challenge,403,https://indeed.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:20:06Z
+453,tiktokpangle.us,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:08Z
+454,mangosip.ru,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:23Z
+455,shiabank.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:28Z
+456,dailymotion.com,101-500,allowed,ok,200,https://www.dailymotion.com/,56021,0,True,True,False,0,en-US,False,False,0,,False,False,0,False,,,False,False,True,37,1.0,True,True,1,0,0,33,False,true,2026-12-24T12:20:12Z
+457,ripn.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:11Z
+458,drom.ru,101-500,allowed,ok,200,https://www.drom.ru/,198108,2585,False,True,True,0,ru,False,True,2,BreadcrumbList|ListItem|WebSite,False,True,0,False,,,False,False,True,831,0.0,True,True,0,2,0,0,True,false,2026-12-24T12:20:10Z
+459,statsigapi.net,101-500,allowed,blocked_status,403,https://statsigapi.net/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:11Z
+460,intel.com,101-500,allowed,ok,200,https://www.intel.com/,633,1,True,True,False,0,en-US,False,False,0,,False,False,0,False,,,False,False,True,1182,0.9992,True,True,0,1,0,0,True,true,2026-12-24T12:20:13Z
+461,braze.com,101-500,allowed,ok,200,https://www.braze.com/,740361,1133,False,True,True,2,en-us,True,True,1,WebPage,False,False,0,False,"index, follow",,False,False,True,1169,0.0308,True,True,2,1,0,337,True,,2026-12-24T12:20:15Z
+462,eye4.cn,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:31:29Z
+463,duckduckgo.com,101-500,allowed,ok,200,https://duckduckgo.com/,257215,64,True,True,True,0,en-US,True,True,0,,False,False,0,False,,,False,False,True,2380,0.9731,True,True,0,0,0,0,True,false,2026-12-24T12:20:13Z
+464,sina.com.cn,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:33:36Z
+465,yahoo.co.jp,101-500,allowed,ok,200,https://www.yahoo.co.jp:443/,33909,117,False,True,True,17,ja,True,True,0,,False,False,0,False,noodp,,False,False,True,117,0.0,True,True,17,0,0,0,True,false,2026-12-24T12:20:19Z
+466,hostgator.com,101-500,allowed,blocked_status,403,https://www.hostgator.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:13Z
+467,g.page,101-500,allowed,blocked_status,429,https://www.google.com/sorry/index?continue=https://support.google.com/business%3Fp%3Dbrowser_support&q=EhAkBQIBaD5wN7mksyqpEa3EGIKctNkGIjBUnXW3LpXR9yB4yk-tK8RvllQmgpPYBHVGdRVLuMxZykGoVf8V8gVbF-AFDZ5vzooyAnJSWgFDYJjIg4_kr8uxTw,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:19Z
+468,featureassets.org,101-500,allowed,blocked_status,403,https://featureassets.org/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:14Z
+469,prodregistryv2.org,101-500,allowed,http_404,404,https://prodregistryv2.org/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:14Z
+470,githubusercontent.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:17Z
+471,trendmicro.com,101-500,allowed,ok,200,https://www.trendmicro.com/en_gb/business.html,133037,875,False,True,True,2,en-GB,True,True,1,Organization,True,False,0,False,"index,follow",,False,False,True,877,0.0023,True,True,2,1,0,34,True,true,2026-12-24T12:20:18Z
+472,aol.com,101-500,allowed,ok,200,https://www.aol.com:443/,1914298,4270,False,True,True,0,en-US,False,True,0,,False,False,0,False,"index, follow, max-image-preview:large",,False,False,True,7053,0.3946,True,True,0,0,0,0,True,false,2026-12-24T12:20:20Z
+473,charter.net,101-500,allowed,ok,200,https://www.spectrum.net:443/,328911,0,True,True,True,0,en,False,False,0,,False,False,0,False,,,False,False,True,178,1.0,True,True,2,0,19,19,True,false,2026-12-24T12:20:26Z
+474,adsafeprotected.com,101-500,allowed,not_html,200,https://adsafeprotected.com/skeleton.gif,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:21Z
+475,mi.com,101-500,allowed,blocked_challenge,403,https://www.mi.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:20:24Z
+476,cnbc.com,101-500,allowed,ok,200,https://www.cnbc.com/world/?region=world,3069672,1956,False,True,True,0,en,True,True,1,CollectionPage|ImageObject|NewsMediaOrganization,True,False,6,True,max-image-preview:large,,False,False,True,3675,0.4678,True,True,0,1,0,0,True,false,2026-12-24T12:20:23Z
+477,speedtest.net,101-500,allowed,ok,200,https://www.speedtest.net/,205849,181,False,True,True,2,en,True,True,0,,False,False,0,False,,,False,False,True,187,0.0321,True,True,2,0,0,8,True,false,2026-12-24T12:20:23Z
+478,pixabay.com,101-500,allowed,blocked_challenge,403,https://pixabay.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:20:21Z
+479,facebook.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:25Z
+480,selectel.ru,101-500,allowed,ok,200,https://selectel.ru/,686665,13793,False,True,True,0,,True,True,0,,False,False,0,False,,,False,False,True,3491,0.0,True,True,0,0,0,18,True,false,2026-12-24T12:20:24Z
+481,usercontent.goog,101-500,allowed,http_404,404,https://usercontent.goog/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:24Z
+482,huawei.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:33:11Z
+483,ietf.org,101-500,allowed,ok,200,https://www.ietf.org/,85291,958,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,958,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:20:30Z
+484,dual-s-msedge.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:28Z
+485,walmart.com,101-500,allowed,ok,200,https://www.walmart.com/,464311,292,False,True,True,1,en-US,True,True,2,EntryPoint|Organization|SearchAction|WebSite,True,True,0,False,"index,follow",,False,False,True,582,0.4983,True,True,1,2,0,0,True,false,2026-12-24T12:20:25Z
+486,kwai.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:33:10Z
+487,markmonitor.com,101-500,allowed,ok,200,https://www.markmonitor.com/,388532,564,False,True,True,1,en-US,True,True,1,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,5,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,606,0.0693,True,True,3,1,5,5,True,false,2026-12-24T12:20:30Z
+488,tplinkcloud.com,101-500,allowed,ok,200,https://www.tplinkcloud.com/,64337,658,False,True,True,0,,False,False,0,,False,False,0,False,,,False,False,True,688,0.0436,True,True,0,0,0,0,True,,2026-12-24T12:20:29Z
+489,bx-msedge.net,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:30Z
+490,goodreads.com,101-500,allowed,ok,200,https://www.goodreads.com/,55154,764,False,True,True,0,,True,True,0,,False,False,0,True,,,False,False,True,764,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:20:31Z
+491,share.google,101-500,allowed,ok,200,https://share.google/,2016,54,True,True,False,1,en,False,False,0,,False,False,0,False,,,False,False,True,53,0.0,True,False,1,0,0,0,True,,2026-12-24T12:20:31Z
+492,visualstudio.com,101-500,allowed,ok,200,https://visualstudio.microsoft.com/,131999,722,False,True,True,1,en-US,True,True,0,,False,False,0,False,max-image-preview:large,,False,False,True,762,0.0525,True,True,1,0,4,4,True,false,2026-12-24T12:20:32Z
+493,footprintdns.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:33Z
+494,oraclecloud.com,101-500,allowed,blocked_status,403,https://www.oracle.com/cloud/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:35Z
+495,atlassian.net,101-500,allowed,ok,200,https://www.atlassian.com/software,1813713,2616,False,True,True,1,en,True,True,1,BreadcrumbList|ListItem|Organization|ReadAction|SoftwareApplication|WebPage|WebSite,True,True,0,False,,,False,False,True,3024,0.1349,True,True,1,1,0,0,True,false,2026-12-24T12:20:31Z
+496,scribd.com,101-500,allowed,ok,200,https://www.scribd.com/,354981,432,False,True,True,1,en-US,True,True,2,Organization|SearchAction|WebSite,True,True,0,False,,,False,False,True,0,0.0,True,True,0,0,6,0,False,,2026-12-24T12:20:33Z
+497,wbx2.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:22Z
+498,amazon.co.jp,101-500,allowed,ok,200,https://www.amazon.co.jp/,749432,425,False,True,True,0,en-us,True,True,0,,False,False,0,False,,,False,False,True,555,0.2342,True,True,0,0,0,0,True,false,2026-12-24T12:20:37Z
+499,force.com,101-500,allowed,http_404,404,https://www.salesforce.com/404/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:38Z
+500,shein.com,101-500,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:20Z
+501,azure-dns.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:38Z
+502,businessinsider.com,501-1000,allowed,ok,200,https://www.businessinsider.com/,617988,1397,False,True,True,1,en-US,True,True,2,Brand|CollectionPage|ContactPoint|ImageObject|ItemList|ListItem|NewsMediaOrganization|Organization|Person|SearchAction|WebSite,True,True,7,False,,,False,False,True,1408,0.0078,True,True,1,3,0,0,True,true,2026-12-24T12:20:39Z
+503,dyndns.org,501-1000,allowed,ok,200,https://account.dyn.com/,34301,1091,False,True,True,2,en,False,False,0,,False,False,0,False,,,False,False,True,1091,0.0,True,True,2,0,0,2,True,,2026-12-24T12:20:44Z
+504,gandi-ns.fr,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:42Z
+505,usgovcloudapi.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:41Z
+506,foxnews.com,501-1000,allowed,ok,200,https://www.foxnews.com/,832749,4096,False,True,True,1,en,True,True,1,BroadcastEvent|CollectionPage|ContactPoint|Country|ImageObject|NewsArticle|NewsMediaOrganization|PostalAddress|SearchAction|SpeakableSpecification|VideoObject|WebPage|WebSite,True,True,8,False,"index, follow, max-image-preview:large, max-video-preview:-1",,False,False,True,4069,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:20:40Z
+507,amagi.tv,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:06Z
+508,quora.com,501-1000,allowed,blocked_challenge,403,https://quora.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:20:42Z
+509,npr.org,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:33:19Z
+510,eventbrite.com,501-1000,allowed,ok,200,https://www.eventbrite.com,239909,517,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,1008,0.4871,True,True,1,0,0,140,True,false,2026-12-24T12:20:44Z
+511,visa.cn,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:28Z
+512,shop.app,501-1000,allowed,ok,200,https://shop.com/,564047,79,True,True,True,0,en-US,True,True,1,ImageObject|OnlineStore|WebSite,True,True,5,False,max-image-preview:large,,False,False,True,168,0.5298,True,True,0,1,0,0,True,true,2026-12-24T12:20:45Z
+513,indiatimes.com,501-1000,allowed,ok,200,https://www.indiatimes.com/,136559,1436,False,True,True,1,en,True,True,3,EntryPoint|ImageObject|NewsMediaOrganization|PostalAddress|SearchAction|WebPage|WebSite,True,True,3,True,noodp,,False,False,True,1502,0.0439,True,True,1,3,0,0,True,false,2026-12-24T12:20:46Z
+514,dropcatch.com,501-1000,allowed,ok,200,https://www.dropcatch.com/,104198,0,True,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,0,0,0,False,,2026-12-24T12:20:49Z
+515,klaviyo.com,501-1000,allowed,ok,200,https://www.klaviyo.com/,684981,2283,False,True,True,1,en-US,True,True,1,Answer|ContactPoint|FAQPage|ImageObject|ItemList|Organization|Person|PostalAddress|Question|SearchAction|WebPage|WebSite,True,True,5,False,"index, follow",,False,False,True,2276,0.0,True,True,1,1,0,0,True,,2026-12-24T12:20:52Z
+516,conviva.com,501-1000,allowed,ok,200,https://www.conviva.ai/,72225,527,False,True,True,1,en,True,True,1,ImageObject|Offer|OfferCatalog|Organization|SoftwareApplication,True,False,1,False,,,False,False,True,632,0.1661,True,True,1,1,2,2,True,,2026-12-24T12:20:50Z
+517,wp.com,501-1000,allowed,ok,200,https://wordpress.com/,878436,2628,False,True,True,1,en,True,True,1,BreadcrumbList|ImageObject|ListItem|Organization|Person|PostalAddress|QuantitativeValue|WebPage|WebSite,True,True,7,False,,,False,False,True,2616,0.0,True,True,1,1,161,161,True,,2026-12-24T12:20:51Z
+518,ddnss.de,501-1000,allowed,ok,200,https://ddnss.de/,66210,1310,False,True,True,1,de,True,True,1,Answer|FAQPage|Offer|Organization|PostalAddress|Question|UnitPriceSpecification|WebApplication|WebSite,True,True,0,False,,,False,False,True,1310,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:20:50Z
+519,docker.com,501-1000,allowed,ok,200,https://www.docker.com/,403261,1003,False,True,True,1,en-US,True,True,1,Corporation|ImageObject|SearchAction|WebPage|WebSite,True,True,6,False,"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",,False,False,True,1499,0.3309,True,True,1,1,0,0,True,false,2026-12-24T12:20:51Z
+520,pangle.io,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:55Z
+521,openx.net,501-1000,allowed,http_404,404,https://openx.net/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:53Z
+522,google.com.hk,501-1000,allowed,ok,200,https://www.google.com.hk/,92344,44,True,True,False,0,en-IN,False,False,0,,False,False,0,True,,,False,False,True,44,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:20:52Z
+523,statista.com,501-1000,allowed,ok,200,https://www.statista.com/,372256,2598,False,True,True,1,en,False,True,1,ImageObject|Organization|SearchAction|WebSite,True,True,0,True,"index, follow,noodp",,False,False,True,4999,0.4803,True,True,1,1,77,77,True,false,2026-12-24T12:20:55Z
+524,addtoany.com,501-1000,allowed,ok,200,https://www.addtoany.com/,25858,418,False,True,True,6,en,True,True,0,,False,False,0,False,all,,False,False,True,433,0.0346,True,True,6,0,0,0,True,,2026-12-24T12:20:56Z
+525,pixiepuff.ru,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:20:57Z
+526,list-manage.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:33:25Z
+527,google.de,501-1000,allowed,ok,200,https://www.google.com/,92440,44,True,True,False,0,en-IN,False,False,0,,False,False,0,True,,,False,False,True,44,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:20:54Z
+528,blogger.com,501-1000,allowed,ok,200,https://www.blogger.com/about/?bpli=1,168646,493,False,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,390,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:20:58Z
+529,icloud-content.com,501-1000,allowed,ok,200,https://developer.apple.com/icloud/,110032,816,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,823,0.0085,True,True,1,0,0,0,True,,2026-12-24T12:21:00Z
+530,trueconf.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:37Z
+531,netangels.ru,501-1000,allowed,ok,200,https://www.netangels.ru/,134881,2104,False,True,True,1,ru,False,True,0,,False,False,0,True,noodp,,False,False,True,2136,0.015,True,True,1,0,14,14,True,false,2026-12-24T12:21:05Z
+532,immedia-semi.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:01Z
+533,capcut.com,501-1000,allowed,ok,200,https://www.capcut.com/,239423,962,False,True,True,1,en,True,True,1,ImageObject|Organization|WebSite,True,True,0,False,,,False,False,True,956,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:21:01Z
+534,xiaomi.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:35Z
+535,inmobi.com,501-1000,allowed,ok,200,https://www.inmobi.com/,26605,118,False,True,True,1,en,True,True,0,,False,False,0,False,"index, follow",,False,False,True,248,0.5242,True,True,1,3,0,85,True,,2026-12-24T12:21:07Z
+536,mzstatic.com,501-1000,allowed,ok,200,https://www.apple.com/,253564,1092,False,True,True,1,en-US,True,True,3,ContactPoint|Organization|SearchAction|WebPage|WebSite,True,True,5,False,,,False,False,True,1676,0.3484,True,True,1,3,0,0,True,,2026-12-24T12:21:02Z
+537,cornell.edu,501-1000,allowed,ok,200,https://www.cornell.edu/,82196,669,False,True,True,1,en,False,False,0,,False,False,0,True,all,,False,False,True,674,0.0074,True,True,1,0,0,0,True,false,2026-12-24T12:21:04Z
+538,kaspersky-labs.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:04Z
+539,nease.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:33:43Z
+540,crpt.ru,501-1000,allowed,ok,200,https://crpt.ru/,49031,722,False,True,False,0,ru,False,False,0,,False,False,0,False,,,False,False,True,882,0.1814,True,False,0,0,0,0,True,,2026-12-24T12:21:08Z
+541,firefox.com,501-1000,allowed,ok,200,https://www.firefox.com/en-US/,149218,1345,False,True,True,1,en-US,True,True,1,Brand|Offer|Organization|SoftwareApplication|WebPage|WebSite,True,True,12,False,,,False,False,True,1345,0.0,True,True,1,1,73,73,True,false,2026-12-24T12:21:06Z
+542,mysql.com,501-1000,allowed,ok,200,https://www.mysql.com/,43690,421,False,True,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,421,0.0,True,False,0,0,0,2,True,false,2026-12-24T12:21:10Z
+543,sophos.com,501-1000,allowed,ok,200,https://www.sophos.com/en-gb,1011688,1750,False,True,True,1,en-gb,True,True,1,Organization|VideoObject|WebPage,True,False,1,False,"index, follow",,False,False,True,3393,0.4842,True,True,1,1,2,2,True,true,2026-12-24T12:21:09Z
+544,mozilla.com,501-1000,allowed,ok,200,https://www.firefox.com/en-US/,149218,1345,False,True,True,1,en-US,True,True,1,Brand|Offer|Organization|SoftwareApplication|WebPage|WebSite,True,True,12,False,,,False,False,True,1345,0.0,True,True,1,1,73,73,True,false,2026-12-24T12:21:07Z
+545,amazon.co.za,501-1000,allowed,ok,200,https://www.amazon.co.za/,527696,319,False,True,True,0,en-za,True,True,0,,False,False,0,False,,,False,False,True,518,0.3842,True,True,0,0,0,0,True,false,2026-12-24T12:21:09Z
+546,nr-data.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:09Z
+547,adobedtm.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:10Z
+548,ezvizlife.com,501-1000,allowed,ok,200,https://www.ezviz.com/in/,205517,1228,False,True,True,0,en-IN,True,True,4,BreadcrumbList|ImageObject|ItemList|ListItem|Organization|SearchAction|WebPage|WebSite,True,True,3,False,,,False,False,True,1528,0.1963,True,True,0,4,70,70,True,false,2026-12-24T12:21:12Z
+549,threads.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:10Z
+550,rocket-cdn.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:13Z
+551,qlivecdn.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:13Z
+552,3lift.com,501-1000,allowed,ok,200,https://3lift.com/,62,0,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,2386,1.0,True,True,1,1,0,0,True,,2026-12-24T12:21:10Z
+553,fast.com,501-1000,allowed,ok,200,https://fast.com/,26390,463,False,True,True,0,,True,True,0,,False,False,0,False,,,False,False,True,448,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:21:10Z
+554,amzn.to,501-1000,allowed,ok,200,https://www.amazon.com/,628762,457,False,True,True,0,en-us,True,True,0,,False,False,0,False,,,False,False,True,913,0.4995,True,True,0,0,0,0,True,false,2026-12-24T12:21:13Z
+555,sc-gw.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:14Z
+556,atlassian.com,501-1000,allowed,ok,200,https://www.atlassian.com/,1896483,1860,False,True,True,1,en,True,True,1,ContactPoint|EntryPoint|ImageObject|Organization|PostalAddress|QuantitativeValue|ReadAction|SearchAction|SoftwareApplication|WebPage|WebSite,True,True,6,False,,,False,False,True,2276,0.1828,True,True,1,1,0,0,True,true,2026-12-24T12:21:12Z
+557,eset.com,501-1000,allowed,ok,200,https://www.eset.com/us/,1226969,4414,False,True,True,1,en-US,True,True,2,BreadcrumbList|ContactPoint|ListItem|Organization|PostalAddress,True,False,6,False,"index,follow",,False,False,True,4614,0.0433,True,True,2,2,8,8,True,false,2026-12-24T12:21:16Z
+558,ca.gov,501-1000,allowed,ok,200,https://www.ca.gov/,30924,379,False,True,True,1,en-US,True,True,1,GovernmentOrganization,True,False,0,False,"index, follow",,False,False,True,397,0.0453,True,True,1,1,0,0,True,true,2026-12-24T12:21:15Z
+559,dnspod.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:33:41Z
+560,sohu.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:16Z
+561,bdydns.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:16Z
+562,whecloud.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:17Z
+563,oup.com,501-1000,allowed,ok,200,https://corp.oup.com,87350,567,False,True,True,0,en-GB,True,True,1,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,4,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,815,0.3043,True,True,0,1,0,0,True,,2026-12-24T12:21:20Z
+564,mega.co.nz,501-1000,allowed,ok,200,https://mega.co.nz/,554,0,True,True,True,0,,False,False,0,,False,False,0,False,,,False,False,True,1940,1.0,True,True,1,1,0,182,True,,2026-12-24T12:21:17Z
+565,tandfonline.com,501-1000,allowed,blocked_challenge,403,https://tandfonline.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:17Z
+566,vercel.app,501-1000,allowed,ok,200,https://vercel.com,622145,565,False,True,True,1,en,True,True,3,ContactPoint|ImageObject|Offer|Organization|Person|PostalAddress|Service|SoftwareApplication,True,False,11,False,"index, max-image-preview:large",,False,False,True,565,0.0,True,True,1,3,0,0,True,,2026-12-24T12:21:19Z
+567,timeweb.ru,501-1000,allowed,ok,200,https://timeweb.com/,940540,8486,False,True,True,1,ru,True,True,2,Answer|FAQPage|Organization|PostalAddress|Question,True,False,0,True,"index, follow",,False,False,True,2411,0.0,True,True,1,2,0,8,True,,2026-12-24T12:21:51Z
+568,edgecdn.ru,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:32:55Z
+569,exp-tas.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:20Z
+570,goskope.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:20Z
+571,pubmatic.com,501-1000,allowed,blocked_status,403,https://pubmatic.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:17Z
+572,maricopa.gov,501-1000,allowed,blocked_challenge,403,https://maricopa.gov/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:18Z
+573,svc.ms,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:21Z
+574,playstation.com,501-1000,allowed,ok,200,https://www.playstation.com/en-in/,802702,982,False,True,True,1,en-in,True,True,1,BroadcastEvent|Offer|Organization|Person|Place,True,False,0,False,"index, follow",,False,False,True,1540,0.3623,True,True,1,1,0,0,True,true,2026-12-24T12:21:21Z
+575,stackoverflow.com,501-1000,allowed,blocked_challenge,403,https://stackoverflow.com/questions,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:19Z
+576,e2ro.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:23Z
+577,wired.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:33:01Z
+578,mediatek.com,501-1000,allowed,ok,200,https://www.mediatek.com/,256605,2523,False,True,True,8,en,True,True,2,ContactPoint|Organization|Place|PostalAddress|WebPage,True,False,4,False,,,False,False,True,2655,0.0497,True,True,10,2,0,0,True,false,2026-12-24T12:21:25Z
+579,dailymail.com,501-1000,allowed,ok,200,https://www.dailymail.com/home/index.html,1002486,13572,False,True,True,1,,True,True,4,CollectionPage|ListItem|NewsArticle|WebSite|itemList,False,True,0,True,,noarchive,False,False,True,13886,0.0226,True,True,1,4,0,0,True,true,2026-12-24T12:21:24Z
+580,noaa.gov,501-1000,allowed,blocked_status,403,https://www.noaa.gov/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:22:14Z
+581,discord.media,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:33:02Z
+582,fandom.com,501-1000,allowed,blocked_challenge,403,https://www.fandom.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:24Z
+583,samsungqbe.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:24Z
+584,jquery.com,501-1000,allowed,ok,200,https://jquery.com/,26421,491,False,True,True,0,en-US,True,False,0,,False,False,0,False,max-image-preview:large,,False,False,True,491,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:21:25Z
+585,supercell.com,501-1000,allowed,ok,200,https://supercell.com/,59571,417,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,416,0.0,True,True,1,0,0,258,True,false,2026-12-24T12:21:24Z
+586,media.net,501-1000,allowed,ok,200,https://www.media.net/,83653,411,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,413,0.0048,True,True,1,0,0,0,True,,2026-12-24T12:21:29Z
+587,byteglb.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:27Z
+588,adsrvr.org,501-1000,allowed,ok,200,https://adsrvr.org/,7023,544,False,True,False,1,en,False,False,0,,False,False,0,False,,,False,False,True,543,0.0,True,False,1,0,0,0,True,,2026-12-24T12:21:27Z
+589,rakuten.co.jp,501-1000,allowed,ok,200,https://www.rakuten.co.jp/,171507,5,True,True,True,0,ja,True,True,2,Corporation|WebSite,True,True,0,False,noydir,,False,False,True,359,0.9861,True,True,0,2,0,0,True,false,2026-12-24T12:21:37Z
+590,wcdnga.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:28Z
+591,behance.net,501-1000,allowed,blocked_status,403,https://www.behance.net/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:25Z
+592,aboutads.info,501-1000,allowed,ok,200,https://youradchoices.com/,34950,228,False,True,False,1,en,False,False,0,,False,False,0,False,,,False,False,True,229,0.0044,True,False,1,0,0,0,True,,2026-12-24T12:21:36Z
+593,ipv4only.arpa,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:05Z
+594,ft.com,501-1000,allowed,blocked_status,403,https://www.ft.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:29Z
+595,deviantart.com,501-1000,allowed,ok,200,https://www.deviantart.com/,1195635,2729,False,True,True,1,en,True,True,1,ImageObject|Organization|WebPage|WebSite,True,True,8,False,max-image-preview:large,,False,False,True,2813,0.0299,True,True,1,1,0,0,True,false,2026-12-24T12:21:31Z
+596,squarespacedns.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:30Z
+597,360yield.com,501-1000,allowed,ok,200,https://ssp.improvedigital.com/login,302564,0,True,True,False,0,,False,False,0,,False,False,0,False,,,False,False,True,9,1.0,True,False,0,0,0,0,False,,2026-12-24T12:21:32Z
+598,uol.com.br,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:35:13Z
+599,shopee.com.br,501-1000,allowed,ok,200,https://shopee.com.br/,203658,0,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,76,1.0,False,False,0,0,0,0,True,false,2026-12-24T12:21:32Z
+600,cloudns.net,501-1000,allowed,ok,200,https://www.cloudns.net/,175876,3812,False,True,True,1,en,True,True,1,ContactPoint|Corporation|ImageObject|OpeningHoursSpecification|PostalAddress,True,False,7,False,"index, follow",,False,False,True,3813,0.0003,True,True,1,1,32,32,True,true,2026-12-24T12:21:32Z
+601,mynetname.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:34Z
+602,slideshare.net,501-1000,allowed,ok,200,https://www.slideshare.net/,477623,922,False,True,True,1,,True,True,4,BreadcrumbList|ContactPoint|ListItem|Organization|SearchAction|WebPage|WebSite,True,True,2,False,index,,False,False,True,932,0.0107,True,True,1,4,0,0,True,,2026-12-24T12:21:35Z
+603,tripadvisor.com,501-1000,allowed,blocked_challenge,403,https://www.tripadvisor.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:39Z
+604,samsungapps.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:17Z
+605,ks-cdn.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:40Z
+606,ieee.org,501-1000,allowed,http_202,202,https://www.ieee.org/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:38Z
+607,mdpi.com,501-1000,allowed,ok,200,https://www.mdpi.com/,742306,6433,False,True,True,1,en,True,True,1,ImageObject|Organization|PostalAddress|ReadAction|WebPage|WebSite,True,True,0,False,"index, follow",,False,False,True,6433,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:21:38Z
+608,unesco.org,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:44Z
+609,sl-reverse.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:39Z
+610,time.com,501-1000,allowed,ok,200,https://time.com/,1299507,2050,False,True,True,1,en,True,True,1,BreadcrumbList|ImageObject|ListItem|Organization|WebPage|WebSite,True,True,4,False,max-image-preview:large,,False,False,True,2065,0.0073,True,True,1,1,0,0,True,true,2026-12-24T12:21:41Z
+611,herokudns.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:41Z
+612,techcrunch.com,501-1000,allowed,ok,200,https://techcrunch.com/,421616,1860,False,True,True,0,en-US,True,True,1,BreadcrumbList|CollectionPage|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|SearchAction|WebSite,True,True,5,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1913,0.0277,True,True,0,1,0,0,True,false,2026-12-24T12:21:39Z
+613,meta.com,501-1000,allowed,ok,200,https://www.meta.com/in/,1006111,70,True,True,True,1,en,True,True,1,Brand|Corporation|ImageObject|Organization|WebPage|WebSite,True,True,6,False,"index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",,False,False,True,868,0.9194,True,True,1,1,0,0,True,false,2026-12-24T12:21:43Z
+614,wix.com,501-1000,allowed,ok,200,https://www.wix.com/,2742694,2295,False,True,True,1,en,True,True,3,Answer|ContactPoint|FAQPage|Organization|Question|VideoObject,True,False,9,False,,,False,False,True,2312,0.0074,True,True,1,3,0,0,True,true,2026-12-24T12:21:45Z
+615,live.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:43Z
+616,vkuser.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:19Z
+617,licdn.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:42Z
+618,dreamhost.com,501-1000,allowed,ok,200,https://www.dreamhost.com/,578515,3187,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,3183,0.0,True,True,1,0,2,295,True,true,2026-12-24T12:21:48Z
+619,iso.org,501-1000,allowed,blocked_challenge,403,https://www.iso.org/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:48Z
+620,intercom.io,501-1000,allowed,ok,200,https://www.intercom.com/,1787559,1898,False,True,True,1,en,True,True,1,BreadcrumbList|ImageObject|ItemList|ListItem|Offer|Organization|Product|QuantitativeValue|SoftwareApplication|UnitPriceSpecification|WebPage|WebSite,True,True,7,False,,"index, follow",False,False,True,1677,0.0,True,True,1,1,0,0,True,,2026-12-24T12:21:44Z
+621,comcast.com,501-1000,allowed,blocked_challenge,403,https://www.xfinity.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:21:48Z
+622,hotjar.com,501-1000,allowed,ok,200,https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection,465850,1159,False,True,True,1,en,True,True,2,Answer|FAQPage|Offer|Organization|Question|SoftwareApplication|WebPage,True,False,2,False,"index,follow",,False,False,True,1630,0.289,True,True,1,2,0,0,True,,2026-12-24T12:21:46Z
+623,rlcdn.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:48Z
+624,icanhazip.com,501-1000,allowed,not_html,200,https://icanhazip.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:46Z
+625,ring.com,501-1000,allowed,ok,200,https://ring.com/,496920,1527,False,True,True,0,en,True,True,2,ContactPoint|EntryPoint|Organization|PostalAddress|SearchAction|WebSite,True,True,6,False,,,False,False,True,3836,0.6019,True,True,0,2,0,31,True,true,2026-12-24T12:21:48Z
+626,bamgrid.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:48Z
+627,sagepub.com,501-1000,allowed,blocked_challenge,403,https://www.sagepub.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:49Z
+628,target.com,501-1000,allowed,ok,200,https://www.target.com/,416215,434,False,True,True,1,en-US,True,True,1,BreadcrumbList|ListItem|WebPage,False,False,0,False,"index, follow",,False,False,True,3454,0.8743,True,True,1,1,0,6,True,true,2026-12-24T12:21:52Z
+629,onetrust.com,501-1000,allowed,ok,200,https://www.onetrust.com/,260801,1160,False,True,True,1,en,True,True,1,BreadcrumbList|ContactPoint|Corporation|ImageObject|ItemList|ListItem|PostalAddress|SiteNavigationElement|WebPage|WebSite,True,True,7,True,"index, follow",,False,False,True,3572,0.6753,True,True,1,1,118,118,True,,2026-12-24T12:21:49Z
+630,gmail.com,501-1000,allowed,ok,200,https://accounts.google.com/v3/signin/identifier?continue=https://mail.google.com/mail/u/0/&emr=1&followup=https://mail.google.com/mail/u/0/&osid=1&passive=1209600&service=mail&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1255960972:1798114909671946,945152,155,False,True,True,1,en-US,False,False,0,,False,False,0,False,,,False,False,True,171,0.0936,True,True,1,0,0,0,True,false,2026-12-24T12:21:49Z
+631,t-s1-msedge.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:52Z
+632,bitrix24.ru,501-1000,allowed,ok,200,https://www.bitrix24.ru/,620959,4032,False,True,True,1,ru,True,True,2,Answer|FAQPage|Organization|Question|SoftwareApplication|WebSite,True,True,7,False,noyaca,,False,False,True,4056,0.0059,True,True,1,2,44,44,True,true,2026-12-24T12:21:54Z
+633,resolver.arpa,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:51Z
+634,amazon.fr,501-1000,allowed,ok,200,https://www.amazon.fr/,1013367,522,False,True,True,0,en-gb,True,True,0,,False,False,0,False,,,False,False,True,1639,0.6815,True,True,0,0,0,0,True,false,2026-12-24T12:21:51Z
+635,ddns.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:17Z
+636,digitalocean.com,501-1000,allowed,ok,200,https://www.digitalocean.com/,350069,2166,False,True,True,1,en,True,True,3,Answer|FAQPage|ImageObject|Organization|Question|WebSite,True,True,6,False,,,False,False,True,2208,0.019,True,True,1,3,0,58,True,true,2026-12-24T12:21:50Z
+637,box.com,501-1000,allowed,ok,200,https://www.box.com/,510443,1200,False,True,True,1,en,True,True,1,Brand|ContactPoint|ImageObject|Organization|PostalAddress,True,False,4,False,,,False,False,True,1202,0.0017,True,True,1,1,0,0,True,false,2026-12-24T12:21:52Z
+638,t-msedge.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:52Z
+639,avito.ru,501-1000,allowed,blocked_status,429,https://www.avito.ru/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:53Z
+640,attn.tv,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:13Z
+641,stackadapt.com,501-1000,allowed,ok,200,https://www.stackadapt.com/,378496,1376,False,True,True,1,en-US,True,True,1,ImageObject|Organization|ReadAction|WebPage|WebSite,True,True,5,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1376,0.0,True,True,1,1,3,3,True,,2026-12-24T12:21:59Z
+642,vercel-dns-3.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:55Z
+643,squarespace.com,501-1000,allowed,ok,200,https://www.squarespace.com/,603291,3798,False,True,True,1,en-US,True,True,3,Answer|FAQPage|HowTo|HowToStep|Question|WebSite,False,True,0,False,,,False,False,True,3827,0.0076,True,True,1,3,0,0,True,true,2026-12-24T12:21:58Z
+644,ups.com,501-1000,allowed,blocked_challenge,200,https://www.ups.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:58Z
+645,accuweather.com,501-1000,allowed,blocked_challenge,403,https://accuweather.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:54Z
+646,optimizely.com,501-1000,allowed,ok,200,https://www.optimizely.com/,123435,520,False,True,True,1,en,True,True,1,ImageObject|Organization|WebSite,True,True,0,False,,,False,False,True,549,0.0528,True,True,1,1,0,0,True,,2026-12-24T12:21:54Z
+647,supabase.co,501-1000,allowed,ok,200,https://supabase.com/,388139,1381,False,True,True,1,en,True,True,4,ContactPoint|ImageObject|Offer|OfferCatalog|Organization|PostalAddress|Service|SoftwareApplication|WebSite,True,True,7,False,,,False,False,True,1383,0.0014,True,True,1,4,0,0,True,true,2026-12-24T12:21:55Z
+648,ikea.com,501-1000,allowed,ok,200,https://www.ikea.com/,205547,1225,False,True,True,1,en,True,True,1,Organization|PostalAddress,True,False,4,False,"index, follow",,False,False,True,1344,0.0885,True,True,1,1,0,0,True,,2026-12-24T12:21:56Z
+649,smaato.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:58Z
+650,vidaahub.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:21:59Z
+651,telegraph.co.uk,501-1000,allowed,http_402,402,https://www.telegraph.co.uk/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:21:58Z
+652,doubleverify.com,501-1000,allowed,ok,200,https://doubleverify.com/,172693,1153,False,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,1507,0.2349,True,True,0,0,0,0,True,,2026-12-24T12:21:56Z
+653,service.gov.uk,501-1000,allowed,ok,200,https://www.gov.uk,85544,723,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,775,0.0671,True,True,1,0,90,90,True,,2026-12-24T12:21:56Z
+654,amazon.ca,501-1000,allowed,ok,200,https://www.amazon.ca/,1056031,529,False,True,True,0,en-ca,True,True,0,,False,False,0,False,,,False,False,True,3858,0.8629,True,True,0,0,0,0,True,false,2026-12-24T12:22:01Z
+655,loc.gov,501-1000,allowed,ok,200,https://www.loc.gov/,78071,936,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,932,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:22:00Z
+656,msidentity.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:02Z
+657,manutouch.com.cn,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:06Z
+658,merriam-webster.com,501-1000,allowed,ok,200,https://www.merriam-webster.com:443/,249253,700,False,True,True,0,en,True,True,3,Organization|SearchAction|WebPage|WebSite,True,True,8,False,,,False,False,True,1408,0.5028,True,True,0,3,0,0,True,false,2026-12-24T12:22:03Z
+659,rfc-editor.org,501-1000,allowed,ok,200,https://www.rfc-editor.org/,183278,328,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,330,0.0061,True,True,1,0,0,0,True,false,2026-12-24T12:22:02Z
+660,gtm-a2b2.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:22Z
+661,cdn20.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:03Z
+662,cbsnews.com,501-1000,allowed,ok,200,https://www.cbsnews.com/,694981,1332,False,True,True,0,en-US,True,True,4,BreadcrumbList|CollectionPage|ContactPoint|ImageObject|ListItem|NewsMediaOrganization|PostalAddress|SearchAction|WebPage|WebSite,True,True,5,False,"index, follow",applebot: nosnippet,False,False,True,1326,0.0,True,True,0,4,0,0,True,false,2026-12-24T12:22:05Z
+663,dyingbirds.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:05Z
+664,nike.com,501-1000,allowed,ok,200,https://www.nike.in/,876496,1205,False,True,True,1,en,True,True,2,ContactPoint|Corporation|EntryPoint|OpeningHoursSpecification|Person|PostalAddress|SearchAction|WebSite,True,True,5,False,"index, follow",,False,False,True,1209,0.0033,True,True,1,2,0,0,True,false,2026-12-24T12:22:06Z
+665,verisign.com,501-1000,allowed,ok,200,https://www.verisign.com/,123127,664,False,True,True,0,en-us,True,True,0,,False,False,0,False,,,False,False,True,781,0.1498,True,True,0,0,0,0,True,false,2026-12-24T12:22:05Z
+666,telephony.goog,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:28Z
+667,inner-active.mobi,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:28Z
+668,usatoday.com,501-1000,allowed,ok,200,https://www.usatoday.com/,237754,558,False,True,True,0,en-US,True,True,1,CreativeWork|ImageObject|NewsMediaOrganization|Organization|PostalAddress|Product|SearchAction|WebPage|WebSite,True,True,3,False,"noodp, noydir, max-image-preview:large","noarchive,nocache",False,False,False,,,,,,,0,,False,,2026-12-24T12:22:11Z
+669,fda.gov,501-1000,allowed,http_404,404,https://www.fda.gov/apology_objects/abuse-detection-apology.html,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:22:11Z
+670,berkeley.edu,501-1000,allowed,ok,200,https://www.berkeley.edu/,75955,966,False,True,True,2,en-US,True,True,1,BreadcrumbList|EntryPoint|ListItem|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,False,True,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,0,0.0,True,True,0,1,0,0,False,,2026-12-24T12:22:11Z
+671,oneme.ru,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:11Z
+672,hicloud.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:12Z
+673,zpath.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:09Z
+674,imrworldwide.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:13Z
+675,bytedns1.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:14Z
+676,tencent.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:33:44Z
+677,enacdn.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:15Z
+678,ui-dns.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:15Z
+679,spectrum.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:45Z
+680,easebar.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:16Z
+681,fontawesome.com,501-1000,allowed,ok,200,https://fontawesome.com/,28189,702,False,True,True,1,en,True,True,1,Organization|WebSite,True,True,3,False,,,False,False,True,1352,0.4808,True,True,1,1,0,31,True,true,2026-12-24T12:22:16Z
+682,binance.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:35:46Z
+683,sberbank.ru,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:33:49Z
+684,jotform.com,501-1000,allowed,ok,200,https://www.jotform.com/,588638,1271,False,True,True,1,en,True,True,2,ContactPoint|Corporation|Person|PostalAddress|WebPage,True,False,12,False,all,,False,False,True,1271,0.0,True,True,1,2,0,0,True,false,2026-12-24T12:22:24Z
+685,elpais.com,501-1000,allowed,ok,200,https://elpais.com/,489070,4920,False,True,True,1,es-ES,True,True,3,BreadcrumbList|CollectionPage|Country|GeoCoordinates|ImageObject|ItemList|ListItem|NewsMediaOrganization|Organization|Place|PostalAddress|SiteNavigationElement|WPFooter|WPHeader|WebSite,True,True,5,False,"index,follow",,False,False,True,4906,0.0,True,True,1,3,0,126,True,false,2026-12-24T12:22:17Z
+686,tubi.io,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:20Z
+687,bidswitch.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:19Z
+688,primevideo.com,501-1000,allowed,ok,200,https://www.primevideo.com/,1526278,662,False,True,True,0,en-us,True,True,1,ItemList|ListItem|Movie|TVSeries,False,False,0,False,,,False,False,True,646,0.0,True,True,0,1,0,0,True,false,2026-12-24T12:22:20Z
+689,cambridge.org,501-1000,allowed,blocked_challenge,403,https://www.cambridge.org/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:23Z
+690,life360.com,501-1000,allowed,ok,200,https://intl.life360.com,121563,371,False,True,True,2,en,True,True,4,AggregateRating|Brand|ContactPoint|ImageObject|Offer|Organization|PostalAddress|SoftwareApplication|WebSite,True,True,9,False,"index,follow",,False,False,True,371,0.0,True,True,2,4,3,3,True,,2026-12-24T12:22:25Z
+691,hstgr.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:33:54Z
+692,gosuslugi.ru,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:58Z
+693,xhamster.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:36:02Z
+694,nintendo.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:29Z
+695,amazon.in,501-1000,allowed,ok,200,https://www.amazon.in/,788320,431,False,True,True,0,en-in,True,True,0,,False,False,0,False,,,False,False,True,23,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:22:28Z
+696,britannica.com,501-1000,allowed,blocked_challenge,403,https://www.britannica.com:443/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:22:27Z
+697,kick.com,501-1000,allowed,ok,200,https://kick.com/,566748,207,False,True,True,1,en,True,True,1,ContactPoint|CreativeWork|Organization|Place|PostalAddress|WebSite,True,True,8,False,"index, follow, nocache, max-video-preview:-1, max-image-preview:large",,False,False,True,831,0.7509,True,True,1,1,0,0,True,false,2026-12-24T12:22:27Z
+698,redhat.com,501-1000,allowed,ok,200,https://www.redhat.com/en,1110623,2285,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,2285,0.0,True,True,1,0,0,51,True,true,2026-12-24T12:22:32Z
+699,spiegel.de,501-1000,allowed,ok,200,https://www.spiegel.de/,1893628,5618,False,True,True,0,de,True,True,1,Organization|SearchAction|WebPage,True,False,3,False,"index, follow, noarchive, noodp",,False,False,True,5666,0.0085,True,True,0,1,0,0,True,false,2026-12-24T12:22:31Z
+700,itch.io,501-1000,allowed,ok,200,https://itch.io/,233857,3353,False,True,True,1,en,False,True,1,Organization|WebSite,True,True,2,False,,,False,False,True,3373,0.0059,True,True,1,1,0,0,True,,2026-12-24T12:22:32Z
+701,alipaydns.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:22Z
+702,free.fr,501-1000,allowed,ok,200,https://www.free.fr/,766914,2131,False,True,True,1,fr,True,True,1,Answer|FAQPage|Question,False,False,0,False,,,False,False,True,4684,0.545,True,True,1,1,0,47,True,false,2026-12-24T12:22:39Z
+703,deepseek.com,501-1000,allowed,ok,200,https://deepseek.com/,115886,222,False,True,True,1,zh-CN,True,True,0,,False,False,0,False,,,False,False,True,121,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:22:29Z
+704,palmplaystore.com,501-1000,allowed,ok,200,https://palmplaystore.com/,434809,633,False,True,False,0,en,False,True,1,WebSite,False,True,0,False,"index, follow",,False,False,True,633,0.0,True,False,0,1,0,0,True,,2026-12-24T12:22:32Z
+705,stripchat.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:36:26Z
+706,fb.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:22:32Z
+707,lemonde.fr,501-1000,allowed,ok,200,https://www.lemonde.fr/,1907309,12022,False,True,True,1,fr,True,True,1,NewsMediaOrganization,True,False,5,False,"max-snippet:-1, max-image-preview:large, max-video-preview:-1",,False,False,True,11353,0.0,True,True,1,1,6,6,True,false,2026-12-24T12:22:39Z
+708,surveymonkey.com,501-1000,allowed,ok,200,https://www.surveymonkey.com/,731015,1153,False,True,True,1,en-US,True,True,1,ContactPoint|Organization,True,False,7,False,"noindex, follow",,True,False,True,1151,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:22:34Z
+709,uber.com,501-1000,allowed,ok,200,https://www.uber.com/in/en/,972165,766,False,True,True,3,en,True,True,0,,False,False,0,False,,,False,False,True,897,0.146,True,True,3,0,0,0,True,false,2026-12-24T12:22:35Z
+710,dnse0.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:36Z
+711,deepl.com,501-1000,allowed,ok,200,https://www.deepl.com/en,329103,974,False,True,True,1,en,True,True,3,Action|ContactPoint|EntryPoint|ImageObject|ItemList|ListItem|Offer|Organization|Place|QuantitativeValue|SoftwareApplication|WebApplication|WebSite,True,True,6,False,index notranslate,,False,False,True,974,0.0,True,True,1,3,7,7,True,false,2026-12-24T12:22:34Z
+712,bandcamp.com,501-1000,allowed,ok,200,https://bandcamp.com/,94608,354,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,2257,0.8432,True,True,1,0,2,68,True,false,2026-12-24T12:22:37Z
+713,python.org,501-1000,allowed,ok,200,https://www.python.org/,51879,983,False,True,True,5,en,False,True,1,SearchAction|WebSite,False,True,0,False,,,False,False,True,1258,0.2186,True,True,5,1,0,0,True,false,2026-12-24T12:22:38Z
+714,outbrain.com,501-1000,allowed,ok,200,https://www.outbrain.com/,25529,693,False,True,True,4,en,True,True,0,,False,False,0,False,,,False,False,True,821,0.1559,True,True,4,0,0,0,True,,2026-12-24T12:22:39Z
+715,asus.com,501-1000,allowed,ok,200,https://www.asus.com/,451980,503,False,True,True,0,en-us,True,True,2,Brand|Corporation|SearchAction|WebSite,True,True,0,False,,,False,False,True,1158,0.5656,True,True,0,2,8,124,True,true,2026-12-24T12:22:42Z
+716,amazon.es,501-1000,allowed,ok,200,https://www.amazon.es/,919347,585,False,True,True,0,en-gb,True,True,0,,False,False,0,False,,,False,False,True,1217,0.5193,True,True,0,0,0,0,True,false,2026-12-24T12:22:44Z
+717,typekit.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:23Z
+718,bugsnag.com,501-1000,allowed,ok,200,https://www.bugsnag.com/,247760,775,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,769,0.0,True,True,1,0,0,0,True,,2026-12-24T12:22:44Z
+719,gumgum.com,501-1000,allowed,ok,200,https://gumgum.com/,644969,1583,False,True,True,1,en,True,True,1,Brand|BreadcrumbList|ContactPoint|EntryPoint|ImageObject|ListItem|Offer|Organization|Place|PostalAddress|PropertyValue|QuantitativeValue|SearchAction|Service|SpeakableSpecification|WebPage|WebSite,True,True,5,False,,,False,False,True,2463,0.3573,True,True,1,1,45,45,True,,2026-12-24T12:22:39Z
+720,apnews.com,501-1000,allowed,blocked_challenge,403,https://apnews.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:22:40Z
+721,wildberries.ru,501-1000,allowed,http_498,498,https://www.wildberries.ru/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:44Z
+722,netflix.net,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:22:45Z
+723,dv.tech,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:23Z
+724,shopeemobile.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:25Z
+725,rings.solutions,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:46Z
+726,zoho.com,501-1000,allowed,blocked_challenge,200,https://www.zoho.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:22:45Z
+727,wpguardian.com,501-1000,allowed,ok,200,https://wpguardian.com/,240623,1803,False,True,True,2,en-US,True,True,1,BreadcrumbList|EntryPoint|ListItem|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,False,True,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1805,0.0011,True,True,2,1,86,86,True,false,2026-12-24T12:22:47Z
+728,quantserve.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:46Z
+729,pinimg.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:22:46Z
+730,wpguardian.io,501-1000,allowed,ok,200,https://wpguardian.com/,240623,1803,False,True,True,2,en-US,True,True,1,BreadcrumbList|EntryPoint|ListItem|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,False,True,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1805,0.0011,True,True,2,1,86,86,True,false,2026-12-24T12:22:51Z
+731,auth0.com,501-1000,allowed,ok,200,https://auth0.com/,446221,2470,False,True,True,1,en,True,True,1,BreadcrumbList|ContactPoint|ListItem|Offer|Organization|PostalAddress|SearchAction|SoftwareApplication|SpeakableSpecification|WebPage|WebSite,True,True,7,False,,,False,False,True,2891,0.1456,True,True,1,1,0,0,True,true,2026-12-24T12:22:47Z
+732,amazon.it,501-1000,allowed,ok,200,https://www.amazon.it/,930161,568,False,True,True,0,en-gb,True,True,0,,False,False,0,False,,,False,False,True,1202,0.5275,True,True,0,0,0,0,True,false,2026-12-24T12:22:49Z
+733,bidr.io,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:52Z
+734,ivi.ru,501-1000,allowed,ok,200,https://www.ivi.tv/,368894,530,False,True,True,0,ru,True,True,1,SearchAction|WebSite,False,True,0,True,,,False,False,True,1002,0.4711,True,True,0,1,0,0,True,false,2026-12-24T12:22:54Z
+735,cookielaw.org,501-1000,allowed,ok,200,https://www.onetrust.com/products/cookie-consent/?redirect=true,165695,852,False,True,True,1,en,True,True,1,AdministrativeArea|AggregateRating|Audience|BreadcrumbList|ContactPoint|Corporation|ImageObject|ListItem|Organization|PostalAddress|Product|SiteNavigationElement|WebPage|WebSite,True,True,9,True,"index, follow",,False,False,True,3264,0.739,True,True,1,1,7,7,True,false,2026-12-24T12:22:52Z
+736,mhverifier.ru,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:34:27Z
+737,anydesk.com,501-1000,allowed,blocked_challenge,403,https://anydesk.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:22:51Z
+738,craigslist.org,501-1000,allowed,ok,200,https://www.craigslist.org/area/chandigarh,54789,546,False,True,True,2,,True,True,1,SearchAction|WebSite,False,True,0,False,,,False,False,True,565,0.0336,True,True,0,1,0,0,True,false,2026-12-24T12:23:05Z
+739,newrelic.com,501-1000,allowed,ok,200,https://newrelic.com/,594918,3654,False,True,True,0,en,True,True,1,ContactPoint|EntryPoint|ImageObject|Organization|SearchAction|WebSite,True,True,5,True,,all,False,False,True,3732,0.0209,True,True,0,1,0,0,True,,2026-12-24T12:22:52Z
+740,adriver.ru,501-1000,allowed,ok,200,https://www.adriver.ru/,85486,113,False,True,False,0,ru-RU,True,False,0,,False,False,0,False,max-image-preview:large,,False,False,True,113,0.0,True,False,0,0,0,0,True,,2026-12-24T12:23:00Z
+741,ya.ru,501-1000,allowed,ok,200,https://ya.ru/?nr=1&redirect_ts=1798114973.00000,471375,70,True,True,True,2,ru,True,True,0,,False,False,0,False,,,False,False,True,57,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:22:55Z
+742,airbnb.com,501-1000,allowed,ok,200,https://www.airbnb.com/,837,0,True,True,False,0,,False,False,0,,False,False,0,False,,,False,False,True,60,1.0,True,True,1,1,0,0,True,false,2026-12-24T12:22:57Z
+743,vecdnlb.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:57Z
+744,cloudinary.com,501-1000,allowed,ok,200,https://cloudinary.com/,375967,1598,False,True,True,1,en,True,True,3,BreadcrumbList|ContactPoint|EntryPoint|ListItem|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,5,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,2471,0.3533,True,True,1,3,0,0,True,true,2026-12-24T12:22:55Z
+745,nel.goog,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:59Z
+746,viber.com,501-1000,allowed,http_202,202,https://www.viber.com:443/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:57Z
+747,agkn.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:58Z
+748,creativecdn.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:22:58Z
+749,shopee.co.id,501-1000,allowed,ok,200,https://shopee.co.id/,203225,0,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,43,1.0,False,False,0,0,0,0,False,false,2026-12-24T12:22:57Z
+750,360.cn,501-1000,allowed,ok,200,https://www.360.cn,93298,2656,False,True,True,0,en,False,False,0,,False,False,0,False,,,False,False,True,606,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:23:04Z
+751,lijit.com,501-1000,allowed,ok,200,https://lijit.com/,3229,46,True,True,False,0,en-US,False,False,0,,False,False,0,False,,,False,False,True,46,0.0,True,False,0,0,0,0,False,,2026-12-24T12:22:59Z
+752,cmediahub.ru,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:02Z
+753,agora.io,501-1000,allowed,ok,200,https://www.agora.io/en/,332724,2598,False,True,True,1,en,True,True,1,ContactPoint|EntryPoint|ImageObject|Organization|PostalAddress|SearchAction|WebSite,True,True,4,False,,,False,False,True,2600,0.0008,True,True,1,1,1,52,True,true,2026-12-24T12:23:03Z
+754,bild.de,501-1000,allowed,ok,200,https://www.bild.de/,769132,3046,False,True,True,0,de,True,True,1,BreadcrumbList|ImageObject|ListItem|NewsMediaOrganization|WebPage,True,False,8,False,"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",,False,False,True,4545,0.3298,True,True,0,1,0,0,True,false,2026-12-24T12:23:03Z
+755,yelp.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:02Z
+756,mediafire.com,501-1000,allowed,blocked_challenge,200,https://www.mediafire.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:23:02Z
+757,hugedomains.com,501-1000,allowed,blocked_challenge,200,https://www.hugedomains.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:23:06Z
+758,homedepot.com,501-1000,allowed,ok,200,https://www.homedepot.com/,964712,460,False,True,True,0,en,True,True,2,ContactPoint|Organization|SearchAction|WebSite,True,True,6,False,,,False,False,True,505,0.0891,True,True,0,2,0,0,True,false,2026-12-24T12:23:03Z
+759,sedo.com,501-1000,allowed,ok,200,https://sedo.com/us/,85511,710,False,True,True,1,en-US,True,False,0,,False,False,0,False,"index, follow",,False,False,True,1388,0.4885,True,True,1,0,0,0,True,,2026-12-24T12:23:06Z
+760,netlify.app,501-1000,allowed,ok,200,https://www.netlify.com/,197986,925,False,True,True,1,en,True,True,1,BreadcrumbList|ContactPoint|ImageObject|ListItem|Offer|Organization|Person|PostalAddress|SoftwareApplication|SpeakableSpecification|WebPage|WebSite,True,True,6,False,,,False,False,True,1507,0.3862,True,True,1,1,4,4,True,true,2026-12-24T12:23:05Z
+761,incapdns.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:07Z
+762,dbankcloud.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:06Z
+763,chess.com,501-1000,allowed,ok,200,https://www.chess.com/,135144,218,False,True,True,1,en-US,True,True,1,ContactPoint|ImageObject|Organization,True,False,11,False,noodp,,False,False,True,218,0.0,True,True,1,1,2,2,True,false,2026-12-24T12:23:08Z
+764,linode.com,501-1000,allowed,ok,200,https://www.linode.com/,161801,1019,False,True,True,1,en,True,True,0,,False,False,0,True,,,False,False,True,2281,0.5533,True,True,1,0,2,2,True,false,2026-12-24T12:23:11Z
+765,lenovo.com,501-1000,allowed,blocked_challenge,403,https://www.lenovo.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:08Z
+766,1rx.io,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:09Z
+767,yahoodns.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:10Z
+768,beget.ru,501-1000,allowed,ok,200,https://beget.com/ru,335759,980,False,True,True,1,ru,True,True,4,BreadcrumbList|GeoCoordinates|ListItem|LocalBusiness|OpeningHoursSpecification|Organization|PostalAddress|WebSite,True,True,9,True,,,False,False,True,980,0.0,True,True,1,4,0,0,True,false,2026-12-24T12:23:12Z
+769,googlezip.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:10Z
+770,ovscdns.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:13Z
+771,wattpad.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:36:27Z
+772,hihonorcloud.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:10Z
+773,independent.co.uk,501-1000,allowed,ok,200,https://www.independent.co.uk/asia,395222,1799,False,True,True,14,en,True,True,1,ImageObject|Organization,True,False,3,False,"max-image-preview:large,max-video-preview:-1",,False,False,True,1802,0.0017,True,True,14,1,0,0,True,,2026-12-24T12:23:10Z
+774,marriott.com,501-1000,allowed,blocked_challenge,403,https://www.marriott.com/default.mi,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:12Z
+775,nikkei.com,501-1000,allowed,ok,200,https://www.nikkei.com:443/,728897,1536,False,True,True,1,ja,True,True,1,WebSite,False,True,0,False,,,False,False,True,1631,0.0582,True,True,1,1,0,0,True,false,2026-12-24T12:23:15Z
+776,safebrowsing.apple,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:14Z
+777,gpcloudservice.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:13Z
+778,shalltry.com,501-1000,allowed,blocked_status,403,https://shalltry.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:12Z
+779,service-now.com,501-1000,allowed,blocked_challenge,403,http://www.servicenow.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:13Z
+780,ssa.gov,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:32Z
+781,cdnhwc1.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:16Z
+782,bodis.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:49Z
+783,prnewswire.com,501-1000,allowed,ok,200,https://www.prnewswire.com/,213656,2630,False,True,True,0,en,True,True,0,,False,False,0,False,"index, follow",,False,False,True,2662,0.012,True,True,0,0,0,0,True,true,2026-12-24T12:23:20Z
+784,samsungosp.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:16Z
+785,globalsign.com,501-1000,allowed,ok,200,https://www.globalsign.com/en,138354,1737,False,True,True,3,en,True,True,2,ContactPoint|ImageObject|Organization|WebSite,True,True,5,False,,,False,False,True,4301,0.5961,True,True,3,2,8,8,True,false,2026-12-24T12:23:20Z
+786,2gis.com,501-1000,allowed,blocked_challenge,200,https://2gis.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:19Z
+787,ovh.net,501-1000,allowed,ok,200,https://proof.ovh.net,37541,608,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,606,0.0,True,True,1,0,0,0,True,,2026-12-24T12:23:24Z
+788,welt.de,501-1000,allowed,ok,200,https://www.welt.de:443/,1488354,4661,False,True,True,1,de,True,True,1,ImageObject|NewsMediaOrganization|WebPage,True,False,5,False,"index,follow,max-image-preview:large",,False,False,True,4714,0.0112,True,True,1,1,0,0,True,false,2026-12-24T12:23:24Z
+789,moloco.com,501-1000,allowed,ok,200,https://www.moloco.com/,147668,1544,False,True,True,1,en,True,True,1,Answer|FAQPage|Question|WebPage,False,False,0,False,,,False,False,True,1484,0.0,True,True,1,1,0,0,True,,2026-12-24T12:23:22Z
+790,dailymail.co.uk,501-1000,allowed,ok,200,https://www.dailymail.com/home/index.html,1002486,13572,False,True,True,1,,True,True,4,CollectionPage|ListItem|NewsArticle|WebSite|itemList,False,True,0,True,,noarchive,False,False,True,13873,0.0217,True,True,1,4,0,0,True,true,2026-12-24T12:23:23Z
+791,cnet.com,501-1000,allowed,ok,200,https://www.cnet.com/,438498,3067,False,True,True,0,en-US,True,True,1,Article|ImageObject|Organization|Person|SearchAction|WebPage|WebSite,True,True,0,False,"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",,False,False,True,3068,0.0003,True,True,0,1,5,5,True,false,2026-12-24T12:23:26Z
+792,jamfcloud.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:25Z
+793,zillow.com,501-1000,allowed,blocked_status,403,https://zillow.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:23Z
+794,wp.pl,501-1000,allowed,ok,200,https://www.wp.pl/,448251,2478,False,True,True,1,pl,True,True,0,,False,False,0,False,"index,follow,max-image-preview:large",,False,False,True,2492,0.0056,True,True,1,0,2,2,True,false,2026-12-24T12:23:25Z
+795,mailchimp.com,501-1000,allowed,ok,200,https://mailchimp.com/,428868,1826,False,True,True,6,en,True,True,2,Corporation|ImageObject|Organization|Service|WebSite,True,True,7,False,"index,follow,archive",,False,False,True,3325,0.4508,True,True,6,2,0,0,True,true,2026-12-24T12:23:23Z
+796,criteo.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:26Z
+797,steamstatic.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:26Z
+798,mckinsey.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:09Z
+799,fbsbx.com,501-1000,allowed,http_404,404,https://fbsbx.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:25Z
+800,bestbuy.com,501-1000,allowed,ok,200,https://www.bestbuy.com/,6683,123,False,True,True,3,en,False,False,0,,False,False,0,False,,,False,False,True,115,0.0,True,True,3,0,0,0,True,false,2026-12-24T12:23:45Z
+801,erome.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:37:13Z
+802,instructure.com,501-1000,allowed,ok,200,https://www.instructure.com/,214718,1959,False,True,True,1,en,True,True,1,Brand|ImageObject|Organization|PostalAddress|WebPage,True,False,4,False,,,False,False,True,3282,0.4031,True,True,1,2,0,0,True,true,2026-12-24T12:23:29Z
+803,crwdcntrl.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:41:16Z
+804,google.co.uk,501-1000,allowed,ok,200,https://www.google.com/,92480,44,True,True,False,0,en-IN,False,False,0,,False,False,0,True,,,False,False,True,44,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:23:28Z
+805,arcgis.com,501-1000,allowed,ok,200,https://www.arcgis.com/index.html,823,0,True,False,False,0,en,False,False,1,WebSite,False,True,0,False,,,False,False,True,63,1.0,True,True,1,1,0,0,True,false,2026-12-24T12:23:30Z
+806,herokuapp.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:35:19Z
+807,rakuten.com,501-1000,allowed,ok,200,https://www.rakuten.com/,920397,1930,False,True,True,1,,True,True,1,SearchAction|WebSite,False,True,0,False,"index, follow",,False,False,True,2017,0.0431,True,True,1,1,0,0,True,false,2026-12-24T12:23:30Z
+808,frontiersin.org,501-1000,allowed,ok,200,https://www.frontiersin.org/,258949,915,False,True,True,1,en,True,True,1,ImageObject|NewsMediaOrganization|SearchAction|WebSite,True,True,3,False,"index, follow",,False,False,True,915,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:23:30Z
+809,px-cloud.net,501-1000,allowed,http_404,404,https://px-cloud.net/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:30Z
+810,discordapp.com,501-1000,allowed,ok,200,https://discord.com/,164192,728,False,True,True,1,en,True,True,3,BreadcrumbList|ContactPoint|ImageObject|ListItem|Organization|SearchAction|WebPage|WebPageElement|WebSite,True,True,5,False,,,False,False,True,728,0.0,True,True,1,3,0,0,True,false,2026-12-24T12:23:32Z
+811,kleinanzeigen.de,501-1000,allowed,blocked_status,403,https://kleinanzeigen.de/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:30Z
+812,kargo.com,501-1000,allowed,ok,200,https://www.kargo.com/,360311,1636,False,True,True,2,en,True,True,2,Organization|PostalAddress|WebPage|WebSite,True,True,2,False,"index, follow index, follow",,False,False,True,2698,0.3936,True,True,1,1,0,0,True,,2026-12-24T12:23:32Z
+813,azure-devices.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:33Z
+814,onlyfans.com,501-1000,allowed,blocked_challenge,200,https://onlyfans.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:32Z
+815,recaptcha.net,501-1000,allowed,http_404,404,https://recaptcha.net/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:32Z
+816,liadm.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:35Z
+817,www.gov.br,501-1000,allowed,ok,200,https://www.gov.br/pt-br,139708,1307,False,True,True,1,pt-br,True,True,2,Organization|SearchAction|WebSite,True,True,0,False,,noimageindex,False,False,True,1307,0.0,True,True,1,2,3,3,True,false,2026-12-24T12:23:37Z
+818,vivo.com.cn,501-1000,allowed,ok,200,https://www.vivo.com.cn/,68746,65,True,True,True,0,zh-CN,True,False,0,,False,False,0,False,,,False,False,True,65,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:23:40Z
+819,ngenix.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:22Z
+820,nbcnews.com,501-1000,allowed,ok,200,https://www.nbcnews.com,1448971,2767,False,True,True,0,en,True,True,3,@id|CollectionPage|Dataset|ImageObject|NewsMediaOrganization|PropertyValue|SearchAction|WebPage|WebSite,True,True,23,False,max-image-preview:large,,False,False,True,3480,0.2049,True,True,0,3,0,0,True,false,2026-12-24T12:23:37Z
+821,disneyplus.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:35Z
+822,contentsquare.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:36Z
+823,teads.tv,501-1000,allowed,ok,200,https://cdn.teads.tv:443/redirect.html,8345,9,True,True,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,9,0.0,True,False,0,0,0,0,False,,2026-12-24T12:23:38Z
+824,sc-cdn.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:38Z
+825,cdnhwc2.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:39Z
+826,imgur.com,501-1000,allowed,ok,200,https://imgur.com/,6675,0,True,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,0,0,0,False,,2026-12-24T12:23:36Z
+827,33across.com,501-1000,allowed,blocked_challenge,403,https://www.33across.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:40Z
+828,sussybaka.store,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:25Z
+829,cpmstar.com,501-1000,allowed,ok,200,https://www.cpmstar.com/,222722,184,False,True,True,2,en,False,True,0,,False,False,0,False,"index, follow",,False,False,True,205,0.1024,True,True,2,0,0,0,True,,2026-12-24T12:23:38Z
+830,adjust.com,501-1000,allowed,blocked_status,429,https://www.adjust.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:38Z
+831,readthedocs.io,501-1000,allowed,ok,200,https://about.readthedocs.com/?ref=app.readthedocs.org,36800,847,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,48,0.0,True,False,1,0,0,0,False,false,2026-12-24T12:23:45Z
+832,allegro.pl,501-1000,allowed,blocked_challenge,403,https://allegro.pl/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:23:40Z
+833,ameblo.jp,501-1000,allowed,ok,200,https://ameblo.jp/,122082,398,False,True,True,1,ja,True,True,0,,False,False,0,False,,,False,False,True,399,0.0025,True,True,1,0,0,0,True,false,2026-12-24T12:23:41Z
+834,people.com,501-1000,allowed,ok,200,https://people.com/,463813,2238,False,True,True,0,en,True,True,1,ImageObject|Organization|Person|PostalAddress|SearchAction|WebPage|Webpage,True,False,11,False,"max-image-preview:large, noarchive",,False,False,True,2216,0.0,True,True,0,1,0,0,True,false,2026-12-24T12:23:43Z
+835,nstld.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:43Z
+836,g.co,501-1000,allowed,ok,200,https://g.co/,2190,56,True,True,False,1,en,False,False,0,,False,False,0,False,,,False,False,True,54,0.0,True,False,1,0,0,0,True,,2026-12-24T12:23:43Z
+837,mixpanel.com,501-1000,allowed,ok,200,https://mixpanel.com/home/,1257142,1799,False,True,True,1,en-US,True,True,1,ContactPoint|ImageObject|Offer|Organization|Person|PostalAddress|SoftwareApplication|WebSite,True,True,8,False,max-image-preview:large,,False,False,True,949,0.0,True,True,1,2,0,0,True,,2026-12-24T12:23:42Z
+838,a-mo.net,501-1000,allowed,ok,200,https://a-mo.net/,337,3,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,3,0.0,False,False,0,0,0,0,False,,2026-12-24T12:23:45Z
+839,usps.com,501-1000,allowed,ok,200,https://www.usps.com/,99297,1164,False,True,True,2,en,True,True,1,ContactPoint|ImageObject|Organization|SearchAction|WebSite,True,True,4,False,,,False,False,True,1201,0.0308,True,True,2,1,0,0,True,false,2026-12-24T12:23:46Z
+840,my.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:46Z
+841,fiverr.com,501-1000,allowed,blocked_challenge,403,https://www.fiverr.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:23:44Z
+842,usda.gov,501-1000,allowed,blocked_challenge,403,https://www.usda.gov/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:49Z
+843,cloudsink.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:47Z
+844,statuspage.io,501-1000,allowed,ok,200,https://www.atlassian.com/software/statuspage,1157317,833,False,True,True,1,en,True,True,1,BreadcrumbList|ListItem|Organization|ReadAction|SoftwareApplication|WebPage|WebSite,True,True,0,False,,,False,False,True,1255,0.3363,True,True,1,1,0,0,True,,2026-12-24T12:23:46Z
+845,sentinelone.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:26Z
+846,digitaloceanspaces.com,501-1000,allowed,ok,200,https://www.digitalocean.com,348890,2166,False,True,True,1,en,True,True,3,Answer|FAQPage|ImageObject|Organization|Question|WebSite,True,True,6,False,,,False,False,True,2208,0.019,True,True,1,3,0,58,True,,2026-12-24T12:23:53Z
+847,houseofshipping.pk,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:50Z
+848,adform.net,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:47Z
+849,livejournal.com,501-1000,allowed,ok,200,https://www.livejournal.com/,651841,215,False,True,True,1,en-us,False,True,0,,False,False,0,True,,,False,False,False,,,,,,,0,,False,,2026-12-24T12:35:57Z
+850,worldbank.org,501-1000,allowed,ok,200,https://www.worldbank.org/ext/en/home,62206,1399,False,True,True,1,en,True,True,1,BreadcrumbList|ContactPoint|EntryPoint|ImageObject|ListItem|Organization|PostalAddress|SearchAction|WebPage|WebSite,True,True,8,False,,,False,False,True,650,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:23:49Z
+851,xvideos.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:37:31Z
+852,focus.de,501-1000,allowed,blocked_challenge,403,https://focus.de/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:47Z
+853,theverge.com,501-1000,allowed,ok,200,https://www.theverge.com/,919518,3450,False,True,True,0,en-US,True,True,2,EntryPoint|ImageObject|NewsMediaOrganization|Person|SearchAction|Thing|WebSite,True,True,7,False,"index,follow",,False,False,True,5634,0.3876,True,True,0,2,0,0,True,false,2026-12-24T12:23:50Z
+854,pexels.com,501-1000,allowed,blocked_challenge,403,https://www.pexels.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:23:49Z
+855,dnse2.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:54Z
+856,imgsmail.ru,501-1000,allowed,ok,200,https://account.mail.ru/login?autologin_exp=v22&autologin_project=home&errorCode=11300&errorText=invalid+user&page=https%3A%2F%2Fmail.ru%2F%3Fautologin%3D1798115037&state=14896750d694476f9ff7d19fa89e0d07,936,0,True,False,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,251,1.0,True,True,0,0,0,0,True,false,2026-12-24T12:23:59Z
+857,discogs.com,501-1000,allowed,blocked_challenge,403,https://www.discogs.com:443/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:56Z
+858,google.com.br,501-1000,allowed,ok,200,https://www.google.com/,92381,44,True,True,False,0,en-IN,False,False,0,,False,False,0,True,,,False,False,True,44,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:23:54Z
+859,seznam.cz,501-1000,allowed,ok,200,https://www.seznam.cz/,1452676,4463,False,True,True,2,cs,True,True,0,,False,False,0,False,,,False,False,True,4516,0.0117,True,True,2,0,0,0,True,,2026-12-24T12:23:57Z
+860,appspot.com,501-1000,allowed,ok,200,https://accounts.google.com/v3/signin/identifier?continue=https://console.cloud.google.com/appengine&followup=https://console.cloud.google.com/appengine&osid=1&passive=1209600&service=cloudconsole&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1172246371:1798115035197513,945341,157,False,True,True,1,en-US,False,False,0,,False,False,0,False,,,False,False,True,173,0.0925,True,True,1,0,0,0,True,,2026-12-24T12:23:55Z
+861,adgrx.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:58Z
+862,mercadolivre.com.br,501-1000,allowed,ok,200,https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fwww.mercadolivre.com.br%2F&tid=2620a6a2-963b-4481-9fb9-072b980ea174,23129,18,True,True,False,0,pt-BR,False,False,0,,False,False,0,False,,,False,False,True,18,0.0,True,False,0,0,35,35,False,,2026-12-24T12:23:58Z
+863,ssl-images-amazon.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:57Z
+864,figma.com,501-1000,allowed,ok,200,https://www.figma.com/,2136222,651,False,True,True,1,en,True,True,1,ContactPoint|Organization,True,False,6,False,,,False,False,True,664,0.0196,True,True,1,1,0,42,True,false,2026-12-24T12:24:01Z
+865,unpkg.com,501-1000,allowed,ok,200,https://unpkg.com/,23222,561,False,True,True,1,en,True,True,1,Organization|WebPage|WebSite,True,True,2,False,,,False,False,True,561,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:23:55Z
+866,turn.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:23:59Z
+867,deloitte.com,501-1000,allowed,ok,200,https://www.deloitte.com/in/en.html,356481,2057,False,True,True,1,en,True,True,3,ImageObject,False,False,0,True,"index, follow, max-image-preview:standard",,False,False,True,2170,0.0521,True,True,1,3,1,391,True,false,2026-12-24T12:24:02Z
+868,me.com,501-1000,allowed,ok,200,https://www.icloud.com/,31867,0,True,True,True,0,en-us,True,True,1,Organization,True,False,0,False,,,False,False,True,146,1.0,True,True,1,1,0,0,True,,2026-12-24T12:24:01Z
+869,flipkart.com,501-1000,allowed,ok,200,https://www.flipkart.com/,1131886,3374,False,True,True,1,en-IN,True,True,1,ContactPoint|Organization,True,False,6,False,,,False,False,True,3342,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:24:00Z
+870,epa.gov,501-1000,allowed,ok,200,https://www.epa.gov/,64787,607,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,864,0.2975,True,True,1,0,0,0,True,false,2026-12-24T12:24:06Z
+871,vtwenty.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:02Z
+872,flurry.com,501-1000,allowed,ok,200,https://www.flurry.com/,94588,1101,False,True,True,1,en,True,False,0,,False,False,0,False,,,False,False,True,1867,0.4103,True,True,1,0,0,0,True,,2026-12-24T12:24:04Z
+873,pendo.io,501-1000,allowed,ok,200,https://www.pendo.io:443/,1000280,1902,False,True,True,2,en-US,True,True,3,Answer|FAQPage|Organization|Question|WebSite,True,True,3,False,"index, follow",,False,False,True,1902,0.0,True,True,1,3,0,48,True,true,2026-12-24T12:23:59Z
+874,sfdc.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:03Z
+875,ebay.de,501-1000,allowed,blocked_status,403,https://www.ebay.de/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:24:01Z
+876,poki.com,501-1000,allowed,ok,200,https://poki.com/,777071,1926,False,True,True,1,en,True,True,1,Brand|ContactPoint|Country|ImageObject|ItemList|ListItem|MobileApplication|Organization|Person|PostalAddress|SearchAction|VideoGame|WebApplication|WebPage|WebSite,True,True,17,False,max-image-preview:large,,False,False,True,2572,0.2512,True,True,1,1,0,0,True,false,2026-12-24T12:24:01Z
+877,bankofamerica.com,501-1000,allowed,ok,200,https://www.bankofamerica.com/,331974,717,False,True,True,1,en-US,True,True,3,Corporation|Organization|WebPage,True,False,0,False,"index, follow",,False,False,True,2216,0.6764,True,True,4,3,0,0,True,false,2026-12-24T12:24:05Z
+878,agoda.com,501-1000,allowed,ok,200,https://www.agoda.com/,249247,0,True,False,False,0,en,False,False,0,,False,False,0,False,,,False,False,True,812,1.0,True,True,1,1,0,0,True,false,2026-12-24T12:24:09Z
+879,ted.com,501-1000,allowed,ok,200,https://www.ted.com/,487528,1750,False,True,True,1,en,True,True,0,,False,False,0,False,"index, follow",,False,False,True,2281,0.2328,True,True,1,0,0,0,True,false,2026-12-24T12:24:02Z
+880,ahacdn.me,501-1000,allowed,ok,200,https://ahacdn.me/,0,0,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,0,0.0,False,False,0,0,0,0,False,,2026-12-24T12:24:06Z
+881,wyzecam.com,501-1000,allowed,ok,200,https://www.wyze.com/,548535,1241,False,True,True,2,en,True,True,2,ContactPoint|GeoCoordinates|OnlineStore|OpeningHoursSpecification|PostalAddress|SearchAction|WebSite,True,True,6,False,,,False,False,True,1482,0.1626,True,True,2,2,0,0,True,true,2026-12-24T12:24:07Z
+882,ebay.co.uk,501-1000,allowed,blocked_status,403,https://www.ebay.co.uk/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:24:06Z
+883,unrulymedia.com,501-1000,allowed,ok,200,https://unrulymedia.com/,78,0,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,False,,,,,,,0,,False,,2026-12-24T12:24:03Z
+884,amazon.com.br,501-1000,allowed,ok,200,https://www.amazon.com.br/,997104,478,False,True,True,0,pt-br,True,True,0,,False,False,0,False,,,False,False,True,2846,0.832,True,True,0,0,0,0,True,false,2026-12-24T12:24:07Z
+885,onetag-sys.com,501-1000,allowed,ok,200,https://onetag-sys.com/,923,18,True,True,False,1,,False,False,0,,False,False,0,False,,,False,False,True,18,0.0,True,False,1,0,0,0,False,,2026-12-24T12:24:05Z
+886,appcenter.ms,501-1000,allowed,ok,200,https://appcenter.ms/,32302,226,False,True,True,1,en,False,False,0,,False,False,0,True,,,False,False,True,227,0.0044,True,True,1,0,0,0,True,,2026-12-24T12:24:08Z
+887,academia.edu,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:24:06Z
+888,smilewanted.com,501-1000,allowed,ok,200,https://www.smilewanted.com/,176206,683,False,True,True,1,fr-FR,True,True,1,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,2,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,683,0.0,True,True,1,1,0,0,True,,2026-12-24T12:24:14Z
+889,pimpbunny.com,501-1000,allowed,ok,200,https://pimpbunny.com/,245891,1271,False,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,1337,0.0494,True,True,0,0,0,0,True,false,2026-12-24T12:24:11Z
+890,biblegateway.com,501-1000,allowed,ok,200,https://www.biblegateway.com/,160813,2321,False,True,True,0,en,True,True,0,,False,False,0,False,,,False,False,True,3863,0.3992,True,True,0,0,0,0,True,false,2026-12-24T12:24:08Z
+891,spamhaus.org,501-1000,allowed,ok,200,https://www.spamhaus.org,638229,670,False,True,True,0,en,True,True,1,ReadAction|WebPage|WebSite,False,True,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,648,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:24:09Z
+892,company-target.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:38Z
+893,amazonalexa.com,501-1000,allowed,ok,200,https://www.amazon.com:443/b?node=210710065011,676617,1873,False,True,True,0,en-us,True,False,0,,False,False,0,False,,,False,False,True,1929,0.029,True,True,0,0,0,0,True,,2026-12-24T12:24:12Z
+894,no-ip.com,501-1000,allowed,ok,200,https://www.noip.com/,199778,2452,False,True,True,1,en,True,True,1,Organization,True,False,4,False,,,False,False,True,2543,0.0358,True,True,1,1,0,0,True,true,2026-12-24T12:24:16Z
+895,networkadvertising.org,501-1000,allowed,ok,200,https://thenai.org/,301687,916,False,True,True,2,en-US,True,True,1,BreadcrumbList|EntryPoint|ListItem|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,False,True,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,916,0.0,True,True,2,1,0,0,True,,2026-12-24T12:24:17Z
+896,ndtv.com,501-1000,allowed,blocked_challenge,403,https://www.ndtv.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:09Z
+897,fwmrm.net,501-1000,allowed,ok,200,https://www.freewheel.com/,70090,770,False,True,True,1,en-US,True,True,1,BreadcrumbList|EntryPoint|ListItem|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,False,True,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,1605,0.5202,True,True,1,1,4,109,True,,2026-12-24T12:24:20Z
+898,pornhub.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:37:42Z
+899,jetbrains.com,501-1000,allowed,ok,200,https://www.jetbrains.com/,329807,1480,False,True,True,1,en,True,True,1,WebPage,False,False,0,False,,,False,False,True,2351,0.3705,True,True,1,1,0,0,True,false,2026-12-24T12:24:11Z
+900,corriere.it,501-1000,allowed,ok,200,https://www.corriere.it/,1039158,7042,False,True,True,1,it-IT,True,True,2,BreadcrumbList|ContactPoint|ImageObject|ItemList|ListItem|NewsArticle|NewsMediaOrganization|Organization|PostalAddress|Thing,True,False,8,False,"index, follow",,False,False,True,7746,0.0909,True,True,1,2,0,0,True,false,2026-12-24T12:24:16Z
+901,paramountplus.com,501-1000,allowed,http_406,406,https://www.paramountplus.com,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:24:14Z
+902,hostedemail.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:15Z
+903,docker.io,501-1000,allowed,ok,200,https://www.docker.com/,403261,1003,False,True,True,1,en-US,True,True,1,Corporation|ImageObject|SearchAction|WebPage|WebSite,True,True,6,False,"follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",,False,False,True,1499,0.3309,True,True,1,1,0,0,True,false,2026-12-24T12:24:16Z
+904,qualtrics.com,501-1000,allowed,ok,200,https://www.qualtrics.com/,525898,1810,False,True,True,1,en,True,True,1,ContactPoint|ImageObject|Organization|PostalAddress|WebSite,True,True,6,False,"index, follow",,False,False,True,3783,0.5215,True,True,1,1,0,0,True,false,2026-12-24T12:24:15Z
+905,classlink.com,501-1000,allowed,ok,200,https://www.classlink.com/,120979,1315,False,True,True,1,en-US,True,True,1,ContactPoint|ImageObject|Offer|Organization|PostalAddress|SoftwareApplication,True,False,5,False,,,False,False,True,1315,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:24:20Z
+906,tiktokw.us,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:17Z
+907,vivoglobal.com,501-1000,allowed,ok,200,https://vivoglobal.com/,2252,9,True,True,False,0,zh,False,False,0,,False,False,0,False,,,False,False,True,9,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:24:17Z
+908,allaboutcookies.org,501-1000,allowed,ok,200,https://allaboutcookies.org/,203674,3532,False,True,True,1,en,True,True,2,ContactPoint|ImageObject|Organization|PostalAddress|SearchAction|WebSite,True,True,8,False,max-image-preview:large,,False,False,True,0,0.0,True,False,0,0,0,0,False,,2026-12-24T12:24:19Z
+909,seedtag.com,501-1000,allowed,ok,200,https://www.seedtag.com/,128206,413,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,2870,0.8561,True,True,1,0,0,0,True,,2026-12-24T12:24:21Z
+910,uk.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:49Z
+911,note.com,501-1000,allowed,ok,200,https://note.com/,115861,34,True,True,True,1,ja-JP,True,True,0,,False,False,0,False,max-image-preview:large,,False,False,True,487,0.9302,True,True,1,0,0,0,True,false,2026-12-24T12:24:18Z
+912,nexusmods.com,501-1000,allowed,blocked_challenge,403,https://www.nexusmods.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:18Z
+913,bund.de,501-1000,allowed,ok,200,https://verwaltung.bund.de/portal/,2703,0,True,True,False,0,en,True,False,0,,False,False,0,False,,,False,False,True,0,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:24:28Z
+914,rustore.ru,501-1000,allowed,ok,200,https://www.rustore.ru/,1231521,2006,False,True,True,1,ru,True,True,1,ContactPoint|ItemList|ListItem|MobileApplication|Offer|Organization|PostalAddress|SearchAction|WebSite,True,True,7,False,"index, follow",,False,False,True,2006,0.0,True,True,1,1,0,0,True,false,2026-12-24T12:24:23Z
+915,princeton.edu,501-1000,allowed,blocked_challenge,403,https://www.Princeton.EDU/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:24:21Z
+916,flashtalking.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:35:53Z
+917,latimes.com,501-1000,allowed,ok,200,https://www.latimes.com:443/,1657203,3830,False,True,True,4,en-US,True,True,1,ImageObject|Organization|WebPage,True,False,0,False,,,False,False,True,3822,0.0,True,True,4,1,0,0,True,false,2026-12-24T12:24:20Z
+918,blizzard.com,501-1000,allowed,ok,200,https://www.blizzard.com/en-us/,169699,602,False,True,True,11,en-US,False,True,1,Organization,True,False,0,False,,,False,False,True,1152,0.4774,True,True,11,1,0,0,True,false,2026-12-24T12:24:26Z
+919,cloudflarestorage.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:14Z
+920,myspace.com,501-1000,allowed,ok,200,https://myspace.com/,248474,4726,False,True,True,7,,True,True,0,,False,False,0,False,,,False,False,True,4748,0.0046,True,True,7,0,0,0,True,,2026-12-24T12:24:21Z
+921,disqus.com,501-1000,allowed,ok,200,https://disqus.com/,6034,0,True,True,True,0,en,False,True,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,0,0,0,False,false,2026-12-24T12:24:22Z
+922,character.ai,501-1000,allowed,ok,200,https://character.ai/,333204,0,True,True,True,0,en-US,False,True,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,0,0,0,False,,2026-12-24T12:24:23Z
+923,hilton.com,501-1000,allowed,ok,200,https://www.hilton.com/,7,1,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,1,0.0,False,False,0,0,0,0,False,false,2026-12-24T12:24:27Z
+924,akamaitech.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:25Z
+925,otto.de,501-1000,allowed,ok,200,https://www.otto.de/,325235,1762,False,True,True,1,de,True,False,1,Organization,True,False,4,False,"index,follow,noodp,noydir",,False,False,True,1658,0.0,True,True,1,1,0,0,True,true,2026-12-24T12:24:24Z
+926,coupang.com,501-1000,allowed,blocked_challenge,403,https://www.coupang.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:23Z
+927,state.gov,501-1000,allowed,blocked_status,403,https://www.state.gov/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:25:59Z
+928,hbr.org,501-1000,allowed,ok,200,https://hbr.org/,346469,1045,False,True,True,1,en,False,True,0,,False,False,0,False,max-image-preview:large,,False,False,True,1150,0.0913,True,True,1,0,0,0,True,false,2026-12-24T12:24:25Z
+929,volcgslb.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:26Z
+930,zoom.com,501-1000,allowed,ok,200,https://www.zoom.com,345761,1919,False,True,True,1,en,True,True,2,ContactPoint|Corporation|ImageObject|Person|PostalAddress|SearchAction|WebPage|WebSite,True,True,9,False,"index,follow",,False,False,True,159,0.0,True,False,1,0,2,0,True,false,2026-12-24T12:24:31Z
+931,repubblica.it,501-1000,allowed,blocked_status,403,https://www.repubblica.it/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,true,2026-12-24T12:24:27Z
+932,alphonso.tv,501-1000,allowed,blocked_challenge,200,https://alphonso.tv/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:28Z
+933,go-mpulse.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:29Z
+934,odoo.com,501-1000,allowed,ok,200,https://www.odoo.com/,106935,912,False,True,True,1,en-US,True,True,1,Organization,True,False,0,False,,,False,False,True,0,0.0,True,True,0,1,0,0,False,false,2026-12-24T12:24:30Z
+935,patreon.com,501-1000,allowed,ok,200,https://www.patreon.com/,335179,808,False,True,True,8,en,False,True,0,,False,False,0,False,,,False,False,True,1473,0.4515,True,True,8,0,0,0,True,false,2026-12-24T12:24:28Z
+936,pikabu.ru,501-1000,allowed,ok,200,https://pikabu.ru/,315726,2093,False,True,True,0,ru,True,True,0,,False,False,0,False,,,False,False,True,2152,0.0274,True,True,0,0,12,12,True,false,2026-12-24T12:24:30Z
+937,privacy-mgmt.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:31Z
+938,msftauth.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:31Z
+939,ctecdn.cn,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:33Z
+940,cootlogix.com,501-1000,allowed,http_404,404,https://cootlogix.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:32Z
+941,genius.com,501-1000,allowed,ok,200,https://genius.com/,306849,596,False,True,True,1,en,False,True,0,,False,False,0,False,,,False,False,True,613,0.0277,True,True,1,0,0,0,True,,2026-12-24T12:24:31Z
+942,themoviedb.org,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:38:01Z
+943,huggingface.co,501-1000,allowed,ok,200,https://huggingface.co/,180585,723,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,721,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:24:31Z
+944,mercadolibre.com.ar,501-1000,allowed,ok,200,https://www.mercadolibre.com.ar/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.ar%2F&tid=2dd56dc6-158e-4675-ae06-f3197c424c22,23118,19,True,True,False,0,es-AR,False,False,0,,False,False,0,False,,,False,False,True,19,0.0,True,False,0,0,34,34,False,,2026-12-24T12:24:34Z
+945,pbs.org,501-1000,allowed,ok,200,https://www.pbs.org/,208809,355,False,True,True,1,en,True,True,1,EntryPoint|Organization|SearchAction,True,False,0,False,,,False,False,True,453,0.2163,True,True,1,1,0,0,True,false,2026-12-24T12:24:34Z
+946,a-msedge.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:35Z
+947,chaturbate.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:38:02Z
+948,perplexity.ai,501-1000,allowed,blocked_challenge,200,https://www.perplexity.ai/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:24:33Z
+949,curseforge.com,501-1000,allowed,blocked_challenge,403,https://www.curseforge.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:36Z
+950,onet.pl,501-1000,allowed,ok,200,https://www.onet.pl/,357815,183,False,True,True,1,pl,True,True,1,ContactPoint|Country|EntryPoint|ImageObject|NewsMediaOrganization|Organization|PostalAddress|SearchAction|WebPage|WebSite,True,True,13,False,,,False,False,True,1845,0.9008,True,True,1,1,0,0,True,false,2026-12-24T12:24:36Z
+951,mayoclinic.org,501-1000,allowed,blocked_challenge,403,https://www.mayoclinic.org/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:37Z
+952,posthog.com,501-1000,allowed,ok,200,https://posthog.com/,1914757,1876,False,True,True,1,en,True,True,2,Offer|Organization|PostalAddress|SoftwareApplication,True,False,3,False,,,False,False,True,2269,0.1732,True,True,1,2,0,0,True,true,2026-12-24T12:24:33Z
+953,leiniao.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:37:05Z
+954,amazon.com.au,501-1000,allowed,ok,200,https://www.amazon.com.au/,845872,381,False,True,True,0,en-au,True,True,0,,False,False,0,False,,,False,False,True,1661,0.7706,True,True,0,0,0,0,True,false,2026-12-24T12:24:40Z
+955,app-ads-services.com,501-1000,allowed,ok,200,https://www.google.com/,92341,44,True,True,False,0,en-IN,False,False,0,,False,False,0,True,,,False,False,True,44,0.0,True,False,0,0,0,0,False,,2026-12-24T12:24:35Z
+956,eu-1-id5-sync.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:30Z
+957,eeroup.com,501-1000,allowed,http_404,404,https://eeroup.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:38Z
+958,hm.com,501-1000,allowed,blocked_challenge,403,https://hm.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:36Z
+959,yandex.com.tr,501-1000,allowed,ok,200,https://yandex.com.tr/,767249,67,True,True,True,0,tr,False,True,0,,False,False,0,False,,,False,False,True,66,0.0,True,True,0,0,0,0,True,false,2026-12-24T12:24:38Z
+960,huffpost.com,501-1000,allowed,ok,200,https://www.huffpost.com/,2942981,1769,False,True,True,1,en,True,True,1,ContactPoint|EntryPoint|ImageObject|ItemList|ListItem|NewsArticle|NewsMediaOrganization|Person|SearchAction|WebPage|WebSite,True,True,6,False,"max-snippet:-1,max-image-preview:large,max-video-preview:-1",,False,False,True,2794,0.3669,True,True,1,1,0,0,True,false,2026-12-24T12:24:39Z
+961,lowes.com,501-1000,allowed,blocked_challenge,200,https://www.lowes.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:37Z
+962,thenai.org,501-1000,allowed,ok,200,https://thenai.org/,301687,916,False,True,True,2,en-US,True,True,1,BreadcrumbList|EntryPoint|ListItem|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,False,True,0,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,2688,0.6592,True,True,2,1,0,0,True,false,2026-12-24T12:24:37Z
+963,xhamster46.desi,501-1000,allowed,ok,200,https://xhamster46.desi/,442930,1454,False,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,1434,0.0,True,True,1,0,0,20,True,false,2026-12-24T12:24:38Z
+964,youku.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:38:18Z
+965,lg.com,501-1000,allowed,ok,200,https://www.lg.com/in/,995342,2276,False,True,True,1,en-IN,True,True,4,BreadcrumbList|EntryPoint|ImageObject|ListItem|Organization|SearchAction|Website,True,False,0,False,"index,follow",,False,False,True,3926,0.4203,True,True,1,4,220,220,True,true,2026-12-24T12:24:40Z
+966,revenuecat.com,501-1000,allowed,ok,200,https://www.revenuecat.com/,676779,1535,False,True,True,1,en,True,True,1,ContactPoint|ImageObject|Organization|Person|WebPage|WebSite,True,True,6,False,,,False,False,True,1552,0.011,True,True,1,1,11,11,True,true,2026-12-24T12:24:40Z
+967,flightradar24.com,501-1000,allowed,ok,200,https://www.flightradar24.com/,276888,57,True,True,True,1,en,True,True,0,,False,False,0,False,,,False,False,True,57,0.0,True,True,1,0,0,0,True,true,2026-12-24T12:24:40Z
+968,xnxx.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:38:27Z
+969,caixa.gov.br,501-1000,allowed,blocked_status,403,https://www.caixa.gov.br/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:47Z
+970,kwcdn.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:43Z
+971,att.net,501-1000,allowed,ok,200,https://currently.att.yahoo.com/,984021,1656,False,True,True,0,en-US,True,True,0,,False,False,0,False,,,False,False,True,1666,0.006,True,True,0,0,0,0,True,,2026-12-24T12:24:53Z
+972,clever.com,501-1000,allowed,ok,200,https://www.clever.com/,138489,709,False,True,False,1,en-US,True,False,0,,False,False,0,False,max-image-preview:large,,False,False,True,709,0.0,True,False,1,0,0,0,True,true,2026-12-24T12:24:43Z
+973,washington.edu,501-1000,allowed,ok,200,https://www.washington.edu/,64602,702,False,True,False,1,en-US,True,True,0,,False,False,0,False,max-image-preview:large,,False,False,True,0,0.0,True,False,0,0,0,0,False,false,2026-12-24T12:24:48Z
+974,jd.com,501-1000,allowed,ok,200,https://global.jd.com,14708,309,False,True,True,0,,False,False,0,,False,False,0,False,,,False,False,True,424,0.2712,True,True,0,0,0,0,True,false,2026-12-24T12:24:48Z
+975,opera-api.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:37:26Z
+976,change.org,501-1000,allowed,ok,200,https://www.change.org/,278648,555,False,True,True,1,en-IN,True,True,1,ContactPoint|ImageObject|Organization,True,False,4,False,,,False,False,True,577,0.0381,True,True,1,1,0,0,True,false,2026-12-24T12:24:53Z
+977,auvik.com,501-1000,allowed,ok,200,https://www.auvik.com/,350073,1645,False,True,True,1,en-US,True,True,2,BreadcrumbList|ContactPoint|EntryPoint|ImageObject|ListItem|Organization|Person|PostalAddress|PropertyValueSpecification|ReadAction|SearchAction|WebPage|WebSite,True,True,8,False,"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",,False,False,True,6695,0.7543,True,True,1,3,0,0,True,false,2026-12-24T12:24:54Z
+978,inkuai.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:54Z
+979,elmundo.es,501-1000,allowed,ok,200,https://www.elmundo.es/,492064,3001,False,True,True,1,es,True,True,1,ContactPoint|ImageObject|NewsMediaOrganization|Organization|Person|PostalAddress,True,False,7,False,"index,follow,max-image-preview:large",,False,False,True,0,0.0,True,True,0,1,0,0,False,false,2026-12-24T12:25:27Z
+980,translate.goog,501-1000,allowed,http_404,404,https://translate.goog/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:57Z
+981,sofascore.com,501-1000,allowed,blocked_status,403,https://sofascore.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:54Z
+982,t-mobile.com,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:38:28Z
+983,costco.com,501-1000,allowed,ok,200,https://www.costco.com/,3416548,629,False,True,True,1,en-us,True,False,0,,False,False,0,False,,,False,False,True,629,0.0,True,True,1,0,0,0,True,false,2026-12-24T12:24:56Z
+984,usgovtrafficmanager.net,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:57Z
+985,office365.us,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:43:29Z
+986,docomo.ne.jp,501-1000,allowed,http_404,404,https://docomo.ne.jp/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:25:00Z
+987,oecd.org,501-1000,allowed,blocked_status,403,https://oecd.org/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:25:09Z
+988,btloader.com,501-1000,disallowed,disallowed,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:24:58Z
+989,ozone.ru,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:31Z
+990,hostgator.com.br,501-1000,allowed,ok,200,https://www.hostgator.com.br/,440730,2395,False,True,True,1,pt-BR,True,True,1,Answer|Brand|ContactPoint|CreativeWork|FAQPage|ImageObject|Organization|PostalAddress|Question|WebPage|WebSite,True,True,6,False,"index,follow",,False,False,True,2212,0.0,True,True,1,1,4,3,True,,2026-12-24T12:25:06Z
+991,presage.io,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:36:31Z
+992,n-tv.de,501-1000,allowed,ok,200,https://www.n-tv.de/,1379406,6700,False,True,True,1,de,True,True,2,BreadcrumbList|ImageObject|ListItem|Organization|WebPage,True,False,0,False,"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",,False,False,True,6714,0.0021,True,True,1,2,0,0,True,false,2026-12-24T12:25:09Z
+993,heytapmobi.com,501-1000,allowed,ok,200,https://heytapmobi.com/,4449,330,False,True,True,1,,False,False,0,,False,False,0,False,,,False,False,True,50,0.0,True,True,1,0,0,0,True,,2026-12-24T12:25:10Z
+994,mps.gov.cn,501-1000,unreachable,robots_unreachable,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:25:11Z
+995,amemv.com,501-1000,allowed,ok,200,https://www.douyin.com?redirect_from=awemv,72914,0,True,False,False,0,,False,False,0,,False,False,0,False,,,False,False,True,0,0.0,True,True,0,0,0,0,False,,2026-12-24T12:25:18Z
+996,trendyol.com,501-1000,allowed,ok,200,https://www.trendyol.com/en/select-country,83053,0,True,True,True,0,tr-TR,False,True,0,,False,False,0,False,,"noindex, nofollow",True,False,True,472,1.0,True,True,0,0,0,0,True,true,2026-12-24T12:25:12Z
+997,ancestry.com,501-1000,allowed,blocked_status,403,https://ancestry.com/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,false,2026-12-24T12:25:10Z
+998,porkbun.com,501-1000,allowed,ok,200,https://porkbun.com/,139731,2064,False,True,True,4,en,True,True,1,ContactPoint|OpeningHoursSpecification|Organization|PostalAddress,True,False,4,False,,,False,False,True,2062,0.0,True,True,4,1,0,0,True,true,2026-12-24T12:25:14Z
+999,max.ru,501-1000,allowed,ok,200,https://max.ru/,43310,161,False,True,True,1,ru,False,True,0,,False,False,0,False,,,False,False,True,165,0.0242,True,True,1,0,0,0,True,false,2026-12-24T12:25:12Z
+1000,sendgrid.net,501-1000,allowed,http_404,404,https://sendgrid.net/,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-12-24T12:25:14Z

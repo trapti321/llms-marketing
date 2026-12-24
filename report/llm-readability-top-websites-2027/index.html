@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Can AI Read the Web? LLM Readability of Top 1,000 Sites</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0C1322">
+  <link rel="canonical" href="https://llmsmarketing.com/report/llm-readability-top-websites-2027/">
+  <meta name="description" content="Original study of the top 1,000 websites: on 18.1% of homepages most text needs JavaScript, 18.1% serve under 100 words and 43.6% have Organization schema.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/report/llm-readability-top-websites-2027/">
+  <meta property="og:title" content="Can AI Read the Web? LLM Readability of the Top 1,000 Websites (2027)">
+  <meta property="og:description" content="We fetched the top 1,000 websites without JavaScript, as AI crawlers do, then rendered them in Chrome. How much text is hidden, and who publishes entity data. Dataset included.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/reports/llm-readability-top-websites-2027.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Illustration of a web page in a browser window where only some content blocks are visible to a scanning AI eye and the rest are dashed outlines">
+  <meta property="article:published_time" content="2026-12-24">
+  <meta property="article:modified_time" content="2026-12-24">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Can AI Read the Web? LLM Readability of the Top 1,000 Websites (2027)">
+  <meta name="twitter:description" content="We fetched the top 1,000 websites without JavaScript, as AI crawlers do, then rendered them in Chrome. How much text is hidden, and who publishes entity data. Dataset included.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/reports/llm-readability-top-websites-2027.jpg">
+  <meta name="twitter:image:alt" content="Illustration of a web page in a browser window where only some content blocks are visible to a scanning AI eye and the rest are dashed outlines">
+  <link rel="preload" as="image" href="/assets/images/reports/llm-readability-top-websites-2027.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261224a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Report",
+      "@id": "https://llmsmarketing.com/report/llm-readability-top-websites-2027/#report",
+      "headline": "Can AI Read the Web? LLM Readability of the Top 1,000 Websites (2027)",
+      "name": "Can AI Read the Web? LLM Readability of the Top 1,000 Websites (2027)",
+      "alternativeHeadline": "How much of the world's most popular homepages an AI crawler can read without running JavaScript, and how many publish the entity data language models use",
+      "description": "Original study of the top 1,000 websites: on 18.1% of homepages most text needs JavaScript, 18.1% serve under 100 words and 43.6% have Organization schema.",
+      "abstract": "Large language model (LLM) products such as ChatGPT search, Claude and Perplexity read the web through crawlers, and independent measurements suggest most of those crawlers do not execute JavaScript. That makes the raw HTML a website sends, before any script runs, the version of the page many AI systems actually see. This report measures how readable the world's most popular websites are in that form. On December 24, 2026, we requested the homepage of each of the top 1,000 domains in the Tranco list (ID 8PNVV) with an honest research user agent, honoring robots.txt, and parsed the raw HTML. We then loaded each homepage in headless Chrome and compared the text present before and after JavaScript. 486 domains served an HTML homepage; 345 had no reachable website, 101 blocked our request and 32 disallowed it in robots.txt. On 78 of 431 rendered homepages (18.1%), half or more of the text appears only after JavaScript runs, and on 36 (8.4%) at least 90% does. Across all 431, 23.5% of words are added by JavaScript, but the median homepage adds only 3.4%, so the problem is concentrated rather than universal. Basic metadata is strong: 96.5% have a title and 85.2% a meta description in raw HTML. Entity data is weaker: 52.9% include any JSON-LD, 43.6% Organization schema and 35.0% sameAs links. The most popular sites are the most JavaScript dependent. We publish the full site-level dataset under CC BY 4.0.",
+      "reportNumber": "LLMM-RR-2026-04",
+      "genre": "Original research",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-readability-top-websites-2027.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-readability-top-websites-2027-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-readability-top-websites-2027-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-readability-fetch-outcomes-2027.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-readability-js-share-2027.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-readability-html-signals-2027.jpg",
+          "width": 1600,
+          "height": 960
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/reports/llm-readability-by-rank-2027.jpg",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "wordCount": 5609,
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/report/llm-readability-top-websites-2027/"
+      },
+      "isPartOf": {
+        "@id": "https://llmsmarketing.com/report/#webpage"
+      },
+      "keywords": [
+        "LLM readability",
+        "AI crawlers JavaScript",
+        "server-side rendering",
+        "raw HTML",
+        "structured data",
+        "Organization schema",
+        "sameAs",
+        "generative engine optimization"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Web crawler"
+        },
+        {
+          "@type": "Thing",
+          "name": "JavaScript"
+        },
+        {
+          "@type": "Thing",
+          "name": "Server-side rendering"
+        },
+        {
+          "@type": "Thing",
+          "name": "Structured data"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative engine optimization"
+        }
+      ],
+      "isBasedOn": {
+        "@id": "https://llmsmarketing.com/report/llm-readability-top-websites-2027/#dataset"
+      },
+      "citation": [
+        "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+        "https://developers.google.com/search/docs/appearance/structured-data/organization",
+        "https://llmstxt.org/",
+        "https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/",
+        "https://www.rfc-editor.org/rfc/rfc9309.html",
+        "https://www.ndss-symposium.org/ndss-paper/tranco-a-research-oriented-top-sites-ranking-hardened-against-manipulation/",
+        "https://developers.openai.com/api/docs/bots",
+        "https://docs.perplexity.ai/guides/bots",
+        "https://docs.python.org/3/library/urllib.robotparser.html",
+        "https://tranco-list.eu/list/8PNVV",
+        "https://almanac.httparchive.org/en/2024/structured-data",
+        "https://vercel.com/blog/the-rise-of-the-ai-crawler"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "affiliation": {
+          "@id": "https://llmsmarketing.com/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://llmsmarketing.com/report/llm-readability-top-websites-2027/#dataset",
+      "name": "LLM readability of homepages, Tranco top 1,000 websites (December 2026)",
+      "description": "Site-level dataset for the top 1,000 domains in Tranco list 8PNVV, collected December 24, 2026: fetch outcome under an honest research user agent with robots.txt honored, raw HTML word count and metadata signals (title, meta description, H1 count, language, canonical, Open Graph, JSON-LD types, Organization schema, sameAs, microdata, robots directives), rendered word count in headless Chrome and the share of text that appears only after JavaScript runs.",
+      "url": "https://llmsmarketing.com/report/llm-readability-top-websites-2027/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      },
+      "datePublished": "2026-12-24",
+      "temporalCoverage": "2026-12-24",
+      "inLanguage": "en-US",
+      "keywords": [
+        "AI crawlers",
+        "JavaScript rendering",
+        "structured data",
+        "Organization schema",
+        "Tranco"
+      ],
+      "variableMeasured": [
+        "fetch_status",
+        "raw_words",
+        "rendered_words",
+        "js_only_word_share",
+        "has_title",
+        "has_meta_description",
+        "h1_count",
+        "jsonld_types",
+        "has_organization_schema",
+        "sameas_count"
+      ],
+      "isBasedOn": "https://tranco-list.eu/list/8PNVV",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://llmsmarketing.com/assets/data/llm-readability-2027.csv"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://llmsmarketing.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reports",
+          "item": "https://llmsmarketing.com/report/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "LLM Readability of the Top 1,000 Websites",
+          "item": "https://llmsmarketing.com/report/llm-readability-top-websites-2027/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can ChatGPT and other AI crawlers read JavaScript?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Independent measurement suggests most cannot. Vercel and MERJ reported in December 2024 that OpenAI's crawlers (GPTBot, OAI-SearchBot and ChatGPT-User), ClaudeBot, PerplexityBot, Meta's and ByteDance's crawlers did not render JavaScript, while Gemini uses Google's rendering infrastructure. OpenAI, Anthropic and Perplexity do not document JavaScript rendering for their crawlers, so the safe assumption is that content must be in the raw HTML."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much website content is hidden from AI crawlers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In our crawl of the Tranco top 1,000, 23.5% of all homepage words across 431 rendered sites appeared only after JavaScript ran. The problem is concentrated: on 18.1% of homepages (78 of 431) half or more of the text needs JavaScript, while the median homepage adds only 3.4%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What percentage of top websites use structured data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "52.9% of the 486 homepages we analyzed include at least one JSON-LD block in their raw HTML, 43.6% include Organization schema (or a subtype) and 35.0% include sameAs links to other profiles. Only 34.8% have both Organization schema and sameAs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Google need server-side rendering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google says Googlebot queues pages for rendering and uses a headless Chromium to execute JavaScript. Google also says server-side or pre-rendering is still a great idea because it makes sites faster and not all bots can run JavaScript."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is structured data required for AI search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for Google. Google says structured data isn't required for generative AI search and there is no special schema.org markup to add, though it recommends continuing to use it as part of SEO. Organization schema and sameAs still give any system a clear, machine-readable statement of who a brand is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I check what AI crawlers see on my site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fetch your page without JavaScript, for example with curl or by viewing the page source rather than the inspected DOM, and check that your main text, title, meta description, H1 and JSON-LD are present. Compare it with the rendered page; anything that appears only after rendering may be invisible to crawlers that do not run JavaScript."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/bigcommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>BigCommerce SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/chatgpt-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>ChatGPT SEO Agency</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/google-ai-mode-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Google AI Mode Optimization</strong></a><a href="/services/entity-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Entity Optimization</strong></a><a href="/services/ai-visibility-tracking/" class="nav-dd-link nav-dd-link--compact"><strong>AI Visibility Tracking</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a><a href="/seo-for-architecture-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Architecture Firms</strong></a><a href="/seo-for-cosmetic-dentists/" class="nav-dd-link nav-dd-link--compact"><strong>Cosmetic Dentists</strong></a><a href="/seo-for-logistics-companies/" class="nav-dd-link nav-dd-link--compact"><strong>Logistics Companies</strong></a><a href="/geo-for-family-law-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Family Law Firms</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="post-detail-container report-page">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/report/">Reports</a> <span aria-hidden="true">/</span> <span aria-current="page">LLM Readability of the Top 1,000 Websites</span></nav>
+      <span class="report-type">Original research · No. 04</span>
+      <h1>Can AI Read the Web? LLM Readability of the Top 1,000 Websites (2027)</h1>
+      <p class="report-subtitle">How much of the world's most popular homepages an AI crawler can read without running JavaScript, and how many publish the entity data language models use</p>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-24">December 24, 2026</time></span> <span class="pd-item"><b>Last update:</b> <time datetime="2026-12-24">December 24, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">24 min read</span>
+      </div>
+      <p class="report-affil">LLM's Marketing, New York, NY, United States · Correspondence: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+      <dl class="report-info">
+        <div><dt>Report type</dt><dd>Original research</dd></div>
+        <div><dt>Sample</dt><dd>Tranco top 1,000 domains</dd></div>
+        <div><dt>Data collected</dt><dd>December 24, 2026</dd></div>
+        <div><dt>Report no.</dt><dd>LLMM-RR-2026-04</dd></div>
+      </dl>
+      <div class="report-actions">
+        <a href="#cite-this-report" class="btn btn-secondary">Cite this report</a>
+        <button type="button" class="btn btn-secondary report-print">Download PDF</button>
+        <a href="#references" class="btn btn-secondary">References (14)</a>
+        <a href="/assets/data/llm-readability-2027.csv" class="btn btn-secondary" download>Download dataset (CSV)</a>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-readability-top-websites-2027%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-readability-top-websites-2027%2F&amp;text=Can%20AI%20Read%20the%20Web%3F%20LLM%20Readability%20of%20the%20Top%201%2C000%20Websites%20%282027%29" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-readability-top-websites-2027%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Can%20AI%20Read%20the%20Web%3F%20LLM%20Readability%20of%20the%20Top%201%2C000%20Websites%20%282027%29&amp;body=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-readability-top-websites-2027%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/report/llm-readability-top-websites-2027/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture>
+          <source srcset="/assets/images/reports/llm-readability-top-websites-2027.webp" type="image/webp">
+          <img src="/assets/images/reports/llm-readability-top-websites-2027.jpg" alt="Illustration of a web page in a browser window where only some content blocks are visible to a scanning AI eye and the rest are dashed outlines" width="1600" height="900" fetchpriority="high" decoding="async" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border);">
+        </picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Contents</summary>
+          <ol class="toc-plain">
+          <li><a href="#introduction">1. Introduction</a></li>
+          <li><a href="#background">2. Background</a></li>
+          <li><a href="#methodology">3. Methodology</a></li>
+          <li><a href="#findings">4. Findings</a></li>
+          <li><a href="#discussion">5. Discussion</a></li>
+          <li><a href="#recommendations">6. What site owners should do</a></li>
+          <li><a href="#limitations">7. Limitations</a></li>
+          <li><a href="#conclusion">8. Conclusion</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#use-our-data">Use our data</a></li>
+          <li><a href="#declarations">Declarations</a></li>
+          <li><a href="#references">References</a></li>
+          <li><a href="#cite-this-report">Cite this report</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free review and more research">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free AI readability check</span>
+            <p class="rail-title">Can AI crawlers read your key pages?</p>
+            <p class="rail-text">We will compare what your pages show with and without JavaScript, and check the entity data AI systems use to describe your brand.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-report" class="rail-link">Or get a written review <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Related reading</p>
+            <ul class="rail-list">
+            <li><a href="/report/">All reports, trends and insights</a></li>
+            <li><a href="/report/llm-crawler-access-llms-txt-2026/">AI Crawler Access and llms.txt Adoption (Report No. 02)</a></li>
+            <li><a href="/blog/schema-entity-optimization-llms/">Schema and Entity Optimization for LLMs</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <p class="define-answer"><strong>Short answer:</strong> In our December 2026 crawl of the Tranco top 1,000, 486 domains served an HTML homepage. On 18.1% of the 431 homepages we could render, half or more of the visible text appears only after JavaScript runs, and on 8.4% it is 90% or more. 18.1% of homepages contain fewer than 100 words in their raw HTML. Titles are nearly universal (96.5%), but only 43.6% publish Organization schema and 35.0% list sameAs profiles.</p>
+
+      <section class="report-abstract" aria-labelledby="abstract">
+        <h2 id="abstract">Abstract</h2>
+        <p>Large language model (LLM) products such as ChatGPT search, Claude and Perplexity read the web through crawlers, and independent measurements suggest most of those crawlers do not execute JavaScript. That makes the raw HTML a website sends, before any script runs, the version of the page many AI systems actually see. This report measures how readable the world's most popular websites are in that form. On December 24, 2026, we requested the homepage of each of the top 1,000 domains in the Tranco list (ID 8PNVV) with an honest research user agent, honoring robots.txt, and parsed the raw HTML. We then loaded each homepage in headless Chrome and compared the text present before and after JavaScript. 486 domains served an HTML homepage; 345 had no reachable website, 101 blocked our request and 32 disallowed it in robots.txt. On 78 of 431 rendered homepages (18.1%), half or more of the text appears only after JavaScript runs, and on 36 (8.4%) at least 90% does. Across all 431, 23.5% of words are added by JavaScript, but the median homepage adds only 3.4%, so the problem is concentrated rather than universal. Basic metadata is strong: 96.5% have a title and 85.2% a meta description in raw HTML. Entity data is weaker: 52.9% include any JSON-LD, 43.6% Organization schema and 35.0% sameAs links. The most popular sites are the most JavaScript dependent. We publish the full site-level dataset under CC BY 4.0.</p>
+      </section>
+
+      <div class="report-keywords">
+        <span class="report-keywords-label">Keywords</span>
+        <ul>
+          <li>LLM readability</li>
+          <li>AI crawlers JavaScript</li>
+          <li>server-side rendering</li>
+          <li>raw HTML</li>
+          <li>structured data</li>
+          <li>Organization schema</li>
+          <li>sameAs</li>
+          <li>generative engine optimization</li>
+        </ul>
+      </div>
+
+      <section class="report-highlights" aria-labelledby="key-findings">
+        <h2 id="key-findings">Key findings</h2>
+        <ol>
+          <li><strong>Half the list is not a website:</strong> only 486 of the Tranco top 1,000 domains served an HTML homepage to an honest research crawler; 345 had no reachable website, 101 blocked the request and 32 disallowed it in robots.txt.</li>
+          <li><strong>JavaScript holds most of the text on nearly 1 in 5 homepages:</strong> on 78 of 431 rendered homepages (18.1%), half or more of the visible text appears only after JavaScript runs, and on 36 (8.4%) at least 90% does.</li>
+          <li><strong>The problem is concentrated, not universal:</strong> 23.5% of all words across the 431 homepages are added by JavaScript, but the median homepage adds only 3.4%, and 58.9% add less than a tenth.</li>
+          <li><strong>Nearly 1 in 5 homepages is almost empty without JavaScript:</strong> 88 of 486 homepages (18.1%) contain fewer than 100 words of visible text in their raw HTML, and 38 (7.8%) contain none.</li>
+          <li><strong>Basic metadata is in good shape:</strong> 96.5% of homepages have a title, 90.1% declare a language and 85.2% have a meta description in raw HTML, and these rarely depend on JavaScript (titles appear only after rendering on 2.1%).</li>
+          <li><strong>Entity data is thin:</strong> 52.9% of homepages include any JSON-LD, 43.6% include Organization schema and 35.0% include sameAs links; only 34.8% have Organization schema and sameAs together.</li>
+          <li><strong>Headings are inconsistent:</strong> 56.0% of homepages have exactly one H1 in raw HTML, 33.5% have none and 10.5% have more than one.</li>
+          <li><strong>The most popular sites rely on JavaScript most:</strong> in ranks 1 to 100, 28.3% of rendered homepages (13 of 46) need JavaScript for half or more of their text, against 16.6% in ranks 101 to 500 and 17.1% in ranks 501 to 1,000.</li>
+        </ol>
+      </section>
+
+      <h2 id="introduction">1. Introduction</h2>
+
+      <p>When someone asks ChatGPT, Claude or Perplexity a question that needs current information, the product often fetches web pages and builds its answer from what it reads. What it reads is not necessarily what a person sees. A browser downloads a page, runs its JavaScript and shows the finished result. A crawler that does not run JavaScript sees only the HTML the server sent, which on a modern web application can be little more than an empty container and a list of scripts.</p>
+
+      <p>Search engines solved this years ago: Google renders pages in a headless browser before indexing them (<a href="#ref-3">Google, n.d.-b</a>). The newer AI crawlers are a different story. The best public evidence, a December 2024 analysis by Vercel and MERJ, found that none of the major AI crawlers it observed rendered JavaScript, with the notable exception of Gemini, which uses Google's infrastructure (<a href="#ref-14">Zecchini et al., 2024</a>). If that still holds, every piece of content that depends on JavaScript is a piece of content those systems may never read.</p>
+
+      <p>This report measures how much that matters on the world's most popular websites. It addresses three research questions:</p>
+      <ul>
+        <li><strong>RQ1.</strong> How much of a top website's homepage text is present in the raw HTML, and how much appears only after JavaScript runs?</li>
+        <li><strong>RQ2.</strong> How often do top homepages include the basic signals a machine needs to understand a page (title, meta description, language, headings) without JavaScript?</li>
+        <li><strong>RQ3.</strong> How often do they publish machine-readable entity data, such as Organization schema and sameAs links, that helps AI systems identify the brand behind the site?</li>
+      </ul>
+
+      <p>It is the fourth report in our <a href="/report/">reports, trends and insights hub</a> and a companion to <a href="/report/llm-crawler-access-llms-txt-2026/">Report No. 02 on AI crawler access and llms.txt</a>, which looked at whether AI crawlers are allowed in (<a href="#ref-6">Kazmi, 2026</a>). This study asks what they find once they are. Like Report No. 02, it is built entirely on data we collected ourselves, and the dataset is free to download.</p>
+
+      <h2 id="background">2. Background</h2>
+
+      <h3 id="how-ai-crawlers-fetch">2.1 What AI crawlers are documented to do</h3>
+
+      <p>The major AI companies document what their crawlers are for, but not how they process pages. OpenAI describes GPTBot as the crawler for content that "may be used in training" its foundation models and OAI-SearchBot as the crawler used "to surface websites in search results in ChatGPT's search features" (<a href="#ref-9">OpenAI, n.d.</a>). Anthropic describes ClaudeBot as collecting content for model training and Claude-SearchBot as indexing content to improve search results (<a href="#ref-1">Anthropic, n.d.</a>). Perplexity documents PerplexityBot and Perplexity-User (<a href="#ref-10">Perplexity, n.d.</a>). None of these pages, as retrieved on December 24, 2026, says whether the crawlers execute JavaScript. Their silence is not evidence either way, which is why independent measurement matters.</p>
+
+      <h3 id="javascript-evidence">2.2 Evidence on JavaScript rendering</h3>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 1. What each source says about JavaScript rendering</caption>
+          <thead>
+            <tr><th scope="col">Source</th><th scope="col">What it says</th><th scope="col">What it does not say</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Vercel and MERJ (December 2024)</th><td>"None of the major AI crawlers currently render JavaScript," naming OpenAI's three crawlers, ClaudeBot, Meta-ExternalAgent, Bytespider and PerplexityBot. ChatGPT and Claude crawlers fetch JavaScript files but "don't execute them." Gemini uses Googlebot's infrastructure and renders fully; AppleBot also renders (<a href="#ref-14">Zecchini et al., 2024</a>).</td><td>It is based on traffic to nextjs.org, the Vercel network and two job sites, and it is two years old. Crawler behavior may have changed since.</td></tr>
+            <tr><th scope="row">Google Search Central</th><td>Googlebot queues pages for rendering, and "a headless Chromium renders the page and executes the JavaScript." Google adds that server-side or pre-rendering "is still a great idea" because "not all bots can run JavaScript" (<a href="#ref-3">Google, n.d.-b</a>).</td><td>It describes Google Search only, not other companies' crawlers.</td></tr>
+            <tr><th scope="row">OpenAI, Anthropic and Perplexity documentation</th><td>Each describes the purpose of its crawlers and how to control them with robots.txt (<a href="#ref-9">OpenAI, n.d.</a>; <a href="#ref-1">Anthropic, n.d.</a>; <a href="#ref-10">Perplexity, n.d.</a>).</td><td>None says whether its crawlers render JavaScript.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Our study does not observe AI crawlers directly. Instead, it takes the documented gap at face value and measures its size: how much of each homepage a crawler would miss if it reads only raw HTML.</p>
+
+      <h3 id="structured-data-background">2.3 Structured data and entities</h3>
+
+      <p>Structured data in JSON-LD is the most direct way for a site to state facts about itself in a form machines can parse. Google's Organization documentation shows how a site can describe its name, logo and contact details and use <code>sameAs</code> to point to the same organization's profiles elsewhere (<a href="#ref-4">Google, n.d.-c</a>). Google is also clear that "structured data isn't required for generative AI search, and there's no special schema.org markup you need to add," while recommending that sites keep using it as part of SEO (<a href="#ref-2">Google, n.d.-a</a>). Google's broader position on AI search is that optimizing for it "is optimizing for the search experience, and thus still SEO" (<a href="#ref-2">Google, n.d.-a</a>). For context on prevalence, the 2024 Web Almanac found JSON-LD on 41% of pages across its much larger crawl (<a href="#ref-13">Volpini, 2024</a>). For a practical guide, see our post on <a href="/blog/schema-entity-optimization-llms/">schema and entity optimization for LLMs</a>.</p>
+
+      <h2 id="methodology">3. Methodology</h2>
+
+      <h3 id="sample">3.1 Sample</h3>
+
+      <p>We used the same population as Report No. 02: the top 1,000 domains of Tranco list 8PNVV (<a href="#ref-12">Tranco, 2026</a>), a research-oriented ranking designed to be hard to manipulate (<a href="#ref-8">Le Pochat et al., 2019</a>). Tranco ranks registrable domains, not websites, so the list includes CDN, API and advertising hostnames that serve no homepage. We report those openly rather than replacing them, so every percentage below states its denominator.</p>
+
+      <h3 id="data-collection">3.2 Data collection and ethics</h3>
+
+      <ul>
+        <li><strong>One request per homepage.</strong> On December 24, 2026, we requested <code>https://&lt;domain&gt;/</code> for each domain, following redirects and recording the final URL. Requests used a 15-second timeout, one retry and about 16 parallel connections. Domains that timed out or failed TLS were retried once more with a 30-second timeout.</li>
+        <li><strong>Honest user agent.</strong> Every request identified itself as <code>LLMsMarketingResearch/1.0 (+https://llmsmarketing.com/report/)</code>. We did not impersonate GPTBot, Googlebot or any other crawler.</li>
+        <li><strong>robots.txt honored.</strong> Before each homepage request we fetched robots.txt and checked whether our user agent (or the wildcard group) may fetch <code>/</code>, using Python's <code>urllib.robotparser</code> (<a href="#ref-11">Python Software Foundation, n.d.</a>). Following RFC 9309, we treated a 4xx robots.txt as permission and a server or network error as "complete disallow" (<a href="#ref-7">Koster et al., 2022</a>).</li>
+        <li><strong>No bypassing.</strong> We did not attempt to solve CAPTCHAs or bot challenges. Responses that were challenge pages (for example Cloudflare's "Just a moment" interstitial) or HTTP 401, 403 or 429 were recorded as blocked and excluded from content metrics.</li>
+        <li><strong>Rendering.</strong> We then loaded every successfully fetched homepage in headless Chrome with the same user agent, a 1366 by 900 viewport and no logged-in state, waited for the load event and for network activity to settle (up to 20 seconds), and saved the rendered DOM.</li>
+      </ul>
+
+      <h3 id="definitions">3.3 Definitions</h3>
+
+      <ul>
+        <li><strong>Raw words:</strong> words of visible text in the HTML as served, excluding <code>script</code>, <code>style</code>, <code>noscript</code>, <code>template</code>, <code>svg</code> and the document head. Text inside elements whose id or class marks a cookie consent banner (for example OneTrust or Didomi containers) is excluded from both raw and rendered counts, unless the element holds more than 400 words.</li>
+        <li><strong>Rendered words:</strong> the same count applied to the DOM after JavaScript ran.</li>
+        <li><strong>JavaScript-only share:</strong> (rendered words minus raw words) divided by rendered words, with negative values set to zero.</li>
+        <li><strong>Near-empty raw HTML:</strong> fewer than 100 raw words.</li>
+        <li><strong>Organization schema:</strong> a JSON-LD node typed Organization or a common subtype (Corporation, NewsMediaOrganization, OnlineStore, OnlineBusiness, LocalBusiness, EducationalOrganization, GovernmentOrganization or NGO). <strong>sameAs:</strong> at least one sameAs URL anywhere in the page's JSON-LD.</li>
+      </ul>
+
+      <h3 id="response-rates">3.4 Response rates and evidence grade</h3>
+
+      <p>Of the 1,000 domains, 486 served an HTML homepage and form the main sample (n = 486). Of these, 482 rendered successfully in Chrome; we excluded 51 where the rendered page held fewer than 50 words (shadow DOM content, app shells or pages that showed our headless browser something different), leaving <strong>n = 431</strong> for all before-and-after comparisons. Using the evidence grades from our first report, this is Grade A evidence: first-party measurement with a published method and an open dataset.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 2. Outcome of the homepage request for the top 1,000 domains</caption>
+          <thead>
+            <tr><th scope="col">Outcome</th><th scope="col">Domains</th><th scope="col">Share of 1,000</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Served an HTML homepage (analyzed)</th><td>486</td><td>48.6%</td></tr>
+            <tr><th scope="row">No reachable website (DNS, connection or TLS failure)</th><td>345</td><td>34.5%</td></tr>
+            <tr><th scope="row">Blocked our request (bot challenge page)</th><td>63</td><td>6.3%</td></tr>
+            <tr><th scope="row">Blocked our request (HTTP 401, 403 or 429)</th><td>38</td><td>3.8%</td></tr>
+            <tr><th scope="row">Disallowed our user agent in robots.txt (not fetched)</th><td>32</td><td>3.2%</td></tr>
+            <tr><th scope="row">Other (HTTP 404 and other statuses, errors, non-HTML)</th><td>36</td><td>3.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/reports/llm-readability-fetch-outcomes-2027.webp" type="image/webp">
+          <img src="/assets/images/reports/llm-readability-fetch-outcomes-2027.jpg" alt="Bar chart of outcomes for 1,000 domains: 486 served an HTML homepage, 345 had no reachable website, 101 blocked our request, 32 disallowed it in robots.txt and 36 returned another response" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Figure 1. Outcome of one homepage request per domain (n = 1,000). Data in Table 2.</figcaption>
+      </figure>
+
+      <h2 id="findings">4. Findings</h2>
+
+      <h3 id="javascript-share">4.1 How much homepage text needs JavaScript?</h3>
+
+      <p>For most top websites, the answer is very little. 58.9% of rendered homepages (254 of 431) gain less than a tenth of their text from JavaScript, and the median homepage gains just 3.4%. But a substantial minority depends on it heavily. On 78 homepages (18.1%), half or more of the visible text appears only after JavaScript runs, and on 36 (8.4%) it is 90% or more. Weighted by words, 23.5% of all the text across the 431 homepages exists only after rendering.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/reports/llm-readability-js-share-2027.webp" type="image/webp">
+          <img src="/assets/images/reports/llm-readability-js-share-2027.jpg" alt="Bar chart of the share of homepage words added by JavaScript across 431 homepages: Under 10% 58.9%; 10% to 24% 8.8%; 25% to 49% 14.2%; 50% to 89% 9.7%; 90% or more 8.4%" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Figure 2. Distribution of the JavaScript-only share of homepage text (n = 431). Data in Table 3.</figcaption>
+      </figure>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 3. Share of homepage words that appear only after JavaScript (n = 431)</caption>
+          <thead>
+            <tr><th scope="col">JavaScript-only share</th><th scope="col">Homepages</th><th scope="col">Share</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Under 10%</th><td>254</td><td>58.9%</td></tr>
+            <tr><th scope="row">10% to 24%</th><td>38</td><td>8.8%</td></tr>
+            <tr><th scope="row">25% to 49%</th><td>61</td><td>14.2%</td></tr>
+            <tr><th scope="row">50% to 89%</th><td>42</td><td>9.7%</td></tr>
+            <tr><th scope="row">90% or more</th><td>36</td><td>8.4%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>The homepages that depend most on JavaScript are mostly web applications and portals rather than content sites. Examples among the most popular domains include bing.com, live.com, outlook.com, icloud.com, roblox.com, tumblr.com, europa.eu. Many of these redirect to a sign-in page or app shell, which is a reasonable design for a product, but it means a crawler that reads only HTML learns almost nothing from the page.</p>
+
+      <h3 id="near-empty">4.2 How many homepages are nearly empty without JavaScript?</h3>
+
+      <p>88 of 486 homepages (18.1%) contain fewer than 100 words of visible text in their raw HTML, and 38 (7.8%) contain none at all. The median homepage contains 768 raw words, against 1,197 after rendering among the 431 rendered sites. Not every near-empty page hides content: some are minimal by design, such as search boxes or sign-in pages. But 19 homepages (4.4% of 431) go from under 100 words in raw HTML to 300 or more after rendering, which is the clearest sign of content that exists only for JavaScript-capable visitors.</p>
+
+      <h3 id="html-signals">4.3 Which signals are present before JavaScript runs?</h3>
+
+      <p>The basic signals a machine uses to understand a page are in good shape. 96.5% of homepages have a title tag in raw HTML, 90.1% declare a language, 85.2% include a meta description, 79.4% include Open Graph tags and 74.1% declare a canonical URL. Headings are less consistent: only 56.0% have exactly one H1, 33.5% have none and 10.5% have more than one. Just 50.4% have a title, meta description, a single H1 and a language declaration all at once.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/reports/llm-readability-html-signals-2027.webp" type="image/webp">
+          <img src="/assets/images/reports/llm-readability-html-signals-2027.jpg" alt="Bar chart of the percent of 486 homepages with each element in raw HTML: title 96.5%; lang 90.1%; meta description 85.2%; Open Graph 79.4%; canonical 74.1%; exactly one H1 56.0%; any JSON-LD 52.9%; Organization schema 43.6%; sameAs 35.0%; WebSite schema 34.4%; microdata 9.3%" width="1600" height="960" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Figure 3. Signals present in the raw HTML of top homepages (n = 486). Data in Table 4.</figcaption>
+      </figure>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 4. Homepages with each signal in raw HTML (n = 486)</caption>
+          <thead>
+            <tr><th scope="col">Signal</th><th scope="col">Homepages</th><th scope="col">Share</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Title tag</th><td>469</td><td>96.5%</td></tr>
+            <tr><th scope="row">html lang attribute</th><td>438</td><td>90.1%</td></tr>
+            <tr><th scope="row">Meta description</th><td>414</td><td>85.2%</td></tr>
+            <tr><th scope="row">Open Graph tags</th><td>386</td><td>79.4%</td></tr>
+            <tr><th scope="row">Canonical link</th><td>360</td><td>74.1%</td></tr>
+            <tr><th scope="row">Exactly one H1</th><td>272</td><td>56.0%</td></tr>
+            <tr><th scope="row">No H1 at all</th><td>163</td><td>33.5%</td></tr>
+            <tr><th scope="row">More than one H1</th><td>51</td><td>10.5%</td></tr>
+            <tr><th scope="row">Any JSON-LD block</th><td>257</td><td>52.9%</td></tr>
+            <tr><th scope="row">Organization schema (or a subtype)</th><td>212</td><td>43.6%</td></tr>
+            <tr><th scope="row">sameAs links in JSON-LD</th><td>170</td><td>35.0%</td></tr>
+            <tr><th scope="row">WebSite schema</th><td>167</td><td>34.4%</td></tr>
+            <tr><th scope="row">Microdata</th><td>45</td><td>9.3%</td></tr>
+            <tr><th scope="row">Organization schema and sameAs together</th><td>169</td><td>34.8%</td></tr>
+            <tr><th scope="row">Title, meta description, one H1 and lang together</th><td>245</td><td>50.4%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="entity-data">4.4 How many sites publish entity data?</h3>
+
+      <p>Entity data is where the gap is widest. 52.9% of homepages (257 of 486) include at least one JSON-LD block, 43.6% (212 of 486) describe an organization and 35.0% (170 of 486) list sameAs links to other profiles. Only 34.8% (169 of 486) do both. WebSite schema appears on 34.4% and microdata on 9.3%. Sites that do this well, with clean metadata, Organization schema, sameAs links and almost no JavaScript-only text, include wordpress.org, opera.com, intuit.com, samsung.com, discord.com, sentry.io.</p>
+
+      <p>One pattern stands out. Of the 95 homepages in our sample whose domain served a valid llms.txt file in our December 11 study, 81.1% (77 of 95) include JSON-LD, compared with 52.9% overall. Sites that invest in one machine-readable layer tend to invest in others.</p>
+
+      <h3 id="metadata-after-js">4.5 Does metadata depend on JavaScript?</h3>
+
+      <p>Rarely. Titles appear only after rendering on 2.1% of homepages, meta descriptions on 2.6% and JSON-LD on 2.1%. H1 headings are the exception that matters most: on 5.1% of homepages (22 of 431) the main heading exists only after JavaScript runs.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 5. Elements that appear only after JavaScript runs (n = 431)</caption>
+          <thead>
+            <tr><th scope="col">Element</th><th scope="col">Homepages</th><th scope="col">Share</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Title only after JavaScript</th><td>9</td><td>2.1%</td></tr>
+            <tr><th scope="row">Meta description only after JavaScript</th><td>11</td><td>2.6%</td></tr>
+            <tr><th scope="row">H1 only after JavaScript</th><td>22</td><td>5.1%</td></tr>
+            <tr><th scope="row">JSON-LD only after JavaScript</th><td>9</td><td>2.1%</td></tr>
+            <tr><th scope="row">Under 100 raw words but 300 or more after rendering</th><td>19</td><td>4.4%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="rank-bands">4.6 Does popularity change the picture?</h3>
+
+      <p>Yes, and in an unexpected direction. The most popular websites are the most JavaScript dependent and the least likely to publish entity data. In ranks 1 to 100, 25.0% of homepages are near-empty in raw HTML and 28.3% need JavaScript for half or more of their text, against 16.1% and 17.1% in ranks 501 to 1,000. JSON-LD rises from 43.8% in the top 100 to 56.7% in ranks 501 to 1,000. The top band is small (48 homepages), so these differences are indicative rather than precise.</p>
+
+      <figure class="post-figure">
+        <picture>
+          <source srcset="/assets/images/reports/llm-readability-by-rank-2027.webp" type="image/webp">
+          <img src="/assets/images/reports/llm-readability-by-rank-2027.jpg" alt="Grouped bar chart by Tranco rank band. Ranks 1 to 100: 25.0% near-empty, 28.3% need JavaScript for half or more of text, 43.8% any JSON-LD. Ranks 101 to 500: 19.0%, 16.6%, 50.0%. Ranks 501 to 1,000: 16.1%, 17.1%, 56.7%" width="1600" height="900" loading="lazy" decoding="async">
+        </picture>
+        <figcaption>Figure 4. Results by Tranco rank band. Data in Table 6.</figcaption>
+      </figure>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Table 6. Results by Tranco rank band</caption>
+          <thead>
+            <tr><th scope="col">Rank band</th><th scope="col">Homepages</th><th scope="col">Under 100 raw words</th><th scope="col">Half or more of text needs JavaScript</th><th scope="col">Any JSON-LD</th><th scope="col">Organization schema</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Ranks 1 to 100</th><td>48</td><td>25.0% (12)</td><td>28.3% (13 of 46)</td><td>43.8% (21)</td><td>35.4% (17)</td></tr>
+            <tr><th scope="row">Ranks 101 to 500</th><td>184</td><td>19.0% (35)</td><td>16.6% (27 of 163)</td><td>50.0% (92)</td><td>40.2% (74)</td></tr>
+            <tr><th scope="row">Ranks 501 to 1,000</th><td>254</td><td>16.1% (41)</td><td>17.1% (38 of 222)</td><td>56.7% (144)</td><td>47.6% (121)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="discussion">5. Discussion</h2>
+
+      <h3 id="what-it-means">5.1 What does this mean for visibility in ChatGPT, Claude and Perplexity?</h3>
+
+      <p>If the crawlers behind ChatGPT, Claude and Perplexity still read only raw HTML, as the best available evidence suggests (<a href="#ref-14">Zecchini et al., 2024</a>), then for nearly one top homepage in five they see less than half of what a visitor sees. That does not mean those brands are absent from AI answers: models also learn from other pages, other sites and training data. It does mean the brand's own homepage is a weak source for those systems, and the description they form may lean on what others write instead.</p>
+
+      <h3 id="gemini-difference">5.2 Google is the exception</h3>
+
+      <p>Google renders JavaScript for Search (<a href="#ref-3">Google, n.d.-b</a>), and Vercel and MERJ report that Gemini uses the same infrastructure (<a href="#ref-14">Zecchini et al., 2024</a>). For Google AI Overviews and AI Mode, a page must be indexed and eligible to be shown in Search with a snippet (<a href="#ref-2">Google, n.d.-a</a>), so a JavaScript-dependent site can still appear there. The practical consequence is an uneven playing field: the same page may be fully readable to Google's AI features and largely blank to others.</p>
+
+      <h3 id="entity-gap">5.3 The entity gap is a bigger opportunity than the JavaScript gap</h3>
+
+      <p>JavaScript dependence affects a minority of sites, and fixing it can mean real engineering work. The entity gap affects the majority and is cheap to close. Fewer than half of the world's most popular homepages say in Organization schema who they are, and only about a third link their official profiles with sameAs. Google says this markup is not required for its generative AI features (<a href="#ref-2">Google, n.d.-a</a>), so its value lies in clarity for every system that reads the page, not in a guaranteed ranking or citation benefit.</p>
+
+      <h3 id="robots-and-readability">5.4 Access and readability are separate problems</h3>
+
+      <p>Report No. 02 found that most top sites do not block AI crawlers in robots.txt (<a href="#ref-6">Kazmi, 2026</a>). This study shows that being allowed in is only half of the question. A site can welcome GPTBot and OAI-SearchBot and still serve them a page with no text. Site owners should check both: whether AI crawlers may fetch a page, and what they get when they do.</p>
+
+      <h2 id="recommendations">6. What site owners should do</h2>
+
+      <ol>
+        <li><strong>View your pages as a non-rendering crawler would.</strong> Fetch key pages with <code>curl</code> or open View Source (not the browser's inspector, which shows the rendered DOM) and confirm the main text is there.</li>
+        <li><strong>Server-render what matters.</strong> Use server-side rendering, static generation or pre-rendering for product descriptions, service pages, pricing, articles and documentation. Keep client-side rendering for interactive features.</li>
+        <li><strong>Put the H1 in the HTML.</strong> One clear H1 in raw HTML costs nothing and was missing on a third of top homepages.</li>
+        <li><strong>Publish Organization schema with sameAs.</strong> Include your legal name, logo, URL and links to official profiles, in JSON-LD in the raw HTML, not injected by a tag manager. Our <a href="/services/entity-optimization/">entity optimization</a> service covers this end to end.</li>
+        <li><strong>Check access and readability together.</strong> Review robots.txt and CDN rules alongside rendering, using our <a href="/blog/robots-txt/">robots.txt guide</a> and <a href="/blog/technical-seo-checklist/">technical SEO checklist</a>.</li>
+        <li><strong>Measure the outcome, not the markup.</strong> Track whether AI answers describe and cite you accurately over time, as part of <a href="/services/generative-engine-optimization/">generative engine optimization</a>. No markup or rendering change guarantees inclusion.</li>
+      </ol>
+
+      <h2 id="limitations">7. Limitations</h2>
+
+      <p>This study has several limitations. First, it is a single snapshot of homepages only; inner pages such as articles or product pages may be rendered differently, and homepages of web applications are often sign-in screens. Second, we did not observe AI crawlers; we measured what a non-rendering client receives and rely on published evidence that the major AI crawlers do not render JavaScript (<a href="#ref-14">Zecchini et al., 2024</a>), which may have changed. Third, all requests came from a single connection outside the United States, and some sites redirected to a local version (for example Microsoft and Samsung served Indian pages), so content may differ from what US visitors see. Fourth, sites may treat our research user agent differently from named AI crawlers, in either direction. Fifth, word counts include visible navigation and footer text and cannot distinguish main content from boilerplate; text inside shadow DOM is not counted. Sixth, our cookie banner filter is pattern based and may miss some banners or exclude a few non-banner elements. Finally, the top rank band holds only 48 homepages, so band comparisons are indicative.</p>
+
+      <h2 id="conclusion">8. Conclusion</h2>
+
+      <p>Most of the world's most popular homepages are readable without JavaScript, and their basic metadata is in good order. The risk is concentrated: for nearly one in five, most of the text exists only after JavaScript runs, and that group includes some of the biggest brands on the web. The larger and easier opportunity is entity data. Only 43.6% of top homepages state who they are in Organization schema, and only 34.8% connect that to their official profiles. For brands that want AI systems to read and describe them accurately, the work is straightforward: serve important content in the HTML, and say clearly, in machine-readable form, who you are.</p>
+
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+
+      <h3>Can ChatGPT and other AI crawlers read JavaScript?</h3>
+      <p>Independent measurement suggests most cannot. Vercel and MERJ reported in December 2024 that OpenAI's crawlers (GPTBot, OAI-SearchBot and ChatGPT-User), ClaudeBot, PerplexityBot, Meta's and ByteDance's crawlers did not render JavaScript, while Gemini uses Google's rendering infrastructure. OpenAI, Anthropic and Perplexity do not document JavaScript rendering for their crawlers, so the safe assumption is that content must be in the raw HTML.</p>
+
+      <h3>How much website content is hidden from AI crawlers?</h3>
+      <p>In our crawl of the Tranco top 1,000, 23.5% of all homepage words across 431 rendered sites appeared only after JavaScript ran. The problem is concentrated: on 18.1% of homepages (78 of 431) half or more of the text needs JavaScript, while the median homepage adds only 3.4%.</p>
+
+      <h3>What percentage of top websites use structured data?</h3>
+      <p>52.9% of the 486 homepages we analyzed include at least one JSON-LD block in their raw HTML, 43.6% include Organization schema (or a subtype) and 35.0% include sameAs links to other profiles. Only 34.8% have both Organization schema and sameAs.</p>
+
+      <h3>Does Google need server-side rendering?</h3>
+      <p>No. Google says Googlebot queues pages for rendering and uses a headless Chromium to execute JavaScript. Google also says server-side or pre-rendering is still a great idea because it makes sites faster and not all bots can run JavaScript.</p>
+
+      <h3>Is structured data required for AI search?</h3>
+      <p>Not for Google. Google says structured data isn't required for generative AI search and there is no special schema.org markup to add, though it recommends continuing to use it as part of SEO. Organization schema and sameAs still give any system a clear, machine-readable statement of who a brand is.</p>
+
+      <h3>How can I check what AI crawlers see on my site?</h3>
+      <p>Fetch your page without JavaScript, for example with curl or by viewing the page source rather than the inspected DOM, and check that your main text, title, meta description, H1 and JSON-LD are present. Compare it with the rendered page; anything that appears only after rendering may be invisible to crawlers that do not run JavaScript.</p>
+
+      <section class="report-cite" aria-labelledby="use-our-data">
+        <h2 id="use-our-data">Use our data</h2>
+        <p>You are welcome to quote the findings, embed the charts and link to this report from your own articles, slides and research. The site-level dataset, <a href="/assets/data/llm-readability-2027.csv" download>llm-readability-2027.csv</a>, is free to reuse under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> license. Please credit LLM's Marketing and link to this page.</p>
+        <div class="cite-block">
+          <div class="cite-head"><span>Attribution snippet (HTML)</span><button type="button" class="cite-copy" data-copy-target="cite-embed">Copy</button></div>
+          <pre id="cite-embed">&lt;p&gt;Source: &lt;a href=&quot;https://llmsmarketing.com/report/llm-readability-top-websites-2027/&quot;&gt;Can AI Read the Web? LLM Readability of the Top 1,000 Websites (2027)&lt;/a&gt;, LLM&#x27;s Marketing, December 2026.&lt;/p&gt;</pre>
+        </div>
+        <p><strong>Dataset columns:</strong> rank, domain, rank_band, robots_txt_check, fetch_status, http_status, final_url, html_bytes, raw_words, near_empty_raw, has_title, has_meta_description, h1_count, html_lang, has_canonical, has_open_graph, jsonld_blocks, jsonld_types, has_organization_schema, has_website_schema, sameas_count, has_microdata, meta_robots, x_robots_tag, noindex, noai_directive, rendered, rendered_words, js_only_word_share, rendered_has_title, rendered_has_meta_description, rendered_h1_count, rendered_jsonld_blocks, raw_consent_words, rendered_consent_words, render_comparison_valid, llms_txt_valid_dec11 (from Report No. 02) and collected_utc. Content columns are blank for domains that did not serve an HTML homepage.</p>
+      </section>
+
+      <section class="report-declarations" aria-labelledby="declarations">
+        <h2 id="declarations">Declarations</h2>
+        <h3>Disclosure statement</h3>
+        <p>The author is the founder of LLM's Marketing, which provides AI search visibility, entity optimization and technical SEO services. No company named in this report reviewed, sponsored or was consulted on it.</p>
+        <h3>Funding</h3>
+        <p>This research received no external funding. It was self-funded by LLM's Marketing.</p>
+        <h3>Data availability statement</h3>
+        <p>All data were collected by LLM's Marketing on December 24, 2026. The site-level dataset is available to download as <a href="/assets/data/llm-readability-2027.csv" download>llm-readability-2027.csv</a> under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> license. Raw HTML snapshots are not redistributed because they contain third-party content.</p>
+      </section>
+
+      <section class="report-references" aria-labelledby="references">
+        <h2 id="references">References</h2>
+        <ol class="reference-list">
+          <li id="ref-1">Anthropic. (n.d.). <em>Does Anthropic crawl data from the web, and how can site owners block the crawler?</em> Claude Help Center. Retrieved December 24, 2026, from <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler</a></li>
+          <li id="ref-2">Google. (n.d.-a). <em>Google's guide to optimizing for generative AI features on Google Search</em>. Google Search Central. Retrieved December 24, 2026, from <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">https://developers.google.com/search/docs/fundamentals/ai-optimization-guide</a></li>
+          <li id="ref-3">Google. (n.d.-b). <em>Understand the JavaScript SEO basics</em>. Google Search Central. Retrieved December 24, 2026, from <a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" target="_blank" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics</a></li>
+          <li id="ref-4">Google. (n.d.-c). <em>Organization (Organization) structured data</em>. Google Search Central. Retrieved December 24, 2026, from <a href="https://developers.google.com/search/docs/appearance/structured-data/organization" target="_blank" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/organization</a></li>
+          <li id="ref-5">Howard, J. (2024, September 3). <em>The /llms.txt file</em>. llms-txt. <a href="https://llmstxt.org/" target="_blank" rel="noopener">https://llmstxt.org/</a></li>
+          <li id="ref-6">Kazmi, M. A. (2026). <em>AI crawler access and llms.txt adoption across the top 1,000 websites (2026)</em> (Research Report No. LLMM-RR-2026-02). LLM's Marketing. <a href="https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/" target="_blank" rel="noopener">https://llmsmarketing.com/report/llm-crawler-access-llms-txt-2026/</a></li>
+          <li id="ref-7">Koster, M., Illyes, G., Zeller, H., &amp; Sassman, L. (2022). <em>Robots Exclusion Protocol</em> (RFC 9309). Internet Engineering Task Force. <a href="https://www.rfc-editor.org/rfc/rfc9309.html" target="_blank" rel="noopener">https://www.rfc-editor.org/rfc/rfc9309.html</a></li>
+          <li id="ref-8">Le Pochat, V., Van Goethem, T., Tajalizadehkhoob, S., Korczyński, M., &amp; Joosen, W. (2019). Tranco: A research-oriented top sites ranking hardened against manipulation. In <em>Proceedings of the Network and Distributed System Security Symposium (NDSS 2019)</em>. Internet Society. <a href="https://www.ndss-symposium.org/ndss-paper/tranco-a-research-oriented-top-sites-ranking-hardened-against-manipulation/" target="_blank" rel="noopener">https://www.ndss-symposium.org/ndss-paper/tranco-a-research-oriented-top-sites-ranking-hardened-against-manipulation/</a></li>
+          <li id="ref-9">OpenAI. (n.d.). <em>Overview of OpenAI crawlers</em>. OpenAI API documentation. Retrieved December 24, 2026, from <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">https://developers.openai.com/api/docs/bots</a></li>
+          <li id="ref-10">Perplexity. (n.d.). <em>Perplexity crawlers</em>. Perplexity documentation. Retrieved December 24, 2026, from <a href="https://docs.perplexity.ai/guides/bots" target="_blank" rel="noopener">https://docs.perplexity.ai/guides/bots</a></li>
+          <li id="ref-11">Python Software Foundation. (n.d.). <em>urllib.robotparser: Parser for robots.txt</em>. Python documentation. Retrieved December 24, 2026, from <a href="https://docs.python.org/3/library/urllib.robotparser.html" target="_blank" rel="noopener">https://docs.python.org/3/library/urllib.robotparser.html</a></li>
+          <li id="ref-12">Tranco. (2026). <em>Tranco list 8PNVV</em> [Data set]. Retrieved December 24, 2026, from <a href="https://tranco-list.eu/list/8PNVV" target="_blank" rel="noopener">https://tranco-list.eu/list/8PNVV</a></li>
+          <li id="ref-13">Volpini, A. (2024). Structured data. In <em>The 2024 Web Almanac</em>. HTTP Archive. <a href="https://almanac.httparchive.org/en/2024/structured-data" target="_blank" rel="noopener">https://almanac.httparchive.org/en/2024/structured-data</a></li>
+          <li id="ref-14">Zecchini, G., Moore, A. A., Ubl, M., &amp; Siddle, R. (2024, December 17). <em>The rise of the AI crawler</em>. Vercel. <a href="https://vercel.com/blog/the-rise-of-the-ai-crawler" target="_blank" rel="noopener">https://vercel.com/blog/the-rise-of-the-ai-crawler</a></li>
+        </ol>
+      </section>
+
+      <section class="report-cite" aria-labelledby="cite-this-report">
+        <h2 id="cite-this-report">Cite this report</h2>
+        <p>You are welcome to quote and cite this report and reuse the dataset with a link to this page.</p>
+        <div class="cite-block">
+          <div class="cite-head"><span>APA 7</span><button type="button" class="cite-copy" data-copy-target="cite-apa">Copy</button></div>
+          <p id="cite-apa">Kazmi, M. A. (2026). <em>Can AI read the web? LLM readability of the top 1,000 websites (2027)</em> (Research Report No. LLMM-RR-2026-04). LLM's Marketing. https://llmsmarketing.com/report/llm-readability-top-websites-2027/</p>
+        </div>
+        <div class="cite-block">
+          <div class="cite-head"><span>MLA 9</span><button type="button" class="cite-copy" data-copy-target="cite-mla">Copy</button></div>
+          <p id="cite-mla">Kazmi, Mohd Adil. <em>Can AI Read the Web? LLM Readability of the Top 1,000 Websites (2027)</em>. LLM's Marketing, 24 Dec. 2026, llmsmarketing.com/report/llm-readability-top-websites-2027/.</p>
+        </div>
+        <div class="cite-block">
+          <div class="cite-head"><span>BibTeX</span><button type="button" class="cite-copy" data-copy-target="cite-bib">Copy</button></div>
+          <pre id="cite-bib">@techreport{kazmi2026llmreadability,
+  author      = {Kazmi, Mohd Adil},
+  title       = {Can AI Read the Web? LLM Readability of the Top 1,000 Websites (2027)},
+  institution = {LLM's Marketing},
+  number      = {LLMM-RR-2026-04},
+  year        = {2026},
+  month       = dec,
+  url         = {https://llmsmarketing.com/report/llm-readability-top-websites-2027/}
+}</pre>
+        </div>
+      </section>
+
+      <aside class="silo-nav" aria-labelledby="silo-nav-title">
+        <p class="silo-eyebrow">Part of our reports, trends and insights</p>
+        <h2 id="silo-nav-title">More from <a href="/report/">Reports, Trends &amp; Insights</a></h2>
+        <ul class="silo-list">
+          <li><a href="/report/llm-crawler-access-llms-txt-2026/">AI Crawler Access and llms.txt Adoption Across the Top 1,000 Websites (2026)</a></li>
+          <li><a href="/report/future-of-artificial-intelligence/">The Future of Artificial Intelligence</a></li>
+          <li><a href="/report/state-of-ai-search-llm-marketing-2026/">The State of AI Search and LLM Marketing 2026</a></li>
+          <li><a href="/blog/llm-seo/">LLM SEO: How to Optimize for AI Answers</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/entity-optimization/">Entity Optimization</a> · <a href="/services/technical-seo/">Technical SEO</a> · <a href="/services/generative-engine-optimization/">Generative Engine Optimization</a> · <a href="/report/" class="silo-all">All reports →</a></p>
+      </aside>
+
+      <section class="lead-box" aria-labelledby="lead-title-report">
+        <span class="lead-eyebrow">Free AI readability check</span>
+        <h2 id="lead-title-report" class="lead-title">Can AI crawlers read your website?</h2>
+        <p class="lead-text">Send me your website and I'll reply personally with what your key pages show without JavaScript, whether your entity data is complete, and the first fixes I would make.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="report-llm-readability">
+          <input type="hidden" name="_subject" value="New report lead: LLM Readability of the Top 1,000 Websites">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/report/llm-readability-top-websites-2027/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-report" class="form-label">Name</label>
+              <input type="text" id="lead-name-report" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-report" class="form-label">Email</label>
+              <input type="email" id="lead-email-report" class="form-control" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-report" class="form-label">Website</label>
+              <input type="text" id="lead-website-report" class="form-control" name="website" placeholder="yourwebsite.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-report" class="form-label">What do you need help with? <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-report" class="form-control" name="message" rows="3" placeholder="e.g. Our site is built in React and we are not sure ChatGPT can read it"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Review</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-readability-top-websites-2027%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-readability-top-websites-2027%2F&amp;text=Can%20AI%20Read%20the%20Web%3F%20LLM%20Readability%20of%20the%20Top%201%2C000%20Websites%20%282027%29" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-readability-top-websites-2027%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Can%20AI%20Read%20the%20Web%3F%20LLM%20Readability%20of%20the%20Top%201%2C000%20Websites%20%282027%29&amp;body=https%3A%2F%2Fllmsmarketing.com%2Freport%2Fllm-readability-top-websites-2027%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/report/llm-readability-top-websites-2027/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">About the author</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. His work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More from the author</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-profiles">
+        <span class="footer-profiles-label">Find us on</span>
+        <ul class="profile-badges"><li><a href="https://www.linkedin.com/company/llms-marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on LinkedIn (opens in a new tab)"><span class="profile-badge-icon" style="background:#0a66c2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></span>LinkedIn</a></li><li><a href="https://x.com/llmsmarketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on X (opens in a new tab)"><span class="profile-badge-icon" style="background:#000000"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></span>X</a></li><li><a href="https://clutch.co/profile/llms-marketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Clutch (opens in a new tab)"><span class="profile-badge-icon" style="background:#17313b"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.6 16.2A7 7 0 1 1 17.6 7.8" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#ff3d2e"/></svg></span>Clutch</a></li><li><a href="https://www.trustpilot.com/review/llmsmarketing.com" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Trustpilot (opens in a new tab)"><span class="profile-badge-icon" style="background:#00b67a"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 1.8 2.75 7.05 7.55.42-5.86 4.78 1.94 7.31L12 17.25l-6.38 4.11 1.94-7.31L1.7 9.27l7.55-.42L12 1.8Z"/></svg></span>Trustpilot</a></li><li><a href="https://www.instagram.com/llms_marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Instagram (opens in a new tab)"><span class="profile-badge-icon" style="background:#d62976"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.1" cy="6.9" r="1.35"/></svg></span>Instagram</a></li></ul>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
