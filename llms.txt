@@ -152,6 +152,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [How to Rank on Claude: What Anthropic Documents, What Studies Show and What to Do](https://llmsmarketing.com/blog/how-to-rank-on-claude/)
 - [How AI Decides Which Brands to Recommend, and Why Yours Is Missing](https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/)
 - [What Is YouTube SEO? How It Works, Why It Matters and How to Do It](https://llmsmarketing.com/blog/what-is-youtube-seo/)
+- [Every Major LLM Release of 2026: The Complete Timeline](https://llmsmarketing.com/llm-news/llm-release-timeline-2026/): 78 releases with dates, context windows, API prices and a free CSV dataset (CC BY 4.0)
 - [The Future of Large Language Models: 7 Trends, Current Prices and What Marketers Should Do](https://llmsmarketing.com/llm-news/future-of-large-language-models/)
 - [PRATHAM LLM: Indian Army Gets a Military AI Model That Runs Offline](https://llmsmarketing.com/llm-news/pratham-llm-indian-army/)
 - [n1n Launches an LLM API Gateway With One Key for 500+ Models: What to Check First](https://llmsmarketing.com/llm-news/n1n-llm-api-gateway-launch/)

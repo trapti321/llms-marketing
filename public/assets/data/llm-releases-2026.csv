@@ -1,0 +1,79 @@
+release_date,developer,model,type,headline,context_tokens,input_usd_per_1m,output_usd_per_1m,price_note,source_url,source_type,note
+2026-01-14,OpenAI,GPT-5.2-Codex,Closed,Agentic coding,400000,1.75,14,,https://developers.openai.com/api/docs/changelog,Official,
+2026-02-05,Anthropic,Claude Opus 4.6,Closed,"Coding, agents, vision and professional work",1000000,5,25,,https://www.anthropic.com/news/claude-opus-4-6,Official,
+2026-02-12,Z.ai,GLM-5,Open-weight,Complex systems engineering and long-range agent tasks,,,,,https://docs.z.ai/release-notes/new-released,Official,MIT license on Hugging Face
+2026-02-15,Alibaba (Qwen),Qwen3.5-397B-A17B,Open-weight,Native multimodal agents,262144,,,,https://www.alibabacloud.com/help/en/model-studio/newly-released-models,Official,Apache 2.0; hosted Qwen3.5-Plus launched the same day with a 1M-token default
+2026-02-17,Anthropic,Claude Sonnet 4.6,Closed,"Coding, computer use, long reasoning and agent planning",1000000,3,15,,https://www.anthropic.com/news/claude-sonnet-4-6,Official,
+2026-02-19,Google,Gemini 3.1 Pro Preview,Closed,Flagship reasoning (preview),1048576,2,12,Prompts up to 200K tokens,https://ai.google.dev/gemini-api/docs/changelog,Official,
+2026-02-24,OpenAI,GPT-5.3-Codex,Closed,Agentic coding,400000,1.75,14,,https://developers.openai.com/api/docs/changelog,Official,
+2026-03-03,Google,Gemini 3.1 Flash-Lite,Closed,"Speed, scale and cost efficiency",1048576,0.25,1.5,"Text, image and video input",https://ai.google.dev/gemini-api/docs/changelog,Official,Preview March 3; generally available May 7
+2026-03-05,OpenAI,GPT-5.4,Closed,"Frontier model for professional work, built-in computer use",1050000,2.5,15,Higher rate above 272K input tokens,https://developers.openai.com/api/docs/changelog,Official,
+2026-03-10,xAI,Grok 4.20,Closed,Flagship with a multi-agent version,,,,,https://docs.grok.com/developers/release-notes,Official,
+2026-03-16,Mistral AI,Mistral Small 4,Open-weight,Hybrid instruct and reasoning model with multimodal input,256000,0.15,0.6,,https://docs.mistral.ai/resources/release-notes,Official,Apache 2.0
+2026-03-17,OpenAI,GPT-5.4 mini,Closed,"Small model for coding, computer use and subagents",400000,0.75,4.5,,https://developers.openai.com/api/docs/changelog,Official,
+2026-03-17,OpenAI,GPT-5.4 nano,Closed,Lowest-cost GPT-5.4 tier,400000,0.2,1.25,,https://developers.openai.com/api/docs/changelog,Official,
+2026-04-01,Alibaba (Qwen),Qwen3.6-Plus,Closed,Hosted flagship of the Qwen3.6 series,,,,,https://www.alibabacloud.com/help/en/model-studio/newly-released-models,Official,
+2026-04-02,Google,Gemma 4,Open-weight,Open multimodal models (26B A4B and 31B in the Gemini API),256000,,,,https://ai.google.dev/gemini-api/docs/changelog,Official,Apache 2.0; small sizes have 128K context
+2026-04-07,Z.ai,GLM-5.1,Open-weight,"Long-horizon tasks, up to 8 hours in one run",,,,,https://docs.z.ai/release-notes/new-released,Official,MIT license on Hugging Face
+2026-04-08,Meta,Muse Spark,Closed,"First Meta Superintelligence Labs model, powers Meta AI",,,,,https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/,Official,API in private preview for select partners
+2026-04-16,Anthropic,Claude Opus 4.7,Closed,"Coding, agents, vision and multi-step tasks",1000000,5,25,,https://www.anthropic.com/news/claude-opus-4-7,Official,
+2026-04-17,Alibaba (Qwen),Qwen3.6-35B-A3B,Open-weight,Agentic coding and STEM reasoning,262144,,,,https://www.alibabacloud.com/help/en/model-studio/newly-released-models,Official,Apache 2.0
+2026-04-24,OpenAI,GPT-5.5,Closed,Frontier model for complex professional work,1050000,5,30,,https://developers.openai.com/api/docs/changelog,Official,Date is the API release in OpenAI's changelog
+2026-04-24,DeepSeek,DeepSeek-V4-Pro,Open-weight,"1.6T-parameter MoE, million-token context (preview)",1000000,1.32,3.96,Peak price; off-peak is half,https://api-docs.deepseek.com/updates/,Official,MIT license; general availability August 13
+2026-04-24,DeepSeek,DeepSeek-V4-Flash,Open-weight,"Smaller V4 model, million-token context (preview)",1000000,,,,https://api-docs.deepseek.com/updates/,Official,MIT license; replaced by V4.1-Flash on September 10
+2026-04-28,Mistral AI,Mistral Medium 3.5,Open-weight,"Dense model unifying instruction, reasoning and coding",256000,,,,https://docs.mistral.ai/resources/release-notes,Official,Modified MIT license
+2026-05-19,Google,Gemini 3.5 Flash,Closed,Agentic and coding work (general availability),1048576,,,,https://ai.google.dev/gemini-api/docs/changelog,Official,Now deprecated
+2026-05-20,Cohere,Command A+,Open-weight,Enterprise model for agents and retrieval,128000,,,,https://docs.cohere.com/docs/command-a-plus,Official,Apache 2.0
+2026-05-21,Microsoft,Fara1.5,Open-weight,Open model for computer-use agents,262144,,,,https://huggingface.co/microsoft/Fara1.5-27B,Official,MIT license
+2026-05-28,Anthropic,Claude Opus 4.8,Closed,"Coding, agentic tasks and long-running work",1000000,5,25,,https://www.anthropic.com/news/claude-opus-4-8,Official,
+2026-06-02,Microsoft,MAI Thinking 1,Closed,Microsoft AI's flagship reasoning model,256000,,,,https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/,Official,Public preview in Microsoft Foundry from August 12
+2026-06-02,Microsoft,MAI Code 1 Flash,Closed,Agentic coding for GitHub Copilot and VS Code,,,,,https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/,Official,
+2026-06-09,Anthropic,Claude Fable 5,Closed,Hardest knowledge work and coding,1000000,10,50,,https://www.anthropic.com/news/claude-fable-5-mythos-5,Official,"Access suspended, then redeployed globally July 1"
+2026-06-09,Anthropic,Claude Mythos 5,Closed,"Hardest knowledge work and coding, trusted access",1000000,10,50,,https://www.anthropic.com/news/claude-fable-5-mythos-5,Official,Offered through a trusted access program
+2026-06-16,Z.ai,GLM-5.2,Open-weight,GLM-5 series update,,,,,https://docs.z.ai/release-notes/new-released,Official,
+2026-06-30,Anthropic,Claude Sonnet 5,Closed,"Frontier coding, agents and professional work at scale",1000000,2,10,,https://www.anthropic.com/news/claude-sonnet-5,Official,
+2026-07-08,xAI,Grok 4.5,Closed,xAI flagship update,,2,6,,https://docs.grok.com/developers/release-notes,Official,
+2026-07-09,OpenAI,GPT-5.6 Sol,Closed,GPT-5.6 frontier tier,1050000,5,30,,https://developers.openai.com/api/docs/models/gpt-5.6-sol,Official,
+2026-07-09,OpenAI,GPT-5.6 Terra,Closed,GPT-5.6 balanced tier,1050000,2,12,,https://developers.openai.com/api/docs/models/gpt-5.6-terra,Official,
+2026-07-09,OpenAI,GPT-5.6 Luna,Closed,GPT-5.6 high-volume tier,1050000,0.2,1.2,,https://developers.openai.com/api/docs/models/gpt-5.6-luna,Official,
+2026-07-16,Moonshot AI,Kimi K3,Open-weight,2.8T-parameter open model with a 1M-token context,1000000,,,,https://english.beijing.gov.cn/latest/news/202607/t20260718_4769700.html,Government news,API first; full weights followed later
+2026-07-21,Google,Gemini 3.6 Flash,Closed,Fast general model,1048576,0.75,3.75,"Doubles to $1.50 and $7.50 on January 1, 2027",https://ai.google.dev/gemini-api/docs/pricing,Official,
+2026-07-21,Google,Gemini 3.5 Flash-Lite,Closed,"Fastest, lowest-cost 3.5 model",1048576,0.3,2.5,,https://ai.google.dev/gemini-api/docs/pricing,Official,
+2026-07-24,Anthropic,Claude Opus 5,Closed,"Long-running agents, coding and professional work",1000000,5,25,,https://www.anthropic.com/news/claude-opus-5,Official,
+2026-08-02,Alibaba (Qwen),Qwen3.8-Max,Closed,Hosted Qwen3.8 flagship,1000000,,,,https://www.alibabacloud.com/help/en/model-studio/newly-released-models,Official,
+2026-08-12,xAI,Grok 4.6,Closed,xAI flagship update,500000,2,6,Up to 200K prompt tokens; $4 and $12 above,https://docs.grok.com/developers/release-notes,Official,
+2026-08-12,Alibaba (Qwen),Qwen3.8-2.4T-A95B,Open-weight,2.4T-parameter open version of the Qwen3.8 flagship,262144,,,,https://www.alibabacloud.com/help/en/model-studio/newly-released-models,Official,Custom license
+2026-08-13,Google,Gemini 3.7 Flash,Closed,Fast general model (general availability),1048576,,,,https://ai.google.dev/gemini-api/docs/changelog,Official,Now deprecated
+2026-08-18,Z.ai,GLM-5.3,Open-weight,GLM-5 series update,1000000,,,,https://docs.z.ai/release-notes/new-released,Official,
+2026-08-26,Z.ai,GLM-5.3-Flash,Open-weight,Multimodal Flash version of GLM-5.3,1000000,,,,https://docs.z.ai/release-notes/new-released,Official,
+2026-09-02,Google,Gemini 3.8 Flash,Closed,Fast general model,1048576,0.75,3.75,"Doubles to $1.50 and $7.50 on January 1, 2027",https://ai.google.dev/gemini-api/docs/pricing,Official,
+2026-09-03,OpenAI,GPT-6 Astra,Closed,Most capable GPT-6 model for end-to-end work,1050000,10,50,,https://developers.openai.com/api/docs/changelog,Official,
+2026-09-10,DeepSeek,DeepSeek-V4.1-Flash,Open-weight,"Smallest new-architecture model, native vision",1000000,0.3,1.2,Peak price; off-peak is half,https://api-docs.deepseek.com/updates/,Official,MIT license
+2026-09-15,Anthropic,Claude Fable 5.1,Closed,"Coding, knowledge work and research",1000000,10,50,,https://www.anthropic.com/claude-fable-and-mythos-5-1,Official,
+2026-09-15,Anthropic,Claude Mythos 5.1,Closed,"Coding, knowledge work and research",1000000,10,50,,https://www.anthropic.com/claude-fable-and-mythos-5-1,Official,
+2026-09-21,xAI,Grok 4.7,Closed,xAI flagship update,500000,2,6,Up to 200K prompt tokens; $4 and $12 above,https://docs.grok.com/developers/release-notes,Official,
+2026-09-22,Anthropic,Claude Opus 5.5,Closed,Agentic coding and knowledge work,1000000,4,20,,https://www.anthropic.com/claude-opus-5-5,Official,
+2026-09-22,OpenAI,GPT-6 Sol,Closed,Complex coding and agentic workflows,1050000,2,10,,https://developers.openai.com/api/docs/changelog,Official,
+2026-09-22,OpenAI,GPT-6 Luna,Closed,Most efficient GPT-6 model,1050000,0.1,0.5,,https://developers.openai.com/api/docs/changelog,Official,
+2026-09-28,Anthropic,Claude Sonnet 5.5,Closed,"Faster, lower-cost Sonnet upgrade",1000000,2,10,,https://www.anthropic.com/claude-sonnet-5-5,Official,
+2026-09-29,OpenAI,GPT-6.1 Sol,Closed,Near-Astra performance at lower cost,1050000,2,10,,https://developers.openai.com/api/docs/changelog,Official,
+2026-09-30,Google,Gemini 4 Argon,Closed,"Frontier model for coding, knowledge work and cyber defense",1000000,2,10,Introductory price; $4 and $20 after,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/,Official,Limited rollout first; generally available October 13; since replaced by Gemini Carbon
+2026-10-06,Mistral AI,Mistral Large 4,Open-weight,About 1T-parameter open-weight flagship,1000000,0.7,2.1,,https://docs.mistral.ai/models/mistral-large-4-0,Official,Public preview; Mistral open-weight license
+2026-10-07,Anthropic,Claude Haiku 5.5,Closed,Fast small model for high-volume work,1000000,0.1,0.5,Starting price,https://www.anthropic.com/claude-haiku-5-5,Official,
+2026-10-24,Moonshot AI,Kimi K3.1 Pro,Open-weight,First model in the K3.1 series,1000000,,,,https://unite.ai/moonshot-ai-releases-kimi-k3-1-pro-first-model-in-new-k3-1-series,Secondary,API first; weights promised by November 4
+2026-10-26,OpenAI,GPT-6.1 Terra,Closed,"Visual reasoning, computer use and natural writing",1050000,1,5,,https://developers.openai.com/api/docs/changelog,Official,
+2026-11-09,Anthropic,Claude Fable 5.2,Closed,Demanding reasoning and long-horizon agentic work,1000000,8,40,,https://www.anthropic.com/claude-fable-and-mythos-5-2,Official,
+2026-11-09,Anthropic,Claude Mythos 5.2,Closed,Demanding technical work,1000000,8,40,,https://www.anthropic.com/claude-fable-and-mythos-5-2,Official,
+2026-11-10,Google,Gemini 4 Carbon,Closed,Google's strongest reasoning model,1000000,4,20,,https://ai.google.dev/gemini-api/docs/changelog,Official,
+2026-11-12,Google,Gemini 4 Hydrogen,Closed,Everyday coding and agentic workflows,1000000,1.5,7.5,,https://ai.google.dev/gemini-api/docs/changelog,Official,
+2026-11-16,Alibaba (Qwen),Qwen4-Max,Closed,2.4T-parameter Qwen4 flagship with native vision,1000000,,,,https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max,Official,
+2026-11-17,OpenAI,GPT-6.2 Astra,Closed,Demanding reasoning and coding,1050000,8,40,,https://developers.openai.com/api/docs/changelog,Official,
+2026-11-17,OpenAI,GPT-6.2 Sol,Closed,Everyday coding and agent workflows,1050000,2,10,,https://developers.openai.com/api/docs/changelog,Official,
+2026-11-18,Google,Gemini 4 Neon,Closed,Frontier-level intelligence with fast completion,1000000,3,15,,https://ai.google.dev/gemini-api/docs/changelog,Official,
+2026-12-04,Alibaba (Qwen),Qwen4-35B-A3B,Open-weight,First open-weight Qwen4 model,1048576,,,,https://www.alibabacloud.com/help/en/model-studio/newly-released-models,Official,Apache 2.0
+2026-12-11,OpenAI,GPT-6.3 Astra,Closed,"Complex coding, visual design and research",1050000,8,40,,https://developers.openai.com/api/docs/changelog,Official,
+2026-12-17,Mistral AI,Mistral 5 Flash,Open-weight,422B MoE for agentic and coding work (preview),1000000,,,,https://docs.mistral.ai/resources/release-notes,Official,Built with NVIDIA through the Nemotron Coalition
+2026-12-17,Mistral AI,Mistral 5 Nano,Open-weight,95B MoE for high-volume reasoning (preview),1000000,,,,https://docs.mistral.ai/resources/release-notes,Official,Built with NVIDIA through the Nemotron Coalition
+2026-12-18,Google,Gemini Helium,Closed,High-volume workloads and parallel subagents,1000000,1.5,7.5,,https://ai.google.dev/gemini-api/docs/changelog,Official,
+2026-12-21,Anthropic,Claude Opus 5.6,Closed,"Complex coding, knowledge work and interactive artifacts",1000000,4,20,,https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6,Official,
+2026-12-21,Anthropic,Claude Sonnet 5.6,Closed,"Everyday reports, reviews and bug fixes",1000000,2,10,,https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6,Official,
