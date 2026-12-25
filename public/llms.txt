@@ -156,6 +156,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [How to Rank on Claude: What Anthropic Documents, What Studies Show and What to Do](https://llmsmarketing.com/blog/how-to-rank-on-claude/)
 - [How AI Decides Which Brands to Recommend, and Why Yours Is Missing](https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/)
 - [What Is YouTube SEO? How It Works, Why It Matters and How to Do It](https://llmsmarketing.com/blog/what-is-youtube-seo/)
+- [Prompt Engineering for Content in 2026: What a 2023 Guide Got Right and What Changed](https://llmsmarketing.com/llm-news/prompt-engineering-for-content/): a 2023 New Stack prompt guide checked against 2026 Anthropic, OpenAI and Google docs, plus copy-ready marketing prompts
 - [Every Major LLM Release of 2026: The Complete Timeline](https://llmsmarketing.com/llm-news/llm-release-timeline-2026/): 78 releases with dates, context windows, API prices and a free CSV dataset (CC BY 4.0)
 - [The Future of Large Language Models: 7 Trends, Current Prices and What Marketers Should Do](https://llmsmarketing.com/llm-news/future-of-large-language-models/)
 - [PRATHAM LLM: Indian Army Gets a Military AI Model That Runs Offline](https://llmsmarketing.com/llm-news/pratham-llm-indian-army/)

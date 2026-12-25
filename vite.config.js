@@ -313,6 +313,7 @@ export default defineConfig({
         reportFutureAi2026: resolve(__dirname, 'report/future-of-artificial-intelligence/index.html'),
         reportLlmReadability2027: resolve(__dirname, 'report/llm-readability-top-websites-2027/index.html'),
         newsFutureLlms: resolve(__dirname, 'llm-news/future-of-large-language-models/index.html'),
+        newsPromptEngineeringContent: resolve(__dirname, 'llm-news/prompt-engineering-for-content/index.html'),
         newsLlmTimeline2026: resolve(__dirname, 'llm-news/llm-release-timeline-2026/index.html'),
         reportCrawlerAccess2026: resolve(__dirname, 'report/llm-crawler-access-llms-txt-2026/index.html'),
         reportAiSearch2026: resolve(__dirname, 'report/state-of-ai-search-llm-marketing-2026/index.html'),

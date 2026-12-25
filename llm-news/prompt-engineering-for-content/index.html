@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompt Engineering for Content: What Changed Since 2023</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0C1322">
+  <link rel="canonical" href="https://llmsmarketing.com/llm-news/prompt-engineering-for-content/">
+  <meta name="description" content="The New Stack's 2023 prompt engineering guide checked against 2026 advice from Anthropic, OpenAI and Google, plus copy-ready prompts for marketing content.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/llm-news/prompt-engineering-for-content/">
+  <meta property="og:title" content="Prompt Engineering for Content in 2026: What a 2023 Guide Got Right and What Changed">
+  <meta property="og:description" content="The New Stack's 2023 prompt engineering guide checked against 2026 advice from Anthropic, OpenAI and Google, plus copy-ready prompts for marketing content.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/blog/prompt-engineering-for-content.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Abstract navy scene of a glowing sapphire text cursor feeding layered prompt cards into a gold-ringed node">
+  <meta property="article:published_time" content="2026-12-25">
+  <meta property="article:modified_time" content="2026-12-25">
+  <meta property="article:section" content="LLM News">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prompt Engineering for Content: What Changed Since 2023">
+  <meta name="twitter:description" content="The New Stack's 2023 prompt engineering guide checked against 2026 advice from Anthropic, OpenAI and Google, plus copy-ready prompts for marketing content.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/blog/prompt-engineering-for-content.jpg">
+  <meta name="twitter:image:alt" content="Abstract navy scene of a glowing sapphire text cursor feeding layered prompt cards into a gold-ringed node">
+  <link rel="preload" as="image" href="/assets/images/blog/prompt-engineering-for-content.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261225a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NewsArticle",
+      "@id": "https://llmsmarketing.com/llm-news/prompt-engineering-for-content/#article",
+      "headline": "Prompt Engineering for Content in 2026: What a 2023 Guide Got Right and What Changed",
+      "description": "The New Stack's 2023 prompt engineering guide checked against 2026 advice from Anthropic, OpenAI and Google, plus copy-ready prompts for marketing content.",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/prompt-engineering-for-content.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/prompt-engineering-for-content-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/prompt-engineering-for-content-1x1.jpg",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/prompt-engineering-for-content-anatomy.jpg",
+          "width": 1600,
+          "height": 900,
+          "caption": "Anatomy of a 2026 content prompt"
+        }
+      ],
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "wordCount": 2483,
+      "inLanguage": "en-US",
+      "articleSection": "LLM News",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/llm-news/prompt-engineering-for-content/"
+      },
+      "isBasedOn": [
+        "https://thenewstack.io/prompt-engineering-get-llms-to-generate-the-content-you-want/",
+        "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "https://developers.openai.com/api/docs/guides/prompt-engineering",
+        "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
+        "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies"
+      ],
+      "keywords": [
+        "prompt engineering",
+        "prompt engineering for content",
+        "LLM prompts",
+        "prompting reasoning models",
+        "AI content prompts for marketing"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Prompt engineering",
+          "sameAs": "https://en.wikipedia.org/wiki/Prompt_engineering"
+        },
+        {
+          "@type": "Thing",
+          "name": "Large language model",
+          "sameAs": "https://en.wikipedia.org/wiki/Large_language_model"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Organization",
+          "name": "The New Stack",
+          "url": "https://thenewstack.io/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Anthropic"
+        },
+        {
+          "@type": "Organization",
+          "name": "OpenAI"
+        },
+        {
+          "@type": "Organization",
+          "name": "Google"
+        }
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://llmsmarketing.com/llm-news/prompt-engineering-for-content/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is prompt engineering?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prompt engineering is the practice of writing instructions that make an LLM produce the output you want. OpenAI defines it as \"the process of writing effective instructions for a model, such that it consistently generates content that meets your requirements.\" It covers what you ask, the context and examples you include, and how you structure them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I still tell ChatGPT or Claude to \"think step by step\"?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not for reasoning models. OpenAI says the instruction is unnecessary for its reasoning models and can sometimes hurt, and Anthropic says a general instruction such as \"think thoroughly\" often works better than a prescribed plan. Google still lists \"explain your reasoning\" as an option, so test it on the model you use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many examples should a prompt include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anthropic recommends 3 to 5 relevant, diverse examples for Claude. OpenAI suggests trying its reasoning models without examples first and adding a few only if the output needs more steering. Examples work best for tone and format."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where should brand voice instructions go?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In the system prompt, developer message or a saved project instruction, so they apply to every request. OpenAI says these instructions take priority over user messages, and Anthropic notes that even a one-sentence role changes behavior."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is The New Stack's 2023 prompt engineering guide still useful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Its core idea, that more descriptive instructions give more precise output, still matches current vendor guidance. Its model examples and token-limit warnings are dated: GPT-4 and PaLM have been succeeded by newer model families, and context windows now reach one million tokens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Google penalize content written with AI prompts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for using AI as such. Google says appropriate use of AI is not against its guidelines, but generating many pages without adding value for users counts as scaled content abuse under its spam policies. Quality, accuracy and usefulness are what matter."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-silo="breadcrumb">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://llmsmarketing.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "LLM News",
+      "item": "https://llmsmarketing.com/llm-news/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Prompt Engineering for Content in 2026: What a 2023 Guide Got Right and What Changed",
+      "item": "https://llmsmarketing.com/llm-news/prompt-engineering-for-content/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/bigcommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>BigCommerce SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/chatgpt-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>ChatGPT SEO Agency</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/google-ai-mode-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Google AI Mode Optimization</strong></a><a href="/services/entity-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Entity Optimization</strong></a><a href="/services/ai-visibility-tracking/" class="nav-dd-link nav-dd-link--compact"><strong>AI Visibility Tracking</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a><a href="/seo-for-architecture-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Architecture Firms</strong></a><a href="/seo-for-cosmetic-dentists/" class="nav-dd-link nav-dd-link--compact"><strong>Cosmetic Dentists</strong></a><a href="/seo-for-logistics-companies/" class="nav-dd-link nav-dd-link--compact"><strong>Logistics Companies</strong></a><a href="/geo-for-family-law-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Family Law Firms</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+  <main class="post-detail-container">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/llm-news/">LLM News</a></nav>
+      <div class="post-meta"><a href="/llm-news/">LLM News</a></div>
+      <h1>Prompt Engineering for Content in 2026: What a 2023 Guide Got Right and What Changed</h1>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-25">December 25, 2026</time></span> <span class="pd-item"><b>Last update:</b> <time datetime="2026-12-25">December 25, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">11 min read</span>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Fprompt-engineering-for-content%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Fprompt-engineering-for-content%2F&amp;text=Prompt%20Engineering%20for%20Content%20in%202026" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Fprompt-engineering-for-content%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Prompt%20Engineering%20for%20Content%20in%202026&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Fprompt-engineering-for-content%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/llm-news/prompt-engineering-for-content/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="post-tldr" role="note" aria-label="Key takeaways">
+        <p class="post-tldr-title">TL;DR: prompt engineering in 2026</p>
+        <ul><li>Core 2023 advice still holds: be specific, give context, show examples and structure the prompt.</li><li>OpenAI says "think step by step" is unnecessary for its reasoning models; Anthropic prefers general instructions.</li><li>Standing rules such as brand voice belong in a system prompt or developer message.</li><li>Structured outputs replaced prefill tricks, and context windows now reach one million tokens.</li><li>Four copy-ready prompt patterns for briefs, ads, SEO outlines and page refreshes are below.</li></ul>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture><source srcset="/assets/images/blog/prompt-engineering-for-content.webp" type="image/webp"><img src="/assets/images/blog/prompt-engineering-for-content.jpg" alt="Abstract navy scene of a glowing sapphire text cursor feeding layered prompt cards into a gold-ringed node" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Table of Contents</summary>
+          <ol>
+          <li><a href="#short-answer">Does 2023 Prompt Engineering Advice Still Work?</a></li>
+          <li><a href="#what-the-guide-said">What The New Stack's 2023 Guide Covered</a></li>
+          <li><a href="#what-still-holds">What Still Holds in 2026</a></li>
+          <li><a href="#what-changed">What Changed Since 2023</a></li>
+          <li><a href="#side-by-side">2023 vs 2026: Side by Side</a></li>
+          <li><a href="#marketers">What It Means for Marketers</a></li>
+          <li><a href="#guardrails">Guardrails Before You Publish</a></li>
+          <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          <li><a href="#sources">Sources</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free AI visibility check and more articles">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free AI visibility check</span>
+            <p class="rail-title">Do AI models describe your brand correctly?</p>
+            <p class="rail-text">We will check how ChatGPT, Gemini, Google AI Mode and Perplexity describe your brand and products today, and which gaps matter most.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-post" class="rail-link">Or get a written check <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Keep reading</p>
+            <ul class="rail-list">
+            <li><a href="/llm-news/llm-release-timeline-2026/">Every Major LLM Release of 2026: The Complete Timeline</a></li>
+            <li><a href="/llm-news/future-of-large-language-models/">The Future of Large Language Models: 7 Trends, Current Prices and What Marketers Should Do</a></li>
+            <li><a href="/llm-news/pratham-llm-indian-army/">PRATHAM LLM: Indian Army Gets a Military AI Model That Runs Offline</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+
+<h2 id="short-answer">Does 2023 Prompt Engineering Advice Still Work?</h2>
+<p class="define-answer">Mostly, yes. Prompt engineering means writing instructions that make a large language model (LLM) produce the content you want, and the core advice from 2023 still holds: be specific, give context and show examples. What changed is how you prompt newer reasoning models. OpenAI now says "think step by step" is unnecessary for them, Anthropic says general instructions often beat hand-written steps, and context windows grew so large that most 2023 length limits no longer apply.</p>
+
+<aside class="post-note"><p><strong>The story behind this update.</strong> This piece starts from The New Stack's tutorial <a href="https://thenewstack.io/prompt-engineering-get-llms-to-generate-the-content-you-want/" target="_blank" rel="noopener">"Prompt Engineering: Get LLMs to Generate the Content You Want"</a>, which search listings show was written by Janakiram MSV and published on May 19, 2023. The New Stack's site showed us a bot check, so we could not read the full article. We describe it only from its published headline and search excerpts, and we checked every current recommendation below against the model makers' own documentation, opened on December 25, 2026.</p></aside>
+
+<h2 id="what-the-guide-said">What The New Stack's 2023 Guide Covered</h2>
+<p>The New Stack's article was written for developers working with GPT-4 and Google's PaLM, the leading models of spring 2023. Based on its search excerpts, it made four main points:</p>
+<ul>
+<li><strong>Prompt engineering is a craft of input instructions.</strong> The more descriptive the instruction, the more accurate and precise the output.</li>
+<li><strong>Base models and instruction-tuned models behave differently.</strong> Base LLMs mostly predict a likely continuation of text, while instruction-tuned models such as gpt-3.5-turbo, Stanford's Alpaca and Databricks' Dolly are trained to follow tasks and questions.</li>
+<li><strong>There are distinct prompt styles.</strong> The guide walks through explicit, conversational, context-based, open-ended, bias-mitigating and code-generation prompts, each with an example.</li>
+<li><strong>Token limits constrain prompts.</strong> Models cap the size of input and output, so prompts have to fit inside those limits.</li>
+</ul>
+<p>Two and a half years later, almost every model people use for content is instruction-tuned, and many are reasoning models that think before they answer. So the useful question is which of those ideas survived.</p>
+
+<h2 id="what-still-holds">What Still Holds in 2026</h2>
+<p>The three model makers whose documentation we checked agree on the basics. Their current guidance keeps the heart of the 2023 advice:</p>
+<div class="post-table-wrap">
+<table>
+<caption>2023 advice that the model makers still recommend</caption>
+<thead><tr><th scope="col">Principle</th><th scope="col">Anthropic (Claude)</th><th scope="col">OpenAI (GPT)</th><th scope="col">Google (Gemini)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Be specific</th><td>"Claude responds well to clear, explicit instructions."</td><td>Defines prompt engineering as "writing effective instructions for a model"</td><td>Replace vague words with objective limits, for example "3 sentences or less"</td></tr>
+<tr><th scope="row">Give context</th><td>Explain why a rule matters so the model can generalize</td><td>Add proprietary or relevant data to the prompt (retrieval-augmented generation)</td><td>Include any document, policy or data the task depends on</td></tr>
+<tr><th scope="row">Show examples</th><td>3 to 5 relevant, diverse examples "for best results"</td><td>Few-shot examples with a diverse range of inputs</td><td>Lists few-shot examples as a best practice</td></tr>
+<tr><th scope="row">Structure the prompt</th><td>XML tags such as &lt;instructions&gt; and &lt;context&gt;</td><td>Markdown sections plus XML tags</td><td>Ordering, labels and delimiters</td></tr>
+</tbody>
+</table>
+</div>
+<p>Sources: <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener">Anthropic's prompting best practices</a>, <a href="https://developers.openai.com/api/docs/guides/prompt-engineering" target="_blank" rel="noopener">OpenAI's prompt engineering guide</a> and <a href="https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies" target="_blank" rel="noopener">Google Cloud's overview of prompting strategies</a> (last updated December 23, 2026).</p>
+<p>Anthropic's simplest test is worth repeating for any content team: show your prompt to a colleague with minimal context and ask them to follow it. "If they'd be confused, Claude will be too."</p>
+
+<h2 id="what-changed">What Changed Since 2023</h2>
+<p>Here the advice has moved, sometimes a long way. Each change below comes from the vendor's own documentation.</p>
+
+<h3 id="step-by-step">1. "Think step by step" is no longer a default</h3>
+<p>Asking a model to reason step by step, known as chain-of-thought prompting, was standard advice in 2023. For reasoning models, OpenAI's <a href="https://developers.openai.com/api/docs/guides/reasoning-best-practices" target="_blank" rel="noopener">reasoning best practices</a> now say: "Since these models perform reasoning internally, prompting them to 'think step by step' or 'explain your reasoning' is unnecessary," and that the technique "may not enhance performance (and can sometimes hinder it)." Anthropic says a general instruction such as "think thoroughly" often produces better reasoning than a hand-written step-by-step plan, and keeps chain-of-thought prompting as a fallback for when the model's built-in thinking is off.</p>
+<p>Google is the outlier. Its prompt design page still lists "explain your reasoning" as an optional prompt component that "can sometimes improve the model's reasoning capability." The practical reading: test it per model instead of adding it by habit.</p>
+
+<h3 id="senior-junior">2. Reasoning models want goals, GPT-style models want steps</h3>
+<p>OpenAI draws a clear line between its two model types. "A reasoning model is like a senior co-worker. You can give them a goal to achieve and trust them to work out the details," while a GPT model "is like a junior coworker" that performs best with explicit instructions. For its current flagship, GPT-6.3 Astra, OpenAI's advice is to "describe the result you need, how to verify it, and which decisions the model can make on its own." OpenAI also suggests trying zero-shot prompts first with reasoning models and adding examples only if needed.</p>
+
+<h3 id="system-prompts">3. System prompts became roles and developer messages</h3>
+<p>Instructions now come in layers. OpenAI's guide explains that its instructions parameter and developer messages "take priority over user messages," and that reasoning models use developer messages in place of the older system messages. Anthropic recommends setting a role in the system prompt, noting that "even a single sentence makes a difference." For marketers, this is where brand voice, audience and banned claims belong, so every request starts from the same rules.</p>
+
+<h3 id="prefill">4. Prefill tricks gave way to structured outputs</h3>
+<p>A common 2023 trick was to start the model's answer yourself, for example with an opening bracket, to force JSON. Anthropic now says that starting with its Claude 4.6 models, prefilled responses on the last assistant turn "are no longer supported" and return an error. Its recommended replacement is the structured outputs feature, which makes responses follow a given schema. OpenAI's guide likewise offers Structured Outputs for returning JSON. If your content workflow feeds a CMS or spreadsheet, ask for a schema instead of relying on wording tricks.</p>
+
+<h3 id="token-limits">5. Token limits stopped being the main constraint</h3>
+<p>The 2023 guide warned that prompts must fit inside tight token limits. OpenAI's guide now describes context windows "from the low 100k range up to one million tokens," and in our <a href="/llm-news/llm-release-timeline-2026/">2026 LLM release timeline</a>, 78.6% of releases with a published context window (55 of 70) handle one million tokens or more. The constraint today is less about fitting and more about placement: Anthropic advises putting long documents at the top of the prompt, above the instructions, and says queries at the end "can improve response quality by up to 30 percent in tests" with complex, multidocument inputs.</p>
+
+<h3 id="positive-instructions">6. Say what to do, not only what to avoid</h3>
+<p>Anthropic recommends telling the model what to do instead of what not to do. Its example: instead of "Do not use markdown in your response," try "Your response should be composed of smoothly flowing prose paragraphs." It also notes that the formatting of your prompt can influence the formatting of the answer.</p>
+
+<h3 id="evals">7. Prompts are now versioned and tested</h3>
+<p>Because model output is non-deterministic, OpenAI recommends pinning production apps to specific model snapshots and "building tests and evaluation suites that measure prompt behavior." Google calls prompt engineering "a test-driven and iterative process." A prompt that worked on last year's model may behave differently on this year's, so a small test set of real briefs pays for itself.</p>
+
+<figure class="post-figure">
+  <picture><source srcset="/assets/images/blog/prompt-engineering-for-content-anatomy.webp" type="image/webp"><img src="/assets/images/blog/prompt-engineering-for-content-anatomy.jpg" alt="Diagram of a content prompt in four labeled blocks: role and brand rules in the system prompt, source material, task and success criteria, and output format, with a note that long source documents go above the task" width="1600" height="900" loading="lazy" decoding="async"></picture>
+  <figcaption>Anatomy of a 2026 content prompt. Block names follow OpenAI's identity, instructions, examples and context sections; the placement of long documents follows Anthropic's long-context advice. OpenAI's guide places context near the end, so test both orders on your model.</figcaption>
+</figure>
+
+<h2 id="side-by-side">2023 vs 2026: Side by Side</h2>
+<div class="post-table-wrap">
+<table>
+<caption>How prompt engineering advice changed</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">2023 practice</th><th scope="col">2026 guidance</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reasoning</th><td>Add "think step by step"</td><td>Usually unnecessary on reasoning models (OpenAI); prefer general instructions (Anthropic); test per model (Google still lists it)</td></tr>
+<tr><th scope="row">Instructions</th><td>One long user message</td><td>Role or developer message for standing rules, user message for the task</td></tr>
+<tr><th scope="row">Examples</th><td>Few-shot by default</td><td>3 to 5 examples for Claude; zero-shot first on OpenAI reasoning models</td></tr>
+<tr><th scope="row">Format control</th><td>Prefill or "respond only in JSON"</td><td>Structured outputs with a schema</td></tr>
+<tr><th scope="row">Length</th><td>Fit the prompt in a few thousand tokens</td><td>Up to one million tokens; put long sources above the question</td></tr>
+<tr><th scope="row">Quality control</th><td>Eyeball the output</td><td>Pin model versions and run a test set</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="marketers">What It Means for Marketers</h2>
+<p>Content teams get the most from these changes by moving standing rules into a reusable system prompt, giving the model real source material and asking for a clear, checkable output. The patterns below follow the vendors' structure advice. Replace the bracketed parts with your own details, and test each pattern on the model you actually use.</p>
+
+<h3 id="pattern-brief">Pattern 1: From content brief to first draft</h3>
+<p>Start from a real brief. Our guide on <a href="/blog/what-is-a-content-brief/">what a content brief is</a> covers the fields to include.</p>
+<pre class="code-block"><code>&lt;role&gt;
+You are a senior content writer for [Brand], writing for [audience] in American English.
+&lt;/role&gt;
+
+&lt;sources&gt;
+[Paste the brief, product facts and any studies you want cited, each with its URL.]
+&lt;/sources&gt;
+
+&lt;task&gt;
+Write a first draft of the article described in the brief. Answer the main question
+in the first two sentences. Use only facts from the sources, and cite the source URL
+after each statistic. If a section needs a fact the sources do not contain, write
+[NEEDS SOURCE] instead of guessing.
+&lt;/task&gt;
+
+&lt;format&gt;
+H2 and H3 headings from the brief's outline, short paragraphs, one table where the
+brief asks for a comparison, and 5 FAQs at the end.
+&lt;/format&gt;</code></pre>
+
+<h3 id="pattern-ads">Pattern 2: Ad variations with clear limits</h3>
+<pre class="code-block"><code>&lt;context&gt;
+Product: [one-line description]. Audience: [who]. Proof points we can claim: [list].
+Claims we cannot make: [list, for example guarantees or unverified results].
+&lt;/context&gt;
+
+&lt;examples&gt;
+&lt;example&gt;[A past ad that performed well]&lt;/example&gt;
+&lt;example&gt;[A second, different style that performed well]&lt;/example&gt;
+&lt;/examples&gt;
+
+&lt;task&gt;
+Write 10 Google Ads headlines of 30 characters or fewer and 4 descriptions of
+90 characters or fewer. Vary the angle: price, outcome, proof and urgency.
+Return a table with columns: text, character count, angle.
+&lt;/task&gt;</code></pre>
+<p>Objective limits such as character counts follow Google's advice to replace vague words like "short" with measurable constraints.</p>
+
+<h3 id="pattern-seo">Pattern 3: SEO page outline that answers first</h3>
+<pre class="code-block"><code>&lt;sources&gt;
+[Paste the top-ranking pages' headings you reviewed, your own related pages and
+customer questions from sales calls or support tickets.]
+&lt;/sources&gt;
+
+&lt;task&gt;
+Propose an outline for a page targeting "[primary keyword]" for [audience].
+Goal: a page that answers the question better than the sources, not a copy of them.
+Include: a 2 sentence direct answer, H2s phrased as the questions people ask,
+which internal pages to link from each section, and 6 FAQs.
+Success criteria: every H2 maps to a real reader question from the sources.
+&lt;/task&gt;</code></pre>
+<p>This follows OpenAI's advice to describe the result you need and how to verify it. For which model to use for each job, see our guide to the <a href="/blog/best-llm-for-business-and-marketing/">best LLM for business and marketing</a>.</p>
+
+<h3 id="pattern-refresh">Pattern 4: Refresh an existing page</h3>
+<pre class="code-block"><code>&lt;page&gt;
+[Paste the current page text.]
+&lt;/page&gt;
+
+&lt;updates&gt;
+[Paste new facts, each with its source URL and date.]
+&lt;/updates&gt;
+
+&lt;task&gt;
+List every sentence on the page that the updates make outdated, then propose a
+replacement for each. Do not change sentences the updates do not affect.
+Return a two-column table: current sentence, proposed replacement with source.
+&lt;/task&gt;</code></pre>
+<p>Long content goes first and the task last, as Anthropic recommends for large inputs.</p>
+
+<h2 id="guardrails">Guardrails Before You Publish</h2>
+<ul>
+<li><strong>Fact-check every claim.</strong> Models can state wrong facts confidently. Ask for source URLs, mark gaps instead of guessing, and verify before publishing. Our guide on <a href="/llm-news/how-to-reduce-llm-hallucinations/">how to reduce LLM hallucinations</a> ranks the techniques that help most.</li>
+<li><strong>Protect brand voice with examples.</strong> Anthropic calls examples "one of the most reliable ways to steer Claude's output format, tone, and structure." Keep 3 to 5 approved samples in your system prompt rather than adjectives like "friendly."</li>
+<li><strong>Add value, not volume.</strong> Google says "appropriate use of AI or automation is not against our guidelines," in its <a href="https://developers.google.com/search/blog/2023/02/google-search-and-ai-content" target="_blank" rel="noopener">guidance on AI-generated content</a>. But its <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> list "using generative AI tools or other similar tools to generate many pages without adding value for users" as scaled content abuse.</li>
+<li><strong>Be open about how content is made.</strong> Google's AI content guidance asks publishers to consider the "Who, How, and Why" of their content. Where readers would reasonably expect to know that AI helped, say so, and follow the disclosure rules of the platforms and regulators you work under.</li>
+<li><strong>Re-test after model updates.</strong> Pin the model version in tools you build, and rerun your test briefs when you switch models.</li>
+</ul>
+<p>If you want help building prompts and workflows that produce content AI search engines cite, see our <a href="/services/content-marketing/">content marketing</a> and <a href="/services/generative-engine-optimization/">generative engine optimization</a> services.</p>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="faq-1">What is prompt engineering?</h3>
+<p>Prompt engineering is the practice of writing instructions that make an LLM produce the output you want. OpenAI defines it as "the process of writing effective instructions for a model, such that it consistently generates content that meets your requirements." It covers what you ask, the context and examples you include, and how you structure them.</p>
+<h3 id="faq-2">Should I still tell ChatGPT or Claude to "think step by step"?</h3>
+<p>Usually not for reasoning models. OpenAI says the instruction is unnecessary for its reasoning models and can sometimes hurt, and Anthropic says a general instruction such as "think thoroughly" often works better than a prescribed plan. Google still lists "explain your reasoning" as an option, so test it on the model you use.</p>
+<h3 id="faq-3">How many examples should a prompt include?</h3>
+<p>Anthropic recommends 3 to 5 relevant, diverse examples for Claude. OpenAI suggests trying its reasoning models without examples first and adding a few only if the output needs more steering. Examples work best for tone and format.</p>
+<h3 id="faq-4">Where should brand voice instructions go?</h3>
+<p>In the system prompt, developer message or a saved project instruction, so they apply to every request. OpenAI says these instructions take priority over user messages, and Anthropic notes that even a one-sentence role changes behavior.</p>
+<h3 id="faq-5">Is The New Stack's 2023 prompt engineering guide still useful?</h3>
+<p>Its core idea, that more descriptive instructions give more precise output, still matches current vendor guidance. Its model examples and token-limit warnings are dated: GPT-4 and PaLM have been succeeded by newer model families, and context windows now reach one million tokens.</p>
+<h3 id="faq-6">Will Google penalize content written with AI prompts?</h3>
+<p>Not for using AI as such. Google says appropriate use of AI is not against its guidelines, but generating many pages without adding value for users counts as scaled content abuse under its spam policies. Quality, accuracy and usefulness are what matter.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://thenewstack.io/prompt-engineering-get-llms-to-generate-the-content-you-want/" target="_blank" rel="noopener">The New Stack: Prompt Engineering: Get LLMs to Generate the Content You Want</a> (May 19, 2023, per search listings; full text not accessible to us)</li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener">Anthropic: Prompting best practices</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/prompt-engineering" target="_blank" rel="noopener">OpenAI: Prompt engineering guide</a></li>
+<li><a href="https://developers.openai.com/api/docs/guides/reasoning-best-practices" target="_blank" rel="noopener">OpenAI: Reasoning best practices</a></li>
+<li><a href="https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies" target="_blank" rel="noopener">Google Cloud: Overview of prompting strategies</a></li>
+<li><a href="https://developers.google.com/search/blog/2023/02/google-search-and-ai-content" target="_blank" rel="noopener">Google Search Central: Google Search's guidance about AI-generated content</a></li>
+<li><a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">Google Search Central: Spam policies</a></li>
+</ul>
+<p>More stories are in our <a href="/llm-news/">LLM News</a> section.</p>
+
+      <!-- news:start -->
+      <aside class="silo-nav" aria-labelledby="news-nav-title">
+        <p class="silo-eyebrow">LLM News</p>
+        <h2 id="news-nav-title">More <a href="/llm-news/">LLM news</a></h2>
+        <ul class="silo-list">
+          <li><a href="/llm-news/llm-release-timeline-2026/">Every Major LLM Release of 2026: The Complete Timeline</a></li>
+          <li><a href="/llm-news/future-of-large-language-models/">The Future of Large Language Models: 7 Trends, Current Prices and What Marketers Should Do</a></li>
+          <li><a href="/llm-news/pratham-llm-indian-army/">PRATHAM LLM: Indian Army Gets a Military AI Model That Runs Offline</a></li>
+          <li><a href="/llm-news/n1n-llm-api-gateway-launch/">n1n Launches an LLM API Gateway With One Key for 500+ Models: What to Check First</a></li>
+          <li><a href="/llm-news/lecun-109m-text-jepa-study/">LeCun Study: 109M-Parameter Text JEPA Aligns With Vision Models Better Than LLMs up to 72B</a></li>
+          <li><a href="/llm-news/multi-llm-semantic-collapse-study/">Multi-LLM Semantic Collapse: Study Finds AI Agents Converge in Meaning When They Only Talk to Each Other</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/generative-engine-optimization/">Generative Engine Optimization</a> · <a href="/services/ai-search-visibility/">AI Search Visibility</a> · <a href="/llm-news/" class="silo-all">All LLM news →</a></p>
+      </aside>
+      <!-- news:end -->
+
+      <section class="lead-box" aria-labelledby="lead-title-post">
+        <span class="lead-eyebrow">Free AI visibility check</span>
+        <h2 id="lead-title-post" class="lead-title">Want to know how AI assistants describe your brand?</h2>
+        <p class="lead-text">Send your website and the questions your buyers ask. I'll check how ChatGPT, Gemini, Google AI Mode and Perplexity answer them, and reply personally with what I would fix first.</p>
+        <form class="lead-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="llm-news-prompt-engineering-for-content">
+          <input type="hidden" name="_subject" value="New LLM News lead: prompt engineering for content">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/llm-news/prompt-engineering-for-content/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-post" class="form-label">Name</label>
+              <input type="text" id="lead-name-post" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-post" class="form-label">Work email</label>
+              <input type="email" id="lead-email-post" class="form-control" name="email" placeholder="you@company.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-post" class="form-label">Website</label>
+              <input type="text" id="lead-website-post" class="form-control" name="website" placeholder="yourcompany.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-post" class="form-label">Who are your buyers? <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-post" class="form-control" name="message" rows="3" placeholder="e.g. US software buyers comparing vendors in ChatGPT and Google"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Check</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Fprompt-engineering-for-content%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Fprompt-engineering-for-content%2F&amp;text=Prompt%20Engineering%20for%20Content%20in%202026" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Fprompt-engineering-for-content%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Prompt%20Engineering%20for%20Content%20in%202026&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Fprompt-engineering-for-content%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/llm-news/prompt-engineering-for-content/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">Written by</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. The work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More articles</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-profiles">
+        <span class="footer-profiles-label">Find us on</span>
+        <ul class="profile-badges"><li><a href="https://www.linkedin.com/company/llms-marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on LinkedIn (opens in a new tab)"><span class="profile-badge-icon" style="background:#0a66c2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></span>LinkedIn</a></li><li><a href="https://x.com/llmsmarketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on X (opens in a new tab)"><span class="profile-badge-icon" style="background:#000000"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></span>X</a></li><li><a href="https://clutch.co/profile/llms-marketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Clutch (opens in a new tab)"><span class="profile-badge-icon" style="background:#17313b"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.6 16.2A7 7 0 1 1 17.6 7.8" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#ff3d2e"/></svg></span>Clutch</a></li><li><a href="https://www.trustpilot.com/review/llmsmarketing.com" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Trustpilot (opens in a new tab)"><span class="profile-badge-icon" style="background:#00b67a"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 1.8 2.75 7.05 7.55.42-5.86 4.78 1.94 7.31L12 17.25l-6.38 4.11 1.94-7.31L1.7 9.27l7.55-.42L12 1.8Z"/></svg></span>Trustpilot</a></li><li><a href="https://www.instagram.com/llms_marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Instagram (opens in a new tab)"><span class="profile-badge-icon" style="background:#d62976"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.1" cy="6.9" r="1.35"/></svg></span>Instagram</a></li></ul>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
