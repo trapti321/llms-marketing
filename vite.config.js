@@ -5,6 +5,9 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost184: resolve(__dirname, 'blog/what-is-a-content-brief/index.html'),
+        blogPost183: resolve(__dirname, 'blog/innovative-marketing-campaigns/index.html'),
+        blogPost182: resolve(__dirname, 'blog/erank-review/index.html'),
         blogPost181: resolve(__dirname, 'blog/auto-clicker-for-chromebook/index.html'),
         blogPost180: resolve(__dirname, 'blog/top-digital-marketing-agencies-nyc/index.html'),
         blogPost179: resolve(__dirname, 'blog/top-digital-marketing-agencies-uk/index.html'),
