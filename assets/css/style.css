@@ -4430,7 +4430,7 @@ a.case-study-row {
   color: var(--accent);
 }
 
-@media (min-width: 769px) {
+@media (min-width: 1081px) {
   .nav-item:hover > .nav-dropdown,
   .nav-item:focus-within > .nav-dropdown,
   .nav-item.open > .nav-dropdown {
