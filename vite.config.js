@@ -5,6 +5,10 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost188: resolve(__dirname, 'blog/chatgpt-vs-claude-vs-gemini-vs-perplexity/index.html'),
+        blogPost187: resolve(__dirname, 'blog/zapier-pricing/index.html'),
+        blogPost186: resolve(__dirname, 'blog/best-webflow-agencies/index.html'),
+        blogPost185: resolve(__dirname, 'blog/peft-parameter-efficient-fine-tuning/index.html'),
         blogPost184: resolve(__dirname, 'blog/what-is-a-content-brief/index.html'),
         blogPost183: resolve(__dirname, 'blog/innovative-marketing-campaigns/index.html'),
         blogPost182: resolve(__dirname, 'blog/erank-review/index.html'),

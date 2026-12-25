@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parameter-Efficient Fine-Tuning (PEFT): 8 Methods Explained</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0C1322">
+  <link rel="canonical" href="https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/">
+  <link rel="alternate" type="application/rss+xml" title="LLM's Marketing: articles" href="https://llmsmarketing.com/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="LLM's Marketing: LLM News" href="https://llmsmarketing.com/llm-news/feed.xml">
+  <meta name="description" content="What is parameter-efficient fine-tuning? LoRA, QLoRA, DoRA, adapters, prompt tuning, IA3 and more, with each paper's claims and who still offers fine-tuning.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/">
+  <meta property="og:title" content="Parameter-Efficient Fine-Tuning (PEFT): 8 Methods Explained">
+  <meta property="og:description" content="A clear guide to PEFT: eight methods with their original papers, a comparison table, which vendors still offer fine-tuning in 2026, and when to prompt, use RAG or fine-tune.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/blog/peft-parameter-efficient-fine-tuning.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Abstract illustration of a large frozen grid of navy blocks with a few small glowing sapphire and gold modules attached, representing a small trainable adapter on a large model">
+  <meta property="article:published_time" content="2026-12-25">
+  <meta property="article:modified_time" content="2026-12-25">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Parameter-Efficient Fine-Tuning (PEFT): 8 Methods Explained">
+  <meta name="twitter:description" content="A clear guide to PEFT: eight methods with their original papers, a comparison table, which vendors still offer fine-tuning in 2026, and when to prompt, use RAG or fine-tune.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/blog/peft-parameter-efficient-fine-tuning.jpg">
+  <link rel="preload" as="image" href="/assets/images/blog/peft-parameter-efficient-fine-tuning.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261225a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/#article",
+      "headline": "Parameter-Efficient Fine-Tuning (PEFT): LoRA, QLoRA and 6 More Methods Explained",
+      "name": "Parameter-Efficient Fine-Tuning (PEFT): 8 Methods Explained",
+      "description": "What is parameter-efficient fine-tuning? LoRA, QLoRA, DoRA, adapters, prompt tuning, IA3 and more, with each paper's claims and who still offers fine-tuning.",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/peft-parameter-efficient-fine-tuning.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/peft-parameter-efficient-fine-tuning-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/peft-parameter-efficient-fine-tuning-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/peft-parameter-efficient-fine-tuning-methods.jpg",
+          "width": 1600,
+          "height": 900,
+          "caption": "Where each PEFT method adds trainable parameters"
+        }
+      ],
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "wordCount": 3191,
+      "inLanguage": "en-US",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/"
+      },
+      "keywords": [
+        "parameter efficient fine tuning",
+        "peft methods",
+        "parameter efficient fine tuning peft methods",
+        "lora",
+        "qlora",
+        "dora",
+        "prompt tuning",
+        "prefix tuning",
+        "ia3",
+        "fine-tuning vs rag"
+      ],
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Parameter-efficient fine-tuning"
+        },
+        {
+          "@type": "Thing",
+          "name": "Fine-tuning (deep learning)",
+          "sameAs": "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Large language model",
+          "sameAs": "https://en.wikipedia.org/wiki/Large_language_model"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Thing",
+          "name": "LoRA"
+        },
+        {
+          "@type": "Thing",
+          "name": "QLoRA"
+        },
+        {
+          "@type": "Thing",
+          "name": "DoRA"
+        },
+        {
+          "@type": "Thing",
+          "name": "Prompt tuning"
+        },
+        {
+          "@type": "Thing",
+          "name": "Prefix tuning"
+        },
+        {
+          "@type": "Thing",
+          "name": "P-tuning"
+        },
+        {
+          "@type": "Thing",
+          "name": "IA3"
+        },
+        {
+          "@type": "Thing",
+          "name": "Retrieval-augmented generation"
+        },
+        {
+          "@type": "Organization",
+          "name": "Hugging Face"
+        },
+        {
+          "@type": "Organization",
+          "name": "OpenAI"
+        },
+        {
+          "@type": "Organization",
+          "name": "Google"
+        },
+        {
+          "@type": "Organization",
+          "name": "Anthropic"
+        }
+      ],
+      "citation": [
+        "https://arxiv.org/abs/2106.09685",
+        "https://arxiv.org/abs/2305.14314",
+        "https://arxiv.org/abs/1902.00751",
+        "https://arxiv.org/abs/2101.00190",
+        "https://arxiv.org/abs/2104.08691",
+        "https://arxiv.org/abs/2103.10385",
+        "https://arxiv.org/abs/2110.07602",
+        "https://arxiv.org/abs/2205.05638",
+        "https://arxiv.org/abs/2402.09353",
+        "https://huggingface.co/docs/peft/index",
+        "https://huggingface.co/docs/peft/package_reference/lora",
+        "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
+        "https://developers.openai.com/api/docs/guides/model-optimization",
+        "https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning",
+        "https://platform.claude.com/docs/en/models/overview",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/custom-model-fine-tuning.html"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is parameter-efficient fine-tuning in simple terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parameter-efficient fine-tuning (PEFT) teaches a large language model a new task by training a small add-on, such as a LoRA adapter, while the original model weights stay frozen. It costs far less memory and storage than retraining the whole model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the main PEFT methods?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The main PEFT methods are LoRA, QLoRA, DoRA, adapters, prefix tuning, prompt tuning, P-tuning and IA3. LoRA and its variants are the most widely used for large language models today."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is LoRA the same as PEFT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. PEFT is the category and LoRA is one method in it. LoRA trains small low-rank matrices next to the model's weights, and Hugging Face's PEFT library supports it alongside other methods such as IA3 and prompt tuning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many examples do I need to fine-tune an LLM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google's Gemini tuning guide says fine-tuning is most effective with labeled data and suggests thinking of 100 examples or more. It also says high-quality, well-labeled data matters more than quantity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I fine-tune ChatGPT or Claude?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As of December 25, 2026, OpenAI's documentation says its self-serve fine-tuning API and dashboard shut down on December 15, 2026. Anthropic's current models overview lists no fine-tuning option, and on Amazon Bedrock only Claude 3 Haiku appears in the fine-tuning list. Google still offers supervised tuning for several Gemini models."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I fine-tune or use RAG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use retrieval-augmented generation (RAG) when the model needs current or changing facts, and fine-tuning when you need a consistent behavior, format or style for a narrow task. Both OpenAI and Google advise trying prompting first, and many teams combine RAG with a tuned model."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-silo="breadcrumb">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://llmsmarketing.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://llmsmarketing.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AI Marketing & Automation",
+        "item": "https://llmsmarketing.com/blog/category/ai-marketing/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Parameter-Efficient Fine-Tuning (PEFT): LoRA, QLoRA and 6 More Methods Explained",
+        "item": "https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/bigcommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>BigCommerce SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/chatgpt-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>ChatGPT SEO Agency</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/google-ai-mode-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Google AI Mode Optimization</strong></a><a href="/services/entity-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Entity Optimization</strong></a><a href="/services/ai-visibility-tracking/" class="nav-dd-link nav-dd-link--compact"><strong>AI Visibility Tracking</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a><a href="/seo-for-architecture-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Architecture Firms</strong></a><a href="/seo-for-cosmetic-dentists/" class="nav-dd-link nav-dd-link--compact"><strong>Cosmetic Dentists</strong></a><a href="/seo-for-logistics-companies/" class="nav-dd-link nav-dd-link--compact"><strong>Logistics Companies</strong></a><a href="/geo-for-family-law-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Family Law Firms</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="post-detail-container">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <a href="/blog/category/ai-marketing/">AI Marketing &amp; Automation</a></nav>
+      <div class="post-meta"><a href="/blog/category/ai-marketing/">AI Marketing &amp; Automation</a></div>
+      <h1>Parameter-Efficient Fine-Tuning (PEFT): LoRA, QLoRA and 6 More Methods Explained</h1>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-25">December 25, 2026</time></span> <span class="pd-item"><b>Last update:</b> <time datetime="2026-12-25">December 25, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">14 min read</span>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fpeft-parameter-efficient-fine-tuning%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fpeft-parameter-efficient-fine-tuning%2F&amp;text=Parameter-Efficient%20Fine-Tuning%20(PEFT)%3A%208%20Methods%20Explained" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fpeft-parameter-efficient-fine-tuning%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Parameter-Efficient%20Fine-Tuning%20(PEFT)%3A%208%20Methods%20Explained&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fpeft-parameter-efficient-fine-tuning%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <img src="/assets/images/blog/peft-parameter-efficient-fine-tuning.webp" alt="Abstract illustration of a large frozen grid of navy blocks with a few small glowing sapphire and gold modules attached, representing a small trainable adapter on a large model" width="1600" height="900" fetchpriority="high" decoding="async" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border);">
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Table of Contents</summary>
+          <ol>
+          <li><a href="#what-is-peft">What Is Parameter-Efficient Fine-Tuning?</a></li>
+          <li><a href="#why-peft-exists">Why Does PEFT Exist? The Cost of Full Fine-Tuning</a></li>
+          <li><a href="#peft-methods">What Are the Main PEFT Methods?</a></li>
+          <li><a href="#comparison-table">How Do the PEFT Methods Compare?</a></li>
+          <li><a href="#how-to-choose">How Do You Choose a PEFT Method?</a></li>
+          <li><a href="#tools-and-vendors">Which Tools and AI Vendors Support Fine-Tuning in 2026?</a></li>
+          <li><a href="#fine-tuning-vs-prompting-vs-rag">When Does Fine-Tuning Beat Prompting or RAG?</a></li>
+          <li><a href="#marketing-use-cases">How Can Marketing Teams Use PEFT?</a></li>
+          <li><a href="#key-takeaways">Key Takeaways</a></li>
+          <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          <li><a href="#where-to-start">Where to Start</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free review and more articles">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free AI workflow review</span>
+            <p class="rail-title">Prompt, RAG or fine-tune?</p>
+            <p class="rail-text">Tell us the task and our founder will reply with the cheapest approach that will work, before you train anything.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-post" class="rail-link">Or get a written review <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Keep reading</p>
+            <ul class="rail-list">
+            <li><a href="/blog/martech-vs-adtech/">Martech vs Adtech: Differences, Overlap and How to Audit Your Stack</a></li>
+            <li><a href="/blog/remarketing-vs-retargeting/">Remarketing vs Retargeting: What&#x27;s the Difference and How to Use Each</a></li>
+            <li><a href="/blog/seo-vs-sem/">SEO vs SEM: What&#x27;s the Difference, and When Should You Use Each?</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <div class="post-tldr" role="note" aria-label="Key takeaways"><p class="post-tldr-title">TL;DR: PEFT in one minute</p><ul>
+        <li>Parameter-efficient fine-tuning (PEFT) adapts a large language model to a task by training a small set of parameters and freezing the rest, instead of retraining every weight.</li>
+        <li>The best-known method, LoRA, reported cutting trainable parameters by 10,000 times and GPU memory by 3 times compared with fully fine-tuning GPT-3 175B, in its original 2021 paper.</li>
+        <li>As of December 25, 2026, OpenAI has shut down self-serve fine-tuning, Anthropic's current Claude models list no fine-tuning option, and Google still offers supervised tuning for Gemini. For open-weight models, the Hugging Face PEFT library is the standard toolkit.</li>
+        <li>Prompting and retrieval come first. Fine-tune only when you have at least about 100 good labeled examples and a narrow, repeatable task such as classification or a fixed house style.</li>
+      </ul></div>
+
+      <p class="define-answer">Parameter-efficient fine-tuning (PEFT) is a family of methods that adapt a pretrained large language model to a new task by training only a small number of new or selected parameters while the original weights stay frozen. Hugging Face's <a href="https://huggingface.co/docs/peft/index" target="_blank" rel="noopener">PEFT documentation</a> describes the result plainly: these methods fine-tune "a small number of (extra) model parameters," which significantly decreases "computational and storage costs" while "yielding performance comparable to a fully fine-tuned model." The main methods are LoRA, QLoRA, adapters, prefix tuning, prompt tuning, P-tuning, IA3 and DoRA.</p>
+
+      <p>This guide explains each method in plain English, links the original paper for each one and quotes what that paper actually claims. It then covers how to choose a method, which AI vendors still let you fine-tune their models, when fine-tuning beats prompting or retrieval and when it does not, and how marketing teams can use it safely.</p>
+
+      <h2 id="what-is-peft">What Is Parameter-Efficient Fine-Tuning?</h2>
+
+      <p>A large language model learns general language skills during pretraining. Fine-tuning then teaches it something narrower: your labels, your format or your writing style. In <strong>full fine-tuning</strong>, every weight in the model is updated. In <strong>parameter-efficient fine-tuning</strong>, almost all of the model stays frozen and only a small add-on, or a small subset of weights, is trained.</p>
+
+      <p>The trained add-on is often called an adapter. It is usually a small file stored separately from the base model. That has three practical effects:</p>
+      <ul>
+        <li><strong>Cheaper training.</strong> Fewer trainable parameters means less GPU memory for gradients and optimizer state.</li>
+        <li><strong>Cheaper storage.</strong> You keep one copy of the base model and one small adapter per task, instead of one full model copy per task.</li>
+        <li><strong>Easy switching.</strong> You can load a different adapter for a different task on top of the same base model.</li>
+      </ul>
+
+      <h2 id="why-peft-exists">Why Does PEFT Exist? The Cost of Full Fine-Tuning</h2>
+
+      <p>Full fine-tuning gets expensive fast as models grow. The <a href="https://arxiv.org/abs/2106.09685" target="_blank" rel="noopener">LoRA paper</a> (Hu and colleagues at Microsoft, 2021) uses GPT-3 175B as its example: fully fine-tuning it means every deployed copy carries 175 billion parameters, which the authors call "prohibitively expensive."</p>
+
+      <p>Their reported result is the number most people quote about PEFT: "Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times." The same paper reports that LoRA "performs on-par or better than fine-tuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3."</p>
+
+      <p>Earlier work had the same goal. The 2019 <a href="https://arxiv.org/abs/1902.00751" target="_blank" rel="noopener">adapter paper</a> (Houlsby and colleagues at Google) framed it as a storage problem: full fine-tuning "trains 100% of the parameters per task," while their adapters added "only 3.6% parameters per task" on the GLUE benchmark.</p>
+
+      <h2 id="peft-methods">What Are the Main PEFT Methods?</h2>
+
+      <p>Most PEFT methods fall into three groups. <strong>Additive</strong> methods insert small new modules (adapters, IA3). <strong>Soft prompt</strong> methods learn a few trainable vectors that sit in front of the input (prefix tuning, prompt tuning, P-tuning). <strong>Reparameterization</strong> methods represent the weight update in a compact form (LoRA, QLoRA, DoRA). The figure shows where each one trains.</p>
+
+      <figure class="post-figure">
+        <img src="/assets/images/blog/peft-parameter-efficient-fine-tuning-methods.webp" alt="Diagram of a frozen transformer layer showing where each PEFT method trains: soft prompt vectors before the input for prompt tuning, prefix tuning and P-tuning; low-rank matrices beside the attention weights for LoRA, QLoRA and DoRA; scaling vectors on activations for IA3; and small inserted modules after the attention and feed-forward blocks for adapters" width="1600" height="900" loading="lazy" decoding="async">
+        <figcaption>Every PEFT method keeps the base model frozen. They differ in where the small trainable piece goes.</figcaption>
+      </figure>
+
+      <h3 id="lora">LoRA (Low-Rank Adaptation)</h3>
+      <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2106.09685" target="_blank" rel="noopener">"LoRA: Low-Rank Adaptation of Large Language Models"</a>, Hu et al., June 2021.</p>
+      <p>LoRA freezes the pretrained weights and, in the paper's words, "injects trainable rank decomposition matrices into each layer of the Transformer architecture." In practice that means two small matrices whose product is a low-rank update to an original weight. Only the small matrices are trained. Because the update can be merged back into the weights after training, the paper reports "no additional inference latency," unlike adapters, which add layers that run at inference time. Hugging Face's <a href="https://huggingface.co/docs/peft/package_reference/lora" target="_blank" rel="noopener">LoRA documentation</a> exposes the key settings: the rank <code>r</code>, a scaling factor <code>lora_alpha</code>, and <code>target_modules</code>, the layers to adapt, and offers a <code>merge_and_unload()</code> function "to merge the adapter weights with the base model."</p>
+
+      <h3 id="qlora">QLoRA (Quantized LoRA)</h3>
+      <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2305.14314" target="_blank" rel="noopener">"QLoRA: Efficient Finetuning of Quantized LLMs"</a>, Dettmers et al., May 2023.</p>
+      <p>QLoRA stores the frozen base model in 4-bit precision and trains LoRA adapters on top. It introduced a 4-bit data type called NormalFloat (NF4), "double quantization" and "paged optimizers" to manage memory spikes. The headline claim: QLoRA "reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance." The authors' Guanaco models reached "99.3% of the performance level of ChatGPT" on the Vicuna benchmark after "24 hours of finetuning on a single GPU," though the same paper warns that "current chatbot benchmarks are not trustworthy."</p>
+
+      <h3 id="adapters">Adapters</h3>
+      <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/1902.00751" target="_blank" rel="noopener">"Parameter-Efficient Transfer Learning for NLP"</a>, Houlsby et al., February 2019.</p>
+      <p>Adapters are small trainable modules added inside the network. The paper says they "add only a few trainable parameters per task, and new tasks can be added without revisiting previous ones," while the original weights stay fixed. The paper reports: "On GLUE, we attain within 0.4% of the performance of full fine-tuning, adding only 3.6% parameters per task." The trade-off is that the extra layers run on every request, which LoRA was later designed to avoid.</p>
+
+      <h3 id="prefix-tuning">Prefix Tuning</h3>
+      <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2101.00190" target="_blank" rel="noopener">"Prefix-Tuning: Optimizing Continuous Prompts for Generation"</a>, Li and Liang, January 2021.</p>
+      <p>Prefix tuning keeps the model frozen and optimizes "a small continuous task-specific vector (called the prefix)." The rest of the input attends to this prefix "as if it were 'virtual tokens'": the words of the input do not change, but the model sees extra learned context. Tested on GPT-2 for table-to-text generation and BART for summarization, the paper reports that "by learning only 0.1% of the parameters, prefix-tuning obtains comparable performance in the full data setting, outperforms fine-tuning in low-data settings."</p>
+
+      <h3 id="prompt-tuning">Prompt Tuning</h3>
+      <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2104.08691" target="_blank" rel="noopener">"The Power of Scale for Parameter-Efficient Prompt Tuning"</a>, Lester, Al-Rfou and Constant (Google), April 2021.</p>
+      <p>Prompt tuning is a simpler version of prefix tuning: it learns a few "soft prompt" vectors at the input layer only. Its key finding is about scale. Using T5 models, the authors report that prompt tuning "becomes more competitive with scale": as models exceed billions of parameters, it "closes the gap" and matches the quality of tuning all the model's weights.</p>
+
+      <h3 id="p-tuning">P-Tuning and P-Tuning v2</h3>
+      <p><strong>Papers:</strong> <a href="https://arxiv.org/abs/2103.10385" target="_blank" rel="noopener">"GPT Understands, Too"</a>, Liu et al., March 2021, and <a href="https://arxiv.org/abs/2110.07602" target="_blank" rel="noopener">"P-Tuning v2"</a>, Liu et al., October 2021.</p>
+      <p>P-tuning combines trainable continuous prompt embeddings with ordinary text prompts. The first paper reports that this makes training more stable and improves results on the LAMA knowledge probe and the SuperGLUE benchmark. P-Tuning v2 is described by its authors as an implementation of "Deep Prompt Tuning" adapted for language understanding tasks, and reports that it "matches the performance of finetuning while having only 0.1%-3% tuned parameters."</p>
+
+      <h3 id="ia3">IA3</h3>
+      <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2205.05638" target="_blank" rel="noopener">"Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning"</a>, Liu et al., May 2022.</p>
+      <p>IA3 (written (IA)<sup>3</sup> in the paper) "scales activations by learned vectors": it trains small vectors that strengthen or weaken parts of the model's internal signals, "only introducing a relatively tiny amount of new parameters." The paper's broader claim is in its title: compared with few-shot prompting, PEFT "offers better accuracy as well as dramatically lower computational costs." Its T-Few recipe reported "outperforming the state-of-the-art by 6% absolute" on the RAFT benchmark.</p>
+
+      <h3 id="dora">DoRA (Weight-Decomposed Low-Rank Adaptation)</h3>
+      <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2402.09353" target="_blank" rel="noopener">"DoRA: Weight-Decomposed Low-Rank Adaptation"</a>, Liu et al. (NVIDIA), February 2024.</p>
+      <p>DoRA splits each pretrained weight into a magnitude and a direction, then uses LoRA to update the direction. The authors report that DoRA "consistently outperforms LoRA" when fine-tuning LLaMA, LLaVA and VL-BART, without adding inference cost. In Hugging Face PEFT, DoRA is not a separate library: it is an option on the LoRA configuration, enabled with <code>use_dora</code>, and the docs note that "DoRA only supports linear and Conv2D layers."</p>
+
+      <h2 id="comparison-table">How Do the PEFT Methods Compare?</h2>
+
+      <p>The "reported result" column quotes each original paper. These are results on the paper's own models and benchmarks, so they are not directly comparable with each other.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>PEFT methods compared (results as reported in each original paper)</caption>
+          <thead><tr><th scope="col">Method</th><th scope="col">Year</th><th scope="col">What is trained</th><th scope="col">Reported result</th><th scope="col">Extra cost at inference</th><th scope="col">Good fit</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="#adapters">Adapters</a></th><td>2019</td><td>Small adapter modules inside the network</td><td>Within 0.4% of full fine-tuning on GLUE with 3.6% added parameters per task</td><td>Yes, extra layers run</td><td>Many tasks on one shared model</td></tr>
+            <tr><th scope="row"><a href="#prefix-tuning">Prefix tuning</a></th><td>2021</td><td>A learned prefix the model attends to as virtual tokens</td><td>Comparable to fine-tuning with 0.1% of parameters; better in low-data settings</td><td>Slightly longer context</td><td>Generation tasks with little data</td></tr>
+            <tr><th scope="row"><a href="#prompt-tuning">Prompt tuning</a></th><td>2021</td><td>Soft prompt vectors at the input only</td><td>Closes the gap with full tuning as models reach billions of parameters</td><td>Slightly longer context</td><td>Very large models, smallest footprint</td></tr>
+            <tr><th scope="row"><a href="#p-tuning">P-tuning v2</a></th><td>2021</td><td>Deep trainable prompts (deep prompt tuning)</td><td>Matches fine-tuning with 0.1% to 3% tuned parameters</td><td>Slightly longer context</td><td>Understanding tasks such as classification</td></tr>
+            <tr><th scope="row"><a href="#lora">LoRA</a></th><td>2021</td><td>Low-rank matrices beside chosen weights</td><td>10,000x fewer trainable parameters and 3x less GPU memory than fully fine-tuning GPT-3 175B</td><td>None once merged</td><td>Default choice for most LLM tasks</td></tr>
+            <tr><th scope="row"><a href="#ia3">IA3</a></th><td>2022</td><td>Vectors that rescale activations</td><td>T-Few beat the prior best on RAFT by 6% absolute</td><td>Negligible</td><td>Few-shot tasks, tiny adapters</td></tr>
+            <tr><th scope="row"><a href="#qlora">QLoRA</a></th><td>2023</td><td>LoRA on a 4-bit frozen base model</td><td>65B model fine-tuned on a single 48GB GPU at 16-bit task performance</td><td>None beyond the base model's own precision choice</td><td>Large models on limited hardware</td></tr>
+            <tr><th scope="row"><a href="#dora">DoRA</a></th><td>2024</td><td>LoRA on the direction, plus a magnitude vector</td><td>Consistently outperformed LoRA on LLaMA, LLaVA and VL-BART</td><td>None once merged</td><td>When LoRA quality falls short</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="how-to-choose">How Do You Choose a PEFT Method?</h2>
+
+      <p>For most teams adapting an open-weight LLM today, the decision is short:</p>
+      <ol>
+        <li><strong>Start with LoRA.</strong> It has the widest tool support, no added inference latency once merged, and it is the base for QLoRA and DoRA.</li>
+        <li><strong>Switch to QLoRA if memory is the problem.</strong> If the model does not fit on your GPU for LoRA training, the 4-bit base model is the usual fix.</li>
+        <li><strong>Try DoRA if quality is the problem.</strong> In Hugging Face PEFT it is one setting on your existing LoRA configuration, so it is a cheap experiment.</li>
+        <li><strong>Consider soft prompts or IA3 for many small tasks.</strong> Their papers report very small trainable footprints, which helps when you store many task variants.</li>
+        <li><strong>Use classic adapters mainly for existing setups.</strong> They work well but add inference layers that LoRA avoids.</li>
+      </ol>
+      <p>Whatever you choose, the data matters more than the method. Google's tuning guide says "high-quality, well-labeled data is crucial for good performance and better than quantity."</p>
+
+      <h2 id="tools-and-vendors">Which Tools and AI Vendors Support Fine-Tuning in 2026?</h2>
+
+      <p>Vendor options changed a lot this year. This table reflects each vendor's own documentation as checked on December 25, 2026.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Fine-tuning availability by vendor, December 25, 2026</caption>
+          <thead><tr><th scope="col">Vendor or tool</th><th scope="col">Fine-tuning status</th><th scope="col">Source</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Hugging Face PEFT (open source)</th><td>Supports LoRA, DoRA, IA3, prefix tuning, prompt tuning, P-tuning and more for open-weight models; integrated with Transformers, Diffusers and Accelerate</td><td><a href="https://huggingface.co/docs/peft/index" target="_blank" rel="noopener">PEFT docs</a></td></tr>
+            <tr><th scope="row">OpenAI</th><td>"The self-serve fine-tuning API and dashboard shut down on December 15, 2026." Existing fine-tuned models keep working for inference until their base models shut down</td><td><a href="https://developers.openai.com/api/docs/guides/supervised-fine-tuning" target="_blank" rel="noopener">OpenAI supervised fine-tuning guide</a></td></tr>
+            <tr><th scope="row">Google (Gemini on Vertex AI)</th><td>Supervised fine-tuning, preference tuning and reinforcement fine-tuning. Supervised tuning is listed for Gemini 3.8 Flash, 3.5 Flash, 3.5 Flash-Lite, 3.1 Flash-Lite, 2.5 Pro, 2.5 Flash and 2.5 Flash-Lite</td><td><a href="https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning" target="_blank" rel="noopener">Google tuning overview</a></td></tr>
+            <tr><th scope="row">Anthropic (Claude)</th><td>The current models overview lists no fine-tuning option. On Amazon Bedrock, Claude 3 Haiku is the only Anthropic model in the fine-tuning supported-models list</td><td><a href="https://platform.claude.com/docs/en/models/overview" target="_blank" rel="noopener">Claude models overview</a>; <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/custom-model-fine-tuning.html" target="_blank" rel="noopener">Bedrock fine-tuning docs</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Google's documentation is the one that names the technique directly: "Parameter-efficient tuning, also called adapter tuning," updates "a relatively small subset of the model's parameters" and "is more resource efficient and cost effective compared to full fine-tuning." If you have existing OpenAI fine-tuned models, check the shutdown dates in OpenAI's guide: its example lists fine-tuned <code>gpt-4.1-2025-04-14</code> and <code>gpt-4.1-mini-2025-04-14</code> models shutting down on January 14, 2027.</p>
+
+      <p>For a wider view of which models launched this year and which are open-weight, see our <a href="/llm-news/llm-release-timeline-2026/">timeline of every major LLM release of 2026</a>.</p>
+
+      <h2 id="fine-tuning-vs-prompting-vs-rag">When Does Fine-Tuning Beat Prompting or RAG?</h2>
+
+      <p>Both OpenAI and Google tell you to try prompting first. OpenAI's <a href="https://developers.openai.com/api/docs/guides/model-optimization" target="_blank" rel="noopener">model optimization guide</a> says "the prompt engineering process may be all you need," and recommends including relevant context "from private databases or current, up-to-the-minute information" in the prompt, which is what retrieval-augmented generation (RAG) does. Google's tuning guide says: "Start with prompting to find the optimal prompt. Then, move on to fine-tuning (if required)."</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <caption>Prompting, RAG or fine-tuning: which one fits the job</caption>
+          <thead><tr><th scope="col">Your situation</th><th scope="col">Best first choice</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Few or no labeled examples, or you are still prototyping</th><td>Prompting</td><td>Google lists "limited labeled data" and "rapid prototyping" as reasons to prompt</td></tr>
+            <tr><th scope="row">The model needs facts that change: prices, inventory, policies</th><td>RAG</td><td>Retrieved context stays current; facts baked into weights go stale</td></tr>
+            <tr><th scope="row">A narrow, repeated task with 100 or more good examples</th><td>Fine-tuning (PEFT)</td><td>Google says tuning works best with labeled data, "think 100 examples or more"</td></tr>
+            <tr><th scope="row">A consistent output format or house style that prompts keep missing</th><td>Fine-tuning (PEFT)</td><td>Google lists "domain-specific style or tone" as a supervised tuning use</td></tr>
+            <tr><th scope="row">Classification, sentiment or entity extraction at high volume</th><td>Fine-tuning (PEFT)</td><td>Google recommends supervised tuning for "classification, sentiment analysis, entity extraction"</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Fine-tuning is the wrong tool for teaching a model facts. It changes how a model behaves, not what it can look up. If wrong facts are the problem, read our guide on <a href="/llm-news/how-to-reduce-llm-hallucinations/">how to reduce LLM hallucinations</a>, which covers grounding answers in sources. If output quality is the problem, start with <a href="/llm-news/prompt-engineering-for-content/">current prompt engineering advice for content</a> before training anything.</p>
+
+      <h2 id="marketing-use-cases">How Can Marketing Teams Use PEFT?</h2>
+
+      <p>PEFT is most useful to marketers who run open-weight models in-house or on Gemini, for tasks with a lot of repetition. Three examples:</p>
+
+      <h3 id="brand-voice">Brand voice</h3>
+      <p>Train a LoRA adapter on a few hundred approved pieces of your own copy, paired with the briefs that produced them. The goal is tone and structure, not facts. Keep product claims, prices and dates in the prompt or a retrieval step so they stay current.</p>
+
+      <h3 id="classification">Classification and tagging</h3>
+      <p>Routing support tickets, tagging reviews by sentiment, labeling leads by intent or sorting keywords by search intent are all narrow tasks with clear right answers. This matches Google's own list of recommended supervised tuning uses, and it is where a small adapter can replace long, expensive prompts.</p>
+
+      <h3 id="product-copy">Product copy at scale</h3>
+      <p>For a catalog with thousands of products, an adapter can learn your description format: length, sections and the attributes to mention. Feed the product facts in at generation time from your product data, never from the model's memory.</p>
+
+      <h3 id="guardrails">Guardrails before you ship</h3>
+      <ul>
+        <li><strong>Hold out a test set.</strong> Keep 10% to 20% of your examples out of training and compare the tuned model against your best prompt on them. Ship only if it wins.</li>
+        <li><strong>Check rights and privacy.</strong> Train only on content you own or are licensed to use, and remove customer personal data from training files.</li>
+        <li><strong>Keep a human editor.</strong> A tuned model can sound right and still be wrong. Fact-check before publishing, and review Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies#scaled-content" target="_blank" rel="noopener">spam policy on scaled content abuse</a> if you publish at volume.</li>
+        <li><strong>Plan for model retirement.</strong> Adapters are tied to one base model version. When the vendor retires it, as OpenAI's shutdown shows, you retrain.</li>
+      </ul>
+
+      <p>Not sure which base model to start from? Our guide to the <a href="/blog/best-llm-for-business-and-marketing/">best LLM for business and marketing</a> compares current models by price and strengths, and our <a href="/blog/ai-agents-for-marketing/">guide to AI agents for marketing</a> covers where tuned models fit into automated workflows.</p>
+
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>PEFT trains a small add-on and freezes the base model, cutting training memory and storage while aiming for full fine-tuning quality.</li>
+        <li>LoRA is the default method; QLoRA saves memory, DoRA targets quality, and soft prompts and IA3 train very small sets of parameters.</li>
+        <li>The headline numbers come from the original papers on their own benchmarks. Test on your own data before trusting any of them.</li>
+        <li>As of December 25, 2026, Gemini supports tuning, OpenAI's self-serve fine-tuning is closed and current Claude models list no fine-tuning option.</li>
+        <li>Prompt first, add retrieval for facts, and fine-tune only for narrow, repeated tasks with about 100 or more good examples.</li>
+      </ul>
+
+      <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+      <h3 id="faq-1">What is parameter-efficient fine-tuning in simple terms?</h3>
+      <p>Parameter-efficient fine-tuning (PEFT) teaches a large language model a new task by training a small add-on, such as a LoRA adapter, while the original model weights stay frozen. It costs far less memory and storage than retraining the whole model.</p>
+      <h3 id="faq-2">What are the main PEFT methods?</h3>
+      <p>The main PEFT methods are LoRA, QLoRA, DoRA, adapters, prefix tuning, prompt tuning, P-tuning and IA3. LoRA and its variants are the most widely used for large language models today.</p>
+      <h3 id="faq-3">Is LoRA the same as PEFT?</h3>
+      <p>No. PEFT is the category and LoRA is one method in it. LoRA trains small low-rank matrices next to the model's weights, and Hugging Face's PEFT library supports it alongside other methods such as IA3 and prompt tuning.</p>
+      <h3 id="faq-4">How many examples do I need to fine-tune an LLM?</h3>
+      <p>Google's Gemini tuning guide says fine-tuning is most effective with labeled data and suggests thinking of 100 examples or more. It also says high-quality, well-labeled data matters more than quantity.</p>
+      <h3 id="faq-5">Can I fine-tune ChatGPT or Claude?</h3>
+      <p>As of December 25, 2026, OpenAI's documentation says its self-serve fine-tuning API and dashboard shut down on December 15, 2026. Anthropic's current models overview lists no fine-tuning option, and on Amazon Bedrock only Claude 3 Haiku appears in the fine-tuning list. Google still offers supervised tuning for several Gemini models.</p>
+      <h3 id="faq-6">Should I fine-tune or use RAG?</h3>
+      <p>Use retrieval-augmented generation (RAG) when the model needs current or changing facts, and fine-tuning when you need a consistent behavior, format or style for a narrow task. Both OpenAI and Google advise trying prompting first, and many teams combine RAG with a tuned model.</p>
+
+      <h2 id="where-to-start">Where to Start</h2>
+      <p>Write down the task, collect 100 or more of your best real examples and build the strongest prompt you can. If the prompt still misses on a held-out test set, train a LoRA adapter and compare the two on the same test. Keep whichever wins.</p>
+      <p>If you want help deciding, our team builds AI workflows for marketing, from <a href="/services/marketing-automation/">marketing automation</a> to <a href="/services/ai-lead-agents/">AI lead agents</a> and <a href="/services/ai-seo/">AI SEO and content</a>. <a href="/book-a-call/">Book a free call</a>, or send your details below and our founder, Mohd Adil Kazmi, will reply personally with whether prompting, RAG or fine-tuning fits your use case.</p>
+
+      <!-- silo:start -->
+      <aside class="silo-nav" aria-labelledby="silo-nav-title">
+        <p class="silo-eyebrow">Part of our AI Marketing &amp; Automation guides</p>
+        <h2 id="silo-nav-title">More on <a href="/blog/category/ai-marketing/">AI Marketing &amp; Automation</a></h2>
+        <ul class="silo-list">
+          <li><a href="/blog/mql-vs-sql/">MQL vs SQL: What Each Means, How They Differ and How to Hand Off</a></li>
+          <li><a href="/blog/brand-storytelling/">Brand Storytelling: A 5-Part Framework, a Fill-In Template and Real Brand Story Examples</a></li>
+          <li><a href="/blog/word-of-mouth-marketing/">Word of Mouth Marketing in the AI Era: Types, Real Examples, Referral Programs and the FTC Rules</a></li>
+          <li><a href="/blog/demand-generation-vs-lead-generation/">Demand Generation vs Lead Generation: Differences, Funnel and Budget</a></li>
+          <li><a href="/blog/types-of-digital-marketing/">Types of Digital Marketing: 12 Channels Compared, and How to Pick Your First Two or Three</a></li>
+          <li><a href="/blog/zapier-pricing/">Zapier Pricing: Every Plan, Task Tier and What You Will Actually Pay</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/ai-lead-agents/">AI Lead Agents</a> · <a href="/services/marketing-automation/">Marketing Automation</a> · <a href="/services/email-marketing/">Email Marketing</a> · <a href="/blog/category/ai-marketing/" class="silo-all">All AI Marketing &amp; Automation guides →</a></p>
+      </aside>
+      <!-- silo:end -->
+
+      <section class="lead-box" aria-labelledby="lead-title-post">
+        <span class="lead-eyebrow">Free AI use case review</span>
+        <h2 id="lead-title-post" class="lead-title">Should you fine-tune, prompt or use RAG?</h2>
+        <p class="lead-text">Send your website and the task you want an LLM to do. I'll reply personally with the approach I would test first and what data you would need.</p>
+        <form class="lead-form" data-form-name="blog-peft-parameter-efficient-fine-tuning" method="post" action="https://formsubmit.co/adil@llmsmarketing.com">
+          <input type="hidden" name="_subject" value="New blog lead: PEFT parameter-efficient fine-tuning">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-post" class="form-label">Name</label>
+              <input type="text" id="lead-name-post" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-post" class="form-label">Email</label>
+              <input type="email" id="lead-email-post" class="form-control" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-post" class="form-label">Website</label>
+              <input type="text" id="lead-website-post" class="form-control" name="website" placeholder="yourwebsite.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-post" class="form-label">What task do you want an LLM to handle? <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-post" class="form-control" name="message" rows="3" placeholder="e.g. Tag 5,000 product reviews by sentiment every month"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Review</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fpeft-parameter-efficient-fine-tuning%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fpeft-parameter-efficient-fine-tuning%2F&amp;text=Parameter-Efficient%20Fine-Tuning%20(PEFT)%3A%208%20Methods%20Explained" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fpeft-parameter-efficient-fine-tuning%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Parameter-Efficient%20Fine-Tuning%20(PEFT)%3A%208%20Methods%20Explained&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fblog%2Fpeft-parameter-efficient-fine-tuning%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/blog/peft-parameter-efficient-fine-tuning/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">Written by</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. The work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More articles</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-profiles">
+        <span class="footer-profiles-label">Find us on</span>
+        <ul class="profile-badges"><li><a href="https://www.linkedin.com/company/llms-marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on LinkedIn (opens in a new tab)"><span class="profile-badge-icon" style="background:#0a66c2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></span>LinkedIn</a></li><li><a href="https://x.com/llmsmarketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on X (opens in a new tab)"><span class="profile-badge-icon" style="background:#000000"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></span>X</a></li><li><a href="https://clutch.co/profile/llms-marketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Clutch (opens in a new tab)"><span class="profile-badge-icon" style="background:#17313b"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.6 16.2A7 7 0 1 1 17.6 7.8" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#ff3d2e"/></svg></span>Clutch</a></li><li><a href="https://www.trustpilot.com/review/llmsmarketing.com" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Trustpilot (opens in a new tab)"><span class="profile-badge-icon" style="background:#00b67a"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 1.8 2.75 7.05 7.55.42-5.86 4.78 1.94 7.31L12 17.25l-6.38 4.11 1.94-7.31L1.7 9.27l7.55-.42L12 1.8Z"/></svg></span>Trustpilot</a></li><li><a href="https://www.instagram.com/llms_marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Instagram (opens in a new tab)"><span class="profile-badge-icon" style="background:#d62976"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.1" cy="6.9" r="1.35"/></svg></span>Instagram</a></li></ul>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
