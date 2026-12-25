@@ -36,3 +36,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://llmsmarketing.com/sitemap.xml
+Sitemap: https://llmsmarketing.com/news-sitemap.xml

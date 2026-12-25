@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>LLM's Marketing: LLM News</title>
+    <link>https://llmsmarketing.com/llm-news/</link>
+    <atom:link href="https://llmsmarketing.com/llm-news/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Original analysis of LLM news, model releases, events and new AI features, and what each means for marketers.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <image>
+      <url>https://llmsmarketing.com/icon-192.png</url>
+      <title>LLM's Marketing: LLM News</title>
+      <link>https://llmsmarketing.com/llm-news/</link>
+    </image>
+    <item>
+      <title>Prompt Engineering for Content: What a 2023 Guide Got Right and What Changed</title>
+      <link>https://llmsmarketing.com/llm-news/prompt-engineering-for-content/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/prompt-engineering-for-content/</guid>
+      <description>The New Stack's 2023 prompt engineering guide checked against 2026 advice from Anthropic, OpenAI and Google, plus copy-ready prompts for marketing content.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/prompt-engineering-for-content.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/prompt-engineering-for-content.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Every Major LLM Release of 2026: The Complete Timeline</title>
+      <link>https://llmsmarketing.com/llm-news/llm-release-timeline-2026/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/llm-release-timeline-2026/</guid>
+      <description>All 78 major LLM releases of 2026 from OpenAI, Anthropic, Google, DeepSeek, Qwen and 7 more, with dates, context windows, API prices, sources and a free CSV.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/llm-release-timeline-2026.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/llm-release-timeline-2026.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>The Future of Large Language Models: 7 Trends, Current Prices and What Marketers Should Do</title>
+      <link>https://llmsmarketing.com/llm-news/future-of-large-language-models/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/future-of-large-language-models/</guid>
+      <description>Where LLMs are heading: 7 trends for 2027, official December 2026 model prices, hallucination data, open-weight models and what it all means for marketers.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/future-of-large-language-models.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/future-of-large-language-models.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>PRATHAM LLM: The Indian Army's Military AI Model Explained</title>
+      <link>https://llmsmarketing.com/llm-news/pratham-llm-indian-army/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/pratham-llm-indian-army/</guid>
+      <description>PRATHAM is a 10-billion-parameter LLM built by Neuralix AI for the Indian Army. See what launched, what it cost and which claims are still unverified.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/pratham-llm-indian-army.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/pratham-llm-indian-army.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>n1n LLM API Gateway Launch: One Key, 500+ Models</title>
+      <link>https://llmsmarketing.com/llm-news/n1n-llm-api-gateway-launch/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/n1n-llm-api-gateway-launch/</guid>
+      <description>n1n says its LLM API gateway offers 500+ AI models on one key. What the paid press release claims, what its terms say, and what to ask any reseller.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/n1n-llm-api-gateway-launch.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/n1n-llm-api-gateway-launch.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Multi-LLM Semantic Collapse: What the New Study Found</title>
+      <link>https://llmsmarketing.com/llm-news/multi-llm-semantic-collapse-study/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/multi-llm-semantic-collapse-study/</guid>
+      <description>A Nature Machine Intelligence study finds LLMs in closed loops converge in meaning as wording varies. Methods, limits and what it means for marketers.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/multi-llm-semantic-collapse-study.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/multi-llm-semantic-collapse-study.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>LeCun's 109M Text JEPA Study: What It Does and Doesn't Show</title>
+      <link>https://llmsmarketing.com/llm-news/lecun-109m-text-jepa-study/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/lecun-109m-text-jepa-study/</guid>
+      <description>A LeCun and Balestriero preprint says a 109M text JEPA matches vision models better than LLMs up to 72B. What was measured, the caveats, and what it isn't.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/lecun-109m-text-jepa-study.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/lecun-109m-text-jepa-study.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>IndiaAI Foundation Model Startups: The Second Cohort Rush and What Happened Next</title>
+      <link>https://llmsmarketing.com/llm-news/indiaai-foundation-model-startups-second-cohort/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/indiaai-foundation-model-startups-second-cohort/</guid>
+      <description>IndiaAI foundation model update: startups raced a March 2025 deadline, 12 teams were picked and Sarvam and BharatGen shipped models. What brands should watch.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/indiaai-foundation-model-startups-second-cohort.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/indiaai-foundation-model-startups-second-cohort.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>India's AI Developer Base: Google's 2024 Claim and the Data Since</title>
+      <link>https://llmsmarketing.com/llm-news/india-ai-developer-base/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/india-ai-developer-base/</guid>
+      <description>Google said India's AI developer base was huge in 2024. Here is what GitHub, OpenAI and IndiaAI data show since, and what it means for US marketers.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/india-ai-developer-base.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/india-ai-developer-base.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>How to Reduce LLM Hallucinations in 2026: What Works, What Does Not, and How to Protect Your Brand</title>
+      <link>https://llmsmarketing.com/llm-news/how-to-reduce-llm-hallucinations/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/how-to-reduce-llm-hallucinations/</guid>
+      <description>How to reduce LLM hallucinations: why models make things up, 8 fixes ranked by effort and impact, and how to stop ChatGPT and Gemini misstating your brand.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/how-to-reduce-llm-hallucinations.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/how-to-reduce-llm-hallucinations.jpg" type="image/jpeg" length="0"/>
+    </item>
+  </channel>
+</rss>

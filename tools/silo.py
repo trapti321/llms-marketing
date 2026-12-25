@@ -446,6 +446,8 @@ def build_hub(silo, infos, template):
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0C1322">
   <link rel="canonical" href="{SITE}{url}">
+  <link rel="alternate" type="application/rss+xml" title="LLM's Marketing: articles" href="{SITE}/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="LLM's Marketing: LLM News" href="{SITE}/llm-news/feed.xml">
   <meta name="description" content="{esc(silo['desc'])}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta property="og:type" content="website">
