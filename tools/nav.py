@@ -22,6 +22,7 @@ SERVICES = [
     ("/services/b2b-seo/", "B2B SEO", "SEO and AI shortlists for SaaS and services"),
     ("/services/conversion-rate-optimization/", "Conversion Rate Optimization", "CRO testing that turns traffic into leads"),
     ("/services/saas-seo/", "SaaS SEO", "Organic and AI search growth for software"),
+    ("/services/saas-seo-consultant/", "SaaS SEO Consultant", "Senior SaaS SEO advice for in-house teams"),
     ("/services/international-seo/", "International SEO", "Multilingual SEO and hreflang done right"),
     ("/services/seo-consulting/", "SEO Consulting", "Senior SEO and AI search advice, hands-on"),
     ("/services/shopify-seo/", "Shopify SEO", "SEO and AI shopping visibility for Shopify"),
@@ -108,7 +109,7 @@ ABOUT = [
 SERVICE_GROUPS = [
     ("Core SEO", ["/services/seo/", "/services/local-seo/", "/services/technical-seo/", "/services/seo-audit/", "/services/link-building/",
                   "/services/website-migration-seo/", "/services/seo-consulting/", "/services/white-label-seo/"]),
-    ("SEO by Business", ["/services/ecommerce-seo/", "/services/shopify-seo/", "/services/bigcommerce-seo/", "/services/saas-seo/", "/services/b2b-seo/",
+    ("SEO by Business", ["/services/ecommerce-seo/", "/services/shopify-seo/", "/services/bigcommerce-seo/", "/services/saas-seo/", "/services/saas-seo-consultant/", "/services/b2b-seo/",
                          "/services/enterprise-seo/", "/services/national-seo/", "/services/international-seo/", "/services/franchise-seo/",
                          "/services/youtube-seo/", "/services/shopify-plus-agency/"]),
     ("AI Search & GEO", ["/services/ai-search-visibility/", "/services/chatgpt-seo-agency/", "/services/generative-engine-optimization/", "/services/answer-engine-optimization/",

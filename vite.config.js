@@ -5,6 +5,8 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost193: resolve(__dirname, 'blog/saas-seo/index.html'),
+        ServicesSaasSeoConsultant: resolve(__dirname, 'services/saas-seo-consultant/index.html'),
         newsEnterpriseAiAgents2027: resolve(__dirname, 'llm-news/enterprise-ai-agents-2027/index.html'),
         blogPost192: resolve(__dirname, 'blog/google-in-1998/index.html'),
         blogPost191: resolve(__dirname, 'blog/llm-seo-roi/index.html'),

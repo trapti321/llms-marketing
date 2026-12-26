@@ -38,6 +38,7 @@ SILOS = [
         ],
         "posts": [
             "llm-seo-roi",
+            "saas-seo",
             "google-in-1998",
             "chatgpt-vs-claude-vs-gemini-vs-perplexity",
             "what-is-a-content-brief",
