@@ -37,6 +37,8 @@ SILOS = [
             "Start with the pillar guide on LLM marketing, then go deeper into recommendations, AI search visibility, structured data and how search itself is changing. For done-for-you help, see our <a href=\"/services/ai-search-visibility/\">AI search visibility service</a>, and for the data behind these guides, read our <a href=\"/report/state-of-ai-search-llm-marketing-2026/\">State of AI Search 2026 report</a>.",
         ],
         "posts": [
+            "llm-seo-roi",
+            "google-in-1998",
             "chatgpt-vs-claude-vs-gemini-vs-perplexity",
             "what-is-a-content-brief",
             "reddit-marketing",
@@ -126,6 +128,8 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "what-is-an-llm",
+            "notebooklm-for-marketing",
             "zapier-pricing",
             "best-webflow-agencies",
             "peft-parameter-efficient-fine-tuning",

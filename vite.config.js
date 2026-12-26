@@ -5,6 +5,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        newsEnterpriseAiAgents2027: resolve(__dirname, 'llm-news/enterprise-ai-agents-2027/index.html'),
+        blogPost192: resolve(__dirname, 'blog/google-in-1998/index.html'),
+        blogPost191: resolve(__dirname, 'blog/llm-seo-roi/index.html'),
+        blogPost190: resolve(__dirname, 'blog/notebooklm-for-marketing/index.html'),
+        blogPost189: resolve(__dirname, 'blog/what-is-an-llm/index.html'),
         blogPost188: resolve(__dirname, 'blog/chatgpt-vs-claude-vs-gemini-vs-perplexity/index.html'),
         blogPost187: resolve(__dirname, 'blog/zapier-pricing/index.html'),
         blogPost186: resolve(__dirname, 'blog/best-webflow-agencies/index.html'),

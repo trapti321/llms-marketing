@@ -6,12 +6,22 @@
     <atom:link href="https://llmsmarketing.com/llm-news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Original analysis of LLM news, model releases, events and new AI features, and what each means for marketers.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 -0500</lastBuildDate>
     <image>
       <url>https://llmsmarketing.com/icon-192.png</url>
       <title>LLM's Marketing: LLM News</title>
       <link>https://llmsmarketing.com/llm-news/</link>
     </image>
+    <item>
+      <title>Enterprise AI Agent Adoption: 2026 Data and the 2027 Outlook</title>
+      <link>https://llmsmarketing.com/llm-news/enterprise-ai-agents-2027/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/enterprise-ai-agents-2027/</guid>
+      <description>How many enterprises use AI agents in 2026 and what 2027 holds, with sourced data from Deloitte, McKinsey, the Census Bureau, Menlo Ventures and Gartner.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/enterprise-ai-agents-2027.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/enterprise-ai-agents-2027.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Prompt Engineering for Content: What a 2023 Guide Got Right and What Changed</title>
       <link>https://llmsmarketing.com/llm-news/prompt-engineering-for-content/</link>

@@ -113,6 +113,10 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [What Is an LLM? Large Language Models Explained in Plain English](https://llmsmarketing.com/blog/what-is-an-llm/)
+- [NotebookLM Is Now Gemini Notebook: What It Is and How Marketers Use It](https://llmsmarketing.com/blog/notebooklm-for-marketing/)
+- [7 LLM SEO Tracking Tools for Proving ROI, and How to Build the Case](https://llmsmarketing.com/blog/llm-seo-roi/)
+- [Google in 1998: What the First Google Looked Like and How Search Changed to AI Mode](https://llmsmarketing.com/blog/google-in-1998/)
 - [Compare ChatGPT, Claude, Gemini and Perplexity: Plans, Models, Privacy and Best Uses](https://llmsmarketing.com/blog/chatgpt-vs-claude-vs-gemini-vs-perplexity/)
 - [Zapier Pricing: Every Plan, Task Tier and What You Will Actually Pay](https://llmsmarketing.com/blog/zapier-pricing/)
 - [Best Webflow Agencies in 2027: 10 Premium Partners Compared by Fit and Starting Price](https://llmsmarketing.com/blog/best-webflow-agencies/)
@@ -160,6 +164,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [How to Rank on Claude: What Anthropic Documents, What Studies Show and What to Do](https://llmsmarketing.com/blog/how-to-rank-on-claude/)
 - [How AI Decides Which Brands to Recommend, and Why Yours Is Missing](https://llmsmarketing.com/blog/how-ai-decides-which-brands-to-recommend/)
 - [What Is YouTube SEO? How It Works, Why It Matters and How to Do It](https://llmsmarketing.com/blog/what-is-youtube-seo/)
+- [Enterprise AI Agent Adoption: 2026 Data and the 2027 Outlook](https://llmsmarketing.com/llm-news/enterprise-ai-agents-2027/)
 - [Prompt Engineering for Content: What a 2023 Guide Got Right and What Changed](https://llmsmarketing.com/llm-news/prompt-engineering-for-content/): a 2023 New Stack prompt guide checked against 2026 Anthropic, OpenAI and Google docs, plus copy-ready marketing prompts
 - [Every Major LLM Release of 2026: The Complete Timeline](https://llmsmarketing.com/llm-news/llm-release-timeline-2026/): 78 releases with dates, context windows, API prices and a free CSV dataset (CC BY 4.0)
 - [The Future of Large Language Models: 7 Trends, Current Prices and What Marketers Should Do](https://llmsmarketing.com/llm-news/future-of-large-language-models/)
