@@ -87,8 +87,8 @@
           }
         ],
         "datePublished": "2026-12-12",
-        "dateModified": "2026-12-12",
-        "wordCount": 3059,
+        "dateModified": "2026-12-26",
+        "wordCount": 3676,
         "inLanguage": "en",
         "mainEntityOfPage": {
           "@type": "WebPage",
@@ -121,6 +121,7 @@
           }
         ],
         "citation": [
+          "https://developers.google.com/search/docs/fundamentals/get-on-google",
           "https://support.google.com/webmasters/answer/7576553",
           "https://support.google.com/webmasters/answer/17011165",
           "https://support.google.com/webmasters/answer/17011259",
@@ -198,6 +199,30 @@
               "@type": "Answer",
               "text": "Warning signs include growth that is only branded, traffic rising while leads stay flat, no dated log of pages changed, rankings reported for terms with no impressions, guaranteed rankings, every drop blamed on the algorithm, and the agency owning your Search Console or GA4 accounts. After six months, you should see non-branded growth and a clear explanation of the work."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does SEO take to work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google does not publish a timeline, and it says it can take a few weeks for Google to notice a new site or changes to an existing one. For an established business site, we usually see impressions rise in months 1 to 3, non-branded clicks in months 4 to 6, and leads and revenue in months 6 to 12. New domains take longer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I check if my SEO is working for free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Google Search Console and Google Analytics 4 are free. In Search Console, compare non-branded clicks and impressions with the same period last year. In GA4, open the Landing page report filtered to Organic Search and add key events. Your CRM then shows which of those leads became customers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I see traffic from ChatGPT in Google Analytics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GA4 has a default AI Assistant channel for visits from sources like ChatGPT, Gemini, Deepseek, Copilot and Grok. Open the Traffic acquisition report and look for that channel. Visits from Google's AI Overviews and AI Mode are counted as Organic Search instead, and the Search Console Generative AI report breaks them out."
+            }
           }
         ]
       }
@@ -268,7 +293,7 @@
       <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></nav>
       <div class="post-meta"><a href="/blog/category/ai-search-geo/">AI Search &amp; GEO</a></div>
       <h1>How to Know if SEO Is Working: A Self-Check for Business Owners</h1>
-      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-12">December 12, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-12">December 12, 2026</time></span></p>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-12">December 12, 2026</time></span> <span class="pd-item"><b>Updated</b> <time datetime="2026-12-26">December 26, 2026</time></span></p>
       <div class="post-byline">
         <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
           <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
@@ -296,12 +321,12 @@
           <summary id="toc-title">Table of Contents</summary>
           <ol>
           <li><a href="#three-question-test">Is My SEO Working? The Three-Question Test</a></li>
-          <li><a href="#leading-vs-lagging">Leading vs Lagging Indicators by Month</a></li>
-          <li><a href="#search-console">Where to Look in Google Search Console</a></li>
+          <li><a href="#leading-vs-lagging">How Long Does SEO Take to Show Results?</a></li>
+          <li><a href="#search-console">How Do I Check SEO Results in Google Search Console?</a></li>
           <li><a href="#ga4">Where to Look in GA4 (and Your CRM)</a></li>
           <li><a href="#ai-signals">AI-Era Signals: AI Overviews, AI Mode and ChatGPT</a></li>
-          <li><a href="#seo-kpis">SEO KPIs That Matter, and Ones That Don't</a></li>
-          <li><a href="#red-flags">Red Flags That Your SEO Agency Isn't Working</a></li>
+          <li><a href="#seo-kpis">Which SEO KPIs Prove SEO Is Working?</a></li>
+          <li><a href="#red-flags">How Do I Know if My SEO Agency Is Not Working?</a></li>
           <li><a href="#checklist">The 10-Question SEO Self-Check</a></li>
           <li><a href="#if-not-working">What to Do if SEO Isn't Working</a></li>
           <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
@@ -335,6 +360,16 @@
 
       <p>This is a self-check for business owners, not a reporting template: the signals to expect by month, the exact Search Console and GA4 reports to open, AI-era signals, agency red flags and a 10-question checklist.</p>
 
+      <div class="post-tldr" role="note" aria-labelledby="quick-answers-title">
+        <p class="post-tldr-title" id="quick-answers-title">Quick answers</p>
+        <ul>
+          <li><strong>How long does SEO take to work?</strong> Google does not publish a timeline. Its <a href="https://developers.google.com/search/docs/fundamentals/get-on-google" target="_blank" rel="noopener">Search Central guide</a> says "it can take a few weeks for Google to notice a new site, or any changes." In our experience, impressions move in months 1 to 3, non-branded clicks in months 4 to 6, and leads in months 6 to 12.</li>
+          <li><strong>Can I check if my SEO is working for free?</strong> Yes. Google Search Console shows clicks and impressions from Google Search, and Google Analytics 4 shows what organic visitors do next; both are free. Compare non-branded clicks with the same period last year, then check key events such as forms and calls from organic landing pages.</li>
+          <li><strong>How do I see traffic from ChatGPT in Google Analytics?</strong> GA4 has an AI Assistant channel for visits "from sources like ChatGPT, Gemini, Deepseek, Copilot, or Grok," according to <a href="https://support.google.com/analytics/answer/9756891?hl=en" target="_blank" rel="noopener">Google's channel documentation</a>. Visits from Google's AI Overviews and AI Mode are counted as Organic Search instead, and Search Console reports them separately.</li>
+          <li><strong>Is ranking higher proof that SEO is working?</strong> No. Rankings are a diagnostic, not a result. Google's <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" target="_blank" rel="noopener">guide to hiring an SEO</a> says "No one can guarantee a #1 ranking on Google." Judge SEO on non-branded clicks, organic key events and qualified leads, compared with the same period last year.</li>
+        </ul>
+      </div>
+
       <aside class="post-note">
         <p><strong>How this guide was written:</strong> report names, menu paths and metric definitions come from Search Console Help, Google Search Central and Google Analytics Help, opened on December 12, 2026 and linked in place. One industry study (Ahrefs) is labeled as such. The month-by-month expectations, red flags and checklist are LLM's Marketing's practitioner view, not Google guidance.</p>
       </aside>
@@ -351,7 +386,7 @@
 
       <p>Most confusion comes from mixing these up: celebrating rankings when nobody converts, or panicking about flat revenue in month two. For how long each stage usually takes, see our guide to <a href="/blog/how-long-does-seo-take/">how long SEO takes to work</a>.</p>
 
-      <h2 id="leading-vs-lagging">Leading vs Lagging SEO Indicators: What to Expect by Month</h2>
+      <h2 id="leading-vs-lagging">How Long Does SEO Take to Show Results? What to Expect by Month</h2>
 
       <p>Leading indicators (indexing, impressions, new queries) move first and tell you the work is being seen. Lagging indicators (key events, qualified leads, revenue) move later and tell you the work is paying off. Judge each stage by the right indicator, or you will either quit too early or wait too long.</p>
 
@@ -377,7 +412,7 @@
 
       <p>These ranges are typical for an established business site, not promises; new domains and competitive markets stretch every stage. Google does not publish a timeline; its guide to <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" target="_blank" rel="noopener">hiring an SEO</a> suggests asking candidates "What kind of results do you expect to see, and in what timeframe?" and "How do you measure your success?"</p>
 
-      <h2 id="search-console">Where to Look in Google Search Console</h2>
+      <h2 id="search-console">How Do I Check SEO Results in Google Search Console?</h2>
 
       <p>Google Search Console is the only first-party record of how your site performs in Google Search before the click. Four views answer most "is SEO working" questions.</p>
 
@@ -435,9 +470,9 @@
       <h3 id="ai-expectations">What this means for your expectations</h3>
       <p>AI Overviews can lower clicks even when your visibility improves. In an industry study, <a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" target="_blank" rel="noopener">Ahrefs found</a> that the presence of an AI Overview "now correlates with a 58% lower average clickthrough rate for the top-ranking page," based on 300,000 keywords and December 2025 data. That is a correlation, not a Google figure, but it explains why impressions can rise while clicks stay flat. Judge informational topics on impressions, AI impression share and leads, not clicks alone.</p>
 
-      <p>The work itself does not change. Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">guide to optimizing for generative AI search</a> says that from Google Search's perspective, optimizing for generative AI search "is optimizing for the search experience, and thus still SEO." Outside Google, run a fixed set of buyer prompts in ChatGPT, Perplexity and Gemini each quarter. No one can guarantee AI citations; our guide to <a href="/blog/llm-visibility/">measuring LLM visibility</a> shows how to track them honestly.</p>
+      <p>The work itself does not change. Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">guide to optimizing for generative AI search</a> says that from Google Search's perspective, optimizing for generative AI search "is optimizing for the search experience, and thus still SEO." Outside Google, run a fixed set of buyer prompts in ChatGPT, Perplexity and Gemini each quarter. No one can guarantee AI citations; our guide to <a href="/blog/llm-visibility/">measuring LLM visibility</a> shows how to track them honestly. To see how each assistant finds and cites sources, compare <a href="/blog/chatgpt-vs-claude-vs-gemini-vs-perplexity/">ChatGPT, Claude, Gemini and Perplexity</a>.</p>
 
-      <h2 id="seo-kpis">SEO KPIs That Matter, and Ones That Don't</h2>
+      <h2 id="seo-kpis">Which SEO KPIs Prove SEO Is Working?</h2>
 
       <p>The SEO KPIs that prove SEO is working are tied to customers: non-branded clicks, organic key events, qualified leads and revenue. Everything else is a diagnostic.</p>
 
@@ -459,7 +494,7 @@
 
       <p>Third-party scores help with competitor comparisons, as our explainer on <a href="/blog/seo-visibility-score/">SEO visibility scores</a> shows, but Google's hiring guide warns that third-party tools "don't have access to Google's internal ranking data." For how to package these KPIs into a monthly document, see our guide to <a href="/blog/seo-report/">what an SEO report should include</a>.</p>
 
-      <h2 id="red-flags">Red Flags That Your SEO Agency Isn't Working</h2>
+      <h2 id="red-flags">How Do I Know if My SEO Agency Is Not Working?</h2>
 
       <p>An SEO agency is probably not working if, after six months, it cannot show non-branded growth, cannot explain what it shipped, or controls your data. These are the warning signs we look for in second-opinion reviews (our practitioner view).</p>
 
@@ -498,7 +533,7 @@
 
       <ol>
         <li><strong>Check measurement.</strong> Broken GA4 tags or key events look exactly like failed SEO.</li>
-        <li><strong>Check indexing.</strong> If key pages are not indexed, nothing else matters yet.</li>
+        <li><strong>Check indexing.</strong> If key pages are not indexed, nothing else matters yet. If clicks fell rather than never arrived, run the <a href="/blog/why-did-my-google-rankings-drop/#30-minute-triage">30-minute ranking drop triage</a>.</li>
         <li><strong>Check intent.</strong> Do the queries you rank for match what buyers search?</li>
         <li><strong>Check conversion.</strong> If visitors arrive but do not act, fix the page or offer.</li>
         <li><strong>Check the market.</strong> Seasonality or a new AI Overview on your main query is different from a loss you caused.</li>
@@ -516,6 +551,15 @@
         </ul>
       </aside>
 
+      <h3 id="key-facts">Key facts for checking SEO results</h3>
+      <ul>
+        <li>Search Console's Generative AI performance report covers AI Overviews and AI Mode, and Google says it was rolled out to all properties worldwide as of August 31, 2026 (<a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener">Search Console Help</a>).</li>
+        <li>Search Console Insights shows your AI impression share in five ranges from 0 to 20% up to 80 to 100%, and only for query groups with at least 100 impressions (<a href="https://support.google.com/webmasters/answer/16308503" target="_blank" rel="noopener">Search Console Help</a>).</li>
+        <li>GA4 counts AI Overviews and AI Mode visits as Organic Search and puts ChatGPT, Gemini, Deepseek, Copilot and Grok visits in a separate AI Assistant channel (<a href="https://support.google.com/analytics/answer/9756891?hl=en" target="_blank" rel="noopener">Google Analytics Help</a>).</li>
+        <li>Across 300,000 keywords with December 2025 data, Ahrefs found an AI Overview correlated with a 58% lower average clickthrough rate for the top-ranking page (<a href="https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/" target="_blank" rel="noopener">Ahrefs</a>, an industry study).</li>
+        <li>Google says "it can take a few weeks for Google to notice a new site, or any changes in your existing site" (<a href="https://developers.google.com/search/docs/fundamentals/get-on-google" target="_blank" rel="noopener">Google Search Central</a>).</li>
+      </ul>
+
       <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
 
       <h3 id="faq-1">How do I know if my SEO is working?</h3>
@@ -532,6 +576,15 @@
 
       <h3 id="faq-5">What are signs my SEO agency is not working?</h3>
       <p>Warning signs include growth that is only branded, traffic rising while leads stay flat, no dated log of pages changed, rankings reported for terms with no impressions, guaranteed rankings, every drop blamed on the algorithm, and the agency owning your Search Console or GA4 accounts. After six months, you should see non-branded growth and a clear explanation of the work.</p>
+
+      <h3 id="faq-6">How long does SEO take to work?</h3>
+      <p>Google does not publish a timeline, and it says it can take a few weeks for Google to notice a new site or changes to an existing one. For an established business site, we usually see impressions rise in months 1 to 3, non-branded clicks in months 4 to 6, and leads and revenue in months 6 to 12. New domains take longer.</p>
+
+      <h3 id="faq-7">Can I check if my SEO is working for free?</h3>
+      <p>Yes. Google Search Console and Google Analytics 4 are free. In Search Console, compare non-branded clicks and impressions with the same period last year. In GA4, open the Landing page report filtered to Organic Search and add key events. Your CRM then shows which of those leads became customers.</p>
+
+      <h3 id="faq-8">How do I see traffic from ChatGPT in Google Analytics?</h3>
+      <p>GA4 has a default AI Assistant channel for visits from sources like ChatGPT, Gemini, Deepseek, Copilot and Grok. Open the Traffic acquisition report and look for that channel. Visits from Google's AI Overviews and AI Mode are counted as Organic Search instead, and the Search Console Generative AI report breaks them out.</p>
 
       <h2 id="where-to-start">Where to Start</h2>
 
