@@ -129,6 +129,9 @@ SILOS = [
             "Each guide is vendor-neutral and built on official documentation, with the guardrails that keep automation safe and compliant. For hands-on help, see our <a href=\"/services/ai-lead-agents/\">AI lead agents</a> and <a href=\"/services/marketing-automation/\">marketing automation</a> services.",
         ],
         "posts": [
+            "top-fractional-cmo-agencies",
+            "top-ai-marketing-agencies",
+            "hire-freelance-marketers",
             "what-is-an-llm",
             "notebooklm-for-marketing",
             "zapier-pricing",
@@ -268,6 +271,7 @@ POST_INDUSTRY = {
 # Service and industry pages -> silo hub they belong to.
 PAGE_SILO = {
     "services/ai-search-visibility": "ai-search-geo",
+    "services/ai-marketing-agency": "ai-search-geo",
     "services/ai-seo": "ai-search-geo",
     "services/entity-optimization": "ai-search-geo",
     "services/ai-visibility-tracking": "ai-search-geo",

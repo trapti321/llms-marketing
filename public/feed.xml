@@ -6,12 +6,42 @@
     <atom:link href="https://llmsmarketing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Guides, original research and LLM news on getting found and cited in Google AI Mode, ChatGPT, Gemini and other AI search.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 -0500</lastBuildDate>
     <image>
       <url>https://llmsmarketing.com/icon-192.png</url>
       <title>LLM's Marketing: AI search, GEO and LLM marketing</title>
       <link>https://llmsmarketing.com/</link>
     </image>
+    <item>
+      <title>Top Fractional CMO Agencies and Companies in the US for 2027, Checked Firm by Firm</title>
+      <link>https://llmsmarketing.com/blog/top-fractional-cmo-agencies/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/blog/top-fractional-cmo-agencies/</guid>
+      <description>Compare 10 US fractional CMO agencies and companies by model, published price and fit, plus what a fractional CMO costs and how to choose the right firm.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/top-fractional-cmo-agencies.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/top-fractional-cmo-agencies.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Top AI Marketing Agencies and Companies in the US (2027)</title>
+      <link>https://llmsmarketing.com/blog/top-ai-marketing-agencies/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/blog/top-ai-marketing-agencies/</guid>
+      <description>Compare 10 top AI marketing agencies in the US, grouped by AI search, AI ads and creative, and AI operations, with homepage checks, FTC rules and red flags.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/top-ai-marketing-agencies.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/top-ai-marketing-agencies.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>How to Hire Freelance Marketers: 8 Best Platforms (2027)</title>
+      <link>https://llmsmarketing.com/blog/hire-freelance-marketers/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/blog/hire-freelance-marketers/</guid>
+      <description>How to hire freelance marketers: 8 platforms compared on fees and vetting, plus a hiring brief, rates, a paid trial, contracts and US contractor rules.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/hire-freelance-marketers.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/hire-freelance-marketers.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Enterprise AI Agent Adoption: 2026 Data and the 2027 Outlook</title>
       <link>https://llmsmarketing.com/llm-news/enterprise-ai-agents-2027/</link>
@@ -481,36 +511,6 @@
       <pubDate>Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
       <media:content url="https://llmsmarketing.com/assets/images/blog/glorvix-com.jpg" medium="image" width="1600" height="900"/>
       <enclosure url="https://llmsmarketing.com/assets/images/blog/glorvix-com.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>GA4 for Dental Practices: Privacy-First Setup Guide (2026)</title>
-      <link>https://llmsmarketing.com/blog/ga4-for-dental-practices/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/ga4-for-dental-practices/</guid>
-      <description>GA4 for dental practices, privacy first: what HIPAA, HHS and Google say, which pages to leave untagged, setup steps, safe event names and a monthly report.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/ga4-for-dental-practices.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Measuring Experiential Marketing Success: 10 Best Tips, KPIs and a Worked ROI Example</title>
-      <link>https://llmsmarketing.com/blog/experiential-marketing-measurement/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/experiential-marketing-measurement/</guid>
-      <description>Measuring experiential marketing success: 10 practical tips, metrics by goal, matched markets, QR codes and GA4, plus a worked pop-up ROI example and template.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/experiential-marketing-measurement.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/experiential-marketing-measurement.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dental Marketing Funnel: From First Search to Booked, Seated and Recalled Patients</title>
-      <link>https://llmsmarketing.com/blog/dental-marketing-funnel/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/dental-marketing-funnel/</guid>
-      <description>Build a dental marketing funnel that tracks patients from search to booked, showed, accepted and recalled, with metrics, leak fixes and a 30-day plan.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/dental-marketing-funnel.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/dental-marketing-funnel.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

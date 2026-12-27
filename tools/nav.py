@@ -16,6 +16,7 @@ SERVICES = [
     ("/services/national-seo/", "National SEO", "Rank across the US, not just one city"),
     ("/services/youtube-seo/", "YouTube SEO", "Videos found on YouTube, Google and AI"),
     ("/services/fractional-cmo/", "Fractional CMO", "Senior marketing leadership, part time"),
+    ("/services/fractional-marketing-agency/", "Fractional Marketing Agency", "A part-time senior marketing team on one retainer"),
     ("/services/content-marketing/", "Content Marketing", "Content that ranks on Google and gets cited by AI"),
     ("/services/social-media-marketing/", "Social Media Marketing", "Organic and paid social, tied to search"),
     ("/services/white-label-seo/", "White Label SEO", "Resell SEO and AI search under your brand"),
@@ -50,6 +51,7 @@ SERVICES = [
     ("/services/entity-optimization/", "Entity Optimization", "Schema, sameAs and brand facts AI can trust"),
     ("/services/ai-visibility-tracking/", "AI Visibility Tracking", "Monthly reports on AI mentions, citations and accuracy"),
     ("/services/google-ai-mode-optimization/", "Google AI Mode Optimization", "Get linked in Google AI Overviews and AI Mode"),
+    ("/services/ai-marketing-agency/", "AI Marketing Agency", "All our AI search, agent and automation services"),
     ("/services/ai-search-visibility/", "AI Search Visibility", "Get mentioned and cited in AI answers"),
     ("/services/ai-seo/", "AI SEO & Content", "Rank on Google and get quoted by AI"),
     ("/services/ai-lead-agents/", "AI Lead Agents", "Answer and qualify inquiries 24/7"),
@@ -112,7 +114,7 @@ SERVICE_GROUPS = [
     ("SEO by Business", ["/services/ecommerce-seo/", "/services/shopify-seo/", "/services/bigcommerce-seo/", "/services/saas-seo/", "/services/saas-seo-consultant/", "/services/b2b-seo/",
                          "/services/enterprise-seo/", "/services/national-seo/", "/services/international-seo/", "/services/franchise-seo/",
                          "/services/youtube-seo/", "/services/shopify-plus-agency/"]),
-    ("AI Search & GEO", ["/services/ai-search-visibility/", "/services/chatgpt-seo-agency/", "/services/generative-engine-optimization/", "/services/answer-engine-optimization/",
+    ("AI Search & GEO", ["/services/ai-marketing-agency/", "/services/ai-search-visibility/", "/services/chatgpt-seo-agency/", "/services/generative-engine-optimization/", "/services/answer-engine-optimization/",
                          "/services/google-ai-mode-optimization/", "/services/entity-optimization/", "/services/ai-visibility-tracking/",
                          "/services/ai-seo/", "/services/ai-lead-agents/", "/services/ai-voice-agents/"]),
     ("Paid Media", ["/services/google-ads-management/", "/services/ppc-management/", "/services/google-shopping-ads/", "/services/linkedin-ads/",
@@ -121,7 +123,7 @@ SERVICE_GROUPS = [
                          "/services/social-media-marketing/", "/services/website-design/", "/services/landing-page-design/", "/services/conversion-rate-optimization/",
                          "/services/online-reputation-management/"]),
     ("Growth & Automation", ["/services/lead-generation/", "/services/inbound-marketing/", "/services/account-based-marketing/",
-                             "/services/email-marketing/", "/services/marketing-automation/", "/services/fractional-cmo/"]),
+                             "/services/email-marketing/", "/services/marketing-automation/", "/services/fractional-cmo/", "/services/fractional-marketing-agency/"]),
 ]
 
 # Footer columns: (title, [(url, label)])

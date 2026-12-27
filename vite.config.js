@@ -5,6 +5,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost194: resolve(__dirname, 'blog/top-fractional-cmo-agencies/index.html'),
+        blogPost195: resolve(__dirname, 'blog/top-ai-marketing-agencies/index.html'),
+        blogPost196: resolve(__dirname, 'blog/hire-freelance-marketers/index.html'),
+        ServicesFractionalMarketingAgency: resolve(__dirname, 'services/fractional-marketing-agency/index.html'),
+        ServicesAiMarketingAgency: resolve(__dirname, 'services/ai-marketing-agency/index.html'),
         blogPost193: resolve(__dirname, 'blog/saas-seo/index.html'),
         ServicesSaasSeoConsultant: resolve(__dirname, 'services/saas-seo-consultant/index.html'),
         newsEnterpriseAiAgents2027: resolve(__dirname, 'llm-news/enterprise-ai-agents-2027/index.html'),
