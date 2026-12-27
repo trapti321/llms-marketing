@@ -5,6 +5,8 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        reportAiLlmsBranding2030: resolve(__dirname, 'report/ai-llms-branding-future-2030/index.html'),
+        reportAiMarketingCapabilities2027: resolve(__dirname, 'report/ai-marketing-capabilities-2027/index.html'),
         blogPost194: resolve(__dirname, 'blog/top-fractional-cmo-agencies/index.html'),
         blogPost195: resolve(__dirname, 'blog/top-ai-marketing-agencies/index.html'),
         blogPost196: resolve(__dirname, 'blog/hire-freelance-marketers/index.html'),
