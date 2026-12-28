@@ -5,6 +5,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost197: resolve(__dirname, 'blog/what-is-growth-marketing/index.html'),
+        blogPost198: resolve(__dirname, 'blog/marketing-growth-strategy/index.html'),
+        blogPost199: resolve(__dirname, 'blog/digital-channel-planning/index.html'),
+        blogPost200: resolve(__dirname, 'blog/marketing-tech-stack/index.html'),
+        ServicesGrowthMarketingConsultant: resolve(__dirname, 'services/growth-marketing-consultant/index.html'),
         reportAiLlmsBranding2030: resolve(__dirname, 'report/ai-llms-branding-future-2030/index.html'),
         reportAiMarketingCapabilities2027: resolve(__dirname, 'report/ai-marketing-capabilities-2027/index.html'),
         blogPost194: resolve(__dirname, 'blog/top-fractional-cmo-agencies/index.html'),

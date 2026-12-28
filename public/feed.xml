@@ -6,12 +6,52 @@
     <atom:link href="https://llmsmarketing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Guides, original research and LLM news on getting found and cited in Google AI Mode, ChatGPT, Gemini and other AI search.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 -0500</lastBuildDate>
     <image>
       <url>https://llmsmarketing.com/icon-192.png</url>
       <title>LLM's Marketing: AI search, GEO and LLM marketing</title>
       <link>https://llmsmarketing.com/</link>
     </image>
+    <item>
+      <title>What Is Growth Marketing? Definition, Examples and How-To</title>
+      <link>https://llmsmarketing.com/blog/what-is-growth-marketing/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/blog/what-is-growth-marketing/</guid>
+      <description>What is growth marketing? A clear definition, how it differs from traditional marketing and growth hacking, the AARRR funnel, real examples and how to start.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/what-is-growth-marketing.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/what-is-growth-marketing.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Marketing Tech Stack: How to Build One for 2027 (+ Examples)</title>
+      <link>https://llmsmarketing.com/blog/marketing-tech-stack/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/blog/marketing-tech-stack/</guid>
+      <description>How to build a marketing tech stack for 2027: the 10 layers, example stacks for startups to enterprises with checked prices, data flow, consent and AI tools.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/marketing-tech-stack.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/marketing-tech-stack.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Marketing Growth Strategy: Plan, Prioritize, Execute (2027)</title>
+      <link>https://llmsmarketing.com/blog/marketing-growth-strategy/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/blog/marketing-growth-strategy/</guid>
+      <description>Build a marketing growth strategy: set a North Star, diagnose your funnel, pick growth levers, score experiments with ICE or RICE and run a 90-day plan.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/marketing-growth-strategy.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/marketing-growth-strategy.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Digital Channel Planning: A Step-by-Step Framework (2027)</title>
+      <link>https://llmsmarketing.com/blog/digital-channel-planning/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/blog/digital-channel-planning/</guid>
+      <description>Digital channel planning, step by step: map the journey, give each channel a role, score channels, set budgets, sequence 12 months and measure results.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/digital-channel-planning.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/digital-channel-planning.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>From Campaigns to Always-On Growth: The AI Capabilities Reshaping Marketing in 2027</title>
       <link>https://llmsmarketing.com/report/ai-marketing-capabilities-2027/</link>
@@ -471,46 +511,6 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
       <media:content url="https://llmsmarketing.com/assets/images/blog/ai-video-clippers.jpg" medium="image" width="1600" height="900"/>
       <enclosure url="https://llmsmarketing.com/assets/images/blog/ai-video-clippers.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>How AI Color Grading Helps Brands Maintain Visual Consistency Across Marketing Videos</title>
-      <link>https://llmsmarketing.com/blog/ai-color-grading-brand-videos/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/ai-color-grading-brand-videos/</guid>
-      <description>See how AI color grading keeps brand videos consistent: write a color brief, match cameras, use LUTs, adapt by channel and review color before publishing.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/ai-color-grading-brand-videos.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/ai-color-grading-brand-videos.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Ahrefs vs Profound: AI Search Visibility Tools Compared on Data, Engines and Price</title>
-      <link>https://llmsmarketing.com/blog/ahrefs-vs-profound/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/ahrefs-vs-profound/</guid>
-      <description>Ahrefs vs Profound for AI search visibility: Brand Radar vs Profound on engines, prompt data, agent analytics and 2026 pricing, plus who each fits.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/ahrefs-vs-profound.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/ahrefs-vs-profound.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>AEO Consultants: What They Do, What They Cost and How to Vet One</title>
-      <link>https://llmsmarketing.com/blog/aeo-consultants/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/aeo-consultants/</guid>
-      <description>What AEO consultants do, how they differ from agencies and in-house teams, sourced pricing, engagement types, vetting questions, red flags and a 90-day plan.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/aeo-consultants.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/aeo-consultants.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Medicare and Health Insurance Digital Marketing: Channels, Rules and How to Choose a Company</title>
-      <link>https://llmsmarketing.com/blog/medicare-health-insurance-digital-marketing/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/medicare-health-insurance-digital-marketing/</guid>
-      <description>Medicare and health insurance digital marketing explained: channels, CMS rules for 2027, yearly calendar, compliance checklist and how to vet a company.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/medicare-health-insurance-digital-marketing.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/medicare-health-insurance-digital-marketing.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

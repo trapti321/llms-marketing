@@ -17,6 +17,7 @@ SERVICES = [
     ("/services/youtube-seo/", "YouTube SEO", "Videos found on YouTube, Google and AI"),
     ("/services/fractional-cmo/", "Fractional CMO", "Senior marketing leadership, part time"),
     ("/services/fractional-marketing-agency/", "Fractional Marketing Agency", "A part-time senior marketing team on one retainer"),
+    ("/services/growth-marketing-consultant/", "Growth Marketing Consultant", "Hands-on growth advisor for startups"),
     ("/services/content-marketing/", "Content Marketing", "Content that ranks on Google and gets cited by AI"),
     ("/services/social-media-marketing/", "Social Media Marketing", "Organic and paid social, tied to search"),
     ("/services/white-label-seo/", "White Label SEO", "Resell SEO and AI search under your brand"),
@@ -123,7 +124,7 @@ SERVICE_GROUPS = [
                          "/services/social-media-marketing/", "/services/website-design/", "/services/landing-page-design/", "/services/conversion-rate-optimization/",
                          "/services/online-reputation-management/"]),
     ("Growth & Automation", ["/services/lead-generation/", "/services/inbound-marketing/", "/services/account-based-marketing/",
-                             "/services/email-marketing/", "/services/marketing-automation/", "/services/fractional-cmo/", "/services/fractional-marketing-agency/"]),
+                             "/services/email-marketing/", "/services/marketing-automation/", "/services/fractional-cmo/", "/services/fractional-marketing-agency/", "/services/growth-marketing-consultant/"]),
 ]
 
 # Footer columns: (title, [(url, label)])

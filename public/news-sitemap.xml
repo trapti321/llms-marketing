@@ -11,15 +11,4 @@
       <news:title>Enterprise AI Agent Adoption: 2026 Data and the 2027 Outlook</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://llmsmarketing.com/llm-news/prompt-engineering-for-content/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LLM's Marketing</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>Prompt Engineering for Content: What a 2023 Guide Got Right and What Changed</news:title>
-    </news:news>
-  </url>
 </urlset>

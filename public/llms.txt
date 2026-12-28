@@ -60,6 +60,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [SEO for Plastic Surgeons](https://llmsmarketing.com/seo-for-plastic-surgeons/): plastic surgery and med spa SEO: procedure pages, board certification signals, consented before-and-after galleries, compliant reviews and AI visibility
 - [Fractional CMO Services](https://llmsmarketing.com/services/fractional-cmo/): part-time senior marketing leadership: strategy, measurement, channel mix, budget and managing agencies, with an AI-search-first view
 - [Fractional Marketing Agency](https://llmsmarketing.com/services/fractional-marketing-agency/): A part-time senior marketing team (strategy lead plus SEO, AI search, paid, content, email and CRO specialists) on one retainer.
+- [Growth Marketing Consultant](https://llmsmarketing.com/services/growth-marketing-consultant/): Hands-on growth advisor for startups: growth audits, North Star metrics, experiment backlogs, GA4 setup and weekly growth sprints.
 - [AI Marketing Agency](https://llmsmarketing.com/services/ai-marketing-agency/): AI search visibility, AI SEO, lead and voice agents, automation and AI ad tests with human review.
 - [YouTube SEO Services](https://llmsmarketing.com/services/youtube-seo/): YouTube SEO and video optimization: topic research, titles, thumbnails, chapters, captions and video results in Google and AI answers
 - [National SEO Services](https://llmsmarketing.com/services/national-seo/): national SEO for brands selling across the US: topical authority, content hubs, digital PR and technical scale
@@ -118,6 +119,10 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [What Is Growth Marketing? Definition, Examples and How to Do It](https://llmsmarketing.com/blog/what-is-growth-marketing/)
+- [Marketing Growth Strategy: How to Plan, Prioritize and Execute It](https://llmsmarketing.com/blog/marketing-growth-strategy/)
+- [Digital Channel Planning: A Step-by-Step Framework for Building Your Marketing Channel Plan](https://llmsmarketing.com/blog/digital-channel-planning/)
+- [Marketing Tech Stack: How to Build One for 2027, Layer by Layer](https://llmsmarketing.com/blog/marketing-tech-stack/)
 - [Top Fractional CMO Agencies and Companies in the US for 2027, Checked Firm by Firm](https://llmsmarketing.com/blog/top-fractional-cmo-agencies/)
 - [Top AI Marketing Agencies and Companies in the US: 10 Firms Checked for 2027](https://llmsmarketing.com/blog/top-ai-marketing-agencies/)
 - [How to Hire Freelance Marketers: 8 Platforms Compared, Plus a Step-by-Step Hiring Process](https://llmsmarketing.com/blog/hire-freelance-marketers/)
