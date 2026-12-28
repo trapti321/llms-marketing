@@ -21,6 +21,7 @@ SERVICES = [
     ("/services/content-marketing/", "Content Marketing", "Content that ranks on Google and gets cited by AI"),
     ("/services/social-media-marketing/", "Social Media Marketing", "Organic and paid social, tied to search"),
     ("/services/white-label-seo/", "White Label SEO", "Resell SEO and AI search under your brand"),
+    ("/services/white-label-aeo/", "White Label AEO", "Resell AI search optimization under your brand"),
     ("/services/b2b-seo/", "B2B SEO", "SEO and AI shortlists for SaaS and services"),
     ("/services/conversion-rate-optimization/", "Conversion Rate Optimization", "CRO testing that turns traffic into leads"),
     ("/services/saas-seo/", "SaaS SEO", "Organic and AI search growth for software"),
@@ -57,6 +58,7 @@ SERVICES = [
     ("/services/ai-seo/", "AI SEO & Content", "Rank on Google and get quoted by AI"),
     ("/services/ai-lead-agents/", "AI Lead Agents", "Answer and qualify inquiries 24/7"),
     ("/services/marketing-automation/", "Marketing Automation", "Forms, CRM and follow-up connected"),
+    ("/services/marketing-ops-agency/", "Marketing Ops Agency", "Lifecycle, scoring, CRM and reporting as one system"),
     ("/services/email-marketing/", "Email Marketing", "Sequences that turn leads into calls"),
     ("/services/google-ads-management/", "Google Ads Management", "PPC judged on cost per lead"),
     ("/services/ecommerce-seo/", "Ecommerce SEO", "Category, product and feed SEO for stores"),
@@ -111,7 +113,7 @@ ABOUT = [
 # Services mega menu: (group label, [service URLs]); any service not listed lands in the last group.
 SERVICE_GROUPS = [
     ("Core SEO", ["/services/seo/", "/services/local-seo/", "/services/technical-seo/", "/services/seo-audit/", "/services/link-building/",
-                  "/services/website-migration-seo/", "/services/seo-consulting/", "/services/white-label-seo/"]),
+                  "/services/website-migration-seo/", "/services/seo-consulting/", "/services/white-label-seo/", "/services/white-label-aeo/"]),
     ("SEO by Business", ["/services/ecommerce-seo/", "/services/shopify-seo/", "/services/bigcommerce-seo/", "/services/saas-seo/", "/services/saas-seo-consultant/", "/services/b2b-seo/",
                          "/services/enterprise-seo/", "/services/national-seo/", "/services/international-seo/", "/services/franchise-seo/",
                          "/services/youtube-seo/", "/services/shopify-plus-agency/"]),
@@ -124,7 +126,7 @@ SERVICE_GROUPS = [
                          "/services/social-media-marketing/", "/services/website-design/", "/services/landing-page-design/", "/services/conversion-rate-optimization/",
                          "/services/online-reputation-management/"]),
     ("Growth & Automation", ["/services/lead-generation/", "/services/inbound-marketing/", "/services/account-based-marketing/",
-                             "/services/email-marketing/", "/services/marketing-automation/", "/services/fractional-cmo/", "/services/fractional-marketing-agency/", "/services/growth-marketing-consultant/"]),
+                             "/services/email-marketing/", "/services/marketing-automation/", "/services/marketing-ops-agency/", "/services/fractional-cmo/", "/services/fractional-marketing-agency/", "/services/growth-marketing-consultant/"]),
 ]
 
 # Footer columns: (title, [(url, label)])

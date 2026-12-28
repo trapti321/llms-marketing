@@ -5,6 +5,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost201: resolve(__dirname, 'blog/wikipedia-page-for-company/index.html'),
+        blogPost202: resolve(__dirname, 'blog/ppc-guaranteed-roi/index.html'),
+        blogPost203: resolve(__dirname, 'blog/top-industrial-marketing-agencies/index.html'),
+        ServicesWhiteLabelAeo: resolve(__dirname, 'services/white-label-aeo/index.html'),
+        ServicesMarketingOpsAgency: resolve(__dirname, 'services/marketing-ops-agency/index.html'),
         blogPost197: resolve(__dirname, 'blog/what-is-growth-marketing/index.html'),
         blogPost198: resolve(__dirname, 'blog/marketing-growth-strategy/index.html'),
         blogPost199: resolve(__dirname, 'blog/digital-channel-planning/index.html'),

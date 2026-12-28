@@ -52,6 +52,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [SEO for Logistics Companies](https://llmsmarketing.com/seo-for-logistics-companies/): SEO for logistics companies in the US: the keywords shippers use, service, lane and warehouse pages, carrier credentials, quote tracking and AI visibility.
 - [GEO for Family Law Firms](https://llmsmarketing.com/geo-for-family-law-firms/): GEO for family law firms: help divorce, custody and support clients find your firm in ChatGPT, Google AI Mode and Perplexity, within bar advertising rules.
 - [White Label SEO Services](https://llmsmarketing.com/services/white-label-seo/): White label SEO services for US agencies: unbranded reports, NDA, white-hat links, local SEO and AI search visibility you resell under your own brand.
+- [White Label AEO and GEO](https://llmsmarketing.com/services/white-label-aeo/): Resell answer engine and generative engine optimization under your agency brand, with unbranded audits, prompt tracking and reports.
 - [B2B SEO Services](https://llmsmarketing.com/services/b2b-seo/): B2B SEO for SaaS and professional services: comparison and use case pages, a place on AI vendor shortlists, and organic pipeline tracked in your CRM.
 - [SEO for Restaurants](https://llmsmarketing.com/seo-for-restaurants/): Restaurant SEO for US restaurants: Google Business Profile menus and order links, crawlable HTML menus, Restaurant schema, honest reviews and AI visibility.
 - [SEO for Veterinarians](https://llmsmarketing.com/seo-for-veterinarians/): Veterinary SEO for US vet clinics, emergency hospitals and specialists: accurate hours, service and species pages, DVM bios, FTC-safe reviews and AI visibility.
@@ -81,6 +82,7 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [AI SEO and Content](https://llmsmarketing.com/services/ai-seo/): answer-first content and technical SEO that ranks and gets quoted
 - [AI Lead Agents](https://llmsmarketing.com/services/ai-lead-agents/): AI agents that qualify enquiries and book calls 24/7
 - [Marketing Automation](https://llmsmarketing.com/services/marketing-automation/): forms, CRM and follow-up connected
+- [Marketing Ops Agency](https://llmsmarketing.com/services/marketing-ops-agency/): Marketing operations for B2B SaaS: lifecycle stages, lead scoring, MQL and SQL rules, CRM hygiene, UTM governance and reporting.
 - [Email Marketing](https://llmsmarketing.com/services/email-marketing/): automated sequences that turn leads into calls
 - [Google Ads Management](https://llmsmarketing.com/services/google-ads-management/): Google Ads and PPC management for US businesses, with conversion tracking, search term audits and landing pages, reported on cost per qualified lead
 - [Industries we serve](https://llmsmarketing.com/industries/): industry SEO and AI visibility programs for law firms, dental practices and Cypress, TX businesses
@@ -119,6 +121,9 @@ Also written as: LLMs Marketing, LLM Marketing Agency.
 - [The State of AI Search and LLM Marketing 2026](https://llmsmarketing.com/report/state-of-ai-search-llm-marketing-2026/): structured review of 19 sources on AI answer reach, click-through declines, zero-click search, AI citations, AI referral traffic and marketing budgets
 
 ## Key guides
+- [How to Get a Wikipedia Page for Your Company (and Should You Hire an Agency?)](https://llmsmarketing.com/blog/wikipedia-page-for-company/)
+- [PPC Management With Guaranteed ROI: What's Realistic in 2027](https://llmsmarketing.com/blog/ppc-guaranteed-roi/)
+- [Top Industrial Marketing Agencies in the US: 10 Manufacturing Specialists Checked for 2027](https://llmsmarketing.com/blog/top-industrial-marketing-agencies/)
 - [What Is Growth Marketing? Definition, Examples and How to Do It](https://llmsmarketing.com/blog/what-is-growth-marketing/)
 - [Marketing Growth Strategy: How to Plan, Prioritize and Execute It](https://llmsmarketing.com/blog/marketing-growth-strategy/)
 - [Digital Channel Planning: A Step-by-Step Framework for Building Your Marketing Channel Plan](https://llmsmarketing.com/blog/digital-channel-planning/)
