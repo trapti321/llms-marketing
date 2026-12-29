@@ -55,7 +55,7 @@ function initBlogLeadPopup() {
         <p class="lm-eyebrow">Free growth plan</p>
         <h2 id="lm-title" class="lm-title">Let us help you grow your business</h2>
         <p class="lm-sub">Tell us where you want more traffic or leads. You get a short, personal plan showing what is holding your site back on Google and in AI answers like ChatGPT, and what to fix first.</p>
-        <form class="lm-form" method="post" action="https://formsubmit.co/adil@llmsmarketing.com" data-form-name="blog_popup">
+        <form class="lm-form" method="post" action="mailto:adil@llmsmarketing.com" enctype="text/plain" data-fs="1" data-form-name="blog_popup">
           <input type="hidden" name="_subject" value="New blog popup lead: Free growth plan">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
@@ -144,16 +144,27 @@ function initLeadTracking() {
     });
   };
 
-  document.querySelectorAll('form[action*="formsubmit.co"]').forEach(form => {
-    const formName = form.dataset.formName ? form.dataset.formName
+  document.querySelectorAll('form[data-fs], form[action*="formsubmit.co"]').forEach(form => {
+    // Warm up the connection to the form service while the visitor types,
+    // so the final send is quicker.
+    const markStart = () => {
+      warmFormService();
+      if (!formStarted.has(form)) formStarted.set(form, Date.now());
+    };
+    ['focusin', 'input', 'pointerdown'].forEach(type => form.addEventListener(type, markStart));
+    const formName = form.getAttribute('data-form-name') ? form.getAttribute('data-form-name')
       : form.classList.contains('lead-form') ? 'ai_audit'
       : form.classList.contains('homepage-contact-form') ? 'homepage_contact'
       : 'contact';
     form.addEventListener('submit', (event) => {
       if (event.defaultPrevented) return; // page-level validation already stopped it
+      const verdict = checkLead(form);
+      if (verdict === 'bot') { event.preventDefault(); return; } // drop silently
+      if (verdict) { event.preventDefault(); showFormNote(form, verdict, true); return; }
+      pointToFormService(form); // the real address is only set at send time
       // Dataset gates post normally: FormSubmit only sends its autoresponse
       // (the download link email) for classic, captcha-checked submissions.
-      if (form.dataset.classic === 'true') { track(formName); return; }
+      if (form.getAttribute('data-classic') === 'true') { track(formName); return; }
       event.preventDefault();
       submitLeadForm(form, () => track(formName));
     });
@@ -174,12 +185,75 @@ function initLeadTracking() {
    booking link, instead of landing on a browser error page.
    ========================================================================== */
 const BOOKING_URL = 'https://calendly.com/adilkazmi/book-a-demo-call';
+// The form service address is kept out of the page HTML (forms point to a
+// mailto: fallback) so bots that post raw HTML forms cannot send empty leads.
+const FORM_ENDPOINT = 'https://formsubmit.co/' + 'adil' + '@' + 'llmsmarketing.com';
+
+function pointToFormService(form) {
+  form.setAttribute('action', FORM_ENDPOINT);
+  form.setAttribute('enctype', 'application/x-www-form-urlencoded');
+}
+
+// Form attributes are read with getAttribute: a field named "dataset" or
+// "action" would otherwise shadow form.dataset / form.action.
+const formStarted = new WeakMap();
+
+let formServiceWarm = false;
+function warmFormService() {
+  if (formServiceWarm) return;
+  formServiceWarm = true;
+  ['https://formsubmit.co', 'https://api.web3forms.com'].forEach(href => {
+    const link = document.createElement('link');
+    link.rel = 'preconnect';
+    link.href = href;
+    link.crossOrigin = 'anonymous';
+    document.head.appendChild(link);
+  });
+}
+
+function showFormNote(form, message, isError) {
+  let note = form.querySelector('.form-notification');
+  if (!note) {
+    note = document.createElement('p');
+    note.className = 'form-notification';
+    note.setAttribute('aria-live', 'polite');
+    form.appendChild(note);
+  }
+  note.className = 'form-notification' + (isError ? ' error' : '');
+  note.textContent = message;
+  note.style.display = 'block';
+}
+
+// Returns '' when the lead looks real, 'bot' for automated posts, or a
+// message for the visitor when something they typed needs fixing.
+function checkLead(form) {
+  if (form.querySelector('input[name="_honey"]')?.value) return 'bot';
+  // Real visitors take a few seconds; instant posts are almost always bots.
+  // A person who is just very fast only has to press send again.
+  const started = formStarted.get(form) || 0;
+  if (!started || Date.now() - started < 1500) {
+    if (!started) formStarted.set(form, Date.now());
+    return 'Please check your details and press send again.';
+  }
+  for (const field of form.querySelectorAll('input[required], textarea[required], select[required]')) {
+    if (field.type === 'checkbox' ? !field.checked : !String(field.value).trim()) {
+      field.focus();
+      return 'Please fill in every required field before sending.';
+    }
+  }
+  const email = form.querySelector('input[type="email"]');
+  if (email && email.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) {
+    email.focus();
+    return 'Please enter a valid email address.';
+  }
+  return '';
+}
 
 function submitLeadForm(form, onSuccess) {
   const button = form.querySelector('[type="submit"]');
   const buttonText = button?.textContent;
   const nextUrl = form.querySelector('input[name="_next"]')?.value || '/thank-you/';
-  const ajaxUrl = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
+  const ajaxUrl = FORM_ENDPOINT.replace('formsubmit.co/', 'formsubmit.co/ajax/');
 
   let note = form.querySelector('.form-notification');
   if (!note) {
@@ -202,6 +276,9 @@ function submitLeadForm(form, onSuccess) {
     }
   };
 
+  // If the form service is slow, tell the visitor it is still working.
+  const slow = setTimeout(() => showFormNote(form, 'Still sending, this can take a few seconds. Please keep this page open.', false), 4000);
+
   fetch(ajaxUrl, {
     method: 'POST',
     headers: { Accept: 'application/json' },
@@ -209,6 +286,7 @@ function submitLeadForm(form, onSuccess) {
   })
     .then(res => res.json().catch(() => ({})).then(data => ({ ok: res.ok, data })))
     .then(({ ok, data }) => {
+      clearTimeout(slow);
       if (ok && String(data.success) === 'true') {
         onSuccess();
         window.location.href = nextUrl;
@@ -217,9 +295,11 @@ function submitLeadForm(form, onSuccess) {
       // Service reachable but returned something unexpected: fall back to the
       // classic post so FormSubmit can show its own page.
       reset();
+      pointToFormService(form);
       HTMLFormElement.prototype.submit.call(form);
     })
     .catch(() => {
+      clearTimeout(slow);
       // Network-level failure: formsubmit.co is blocked or unreachable.
       sendViaFallback(form)
         .then(result => {
