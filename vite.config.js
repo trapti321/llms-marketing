@@ -5,6 +5,13 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        city_austin_seo_agency: resolve(__dirname, 'seo-by-city/austin-seo-agency/index.html'),
+        ServicesFintechSeo: resolve(__dirname, 'services/fintech-seo/index.html'),
+        ServicesChatgptAdsAgency: resolve(__dirname, 'services/chatgpt-ads-agency/index.html'),
+        ServicesRedditMarketingAgency: resolve(__dirname, 'services/reddit-marketing-agency/index.html'),
+        blogPost206: resolve(__dirname, 'blog/geo-agencies-for-startups/index.html'),
+        blogPost205: resolve(__dirname, 'blog/ai-visibility-for-fintech/index.html'),
+        blogPost204: resolve(__dirname, 'blog/buy-reddit-posts/index.html'),
         blogPost201: resolve(__dirname, 'blog/wikipedia-page-for-company/index.html'),
         blogPost202: resolve(__dirname, 'blog/ppc-guaranteed-roi/index.html'),
         blogPost203: resolve(__dirname, 'blog/top-industrial-marketing-agencies/index.html'),

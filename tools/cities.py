@@ -49,6 +49,8 @@ CITIES = [
      "blurb": "Houston and its suburbs: Inside the Loop to the Grand Parkway, Spanish-language search, storm-season profiles and Texas privacy rules."},
     {"slug": "dallas-seo-agency", "city": "Dallas", "state": "TX", "region": "Texas & South Central",
      "blurb": "Dallas and its suburbs: city vs. metro pages, Fortune 1000 B2B buyers across 11 cities, hail-season plans and Texas privacy and deductible rules."},
+    {"slug": "austin-seo-agency", "city": "Austin", "state": "TX", "region": "Texas & South Central",
+     "blurb": "Austin and Central Texas: AEO for tech and startup buyers, fast-growing suburbs as separate cities, SXSW and October peaks, and Texas AI and privacy rules."},
     {"slug": "toronto-seo-agency", "city": "Toronto", "state": "ON", "region": "Canada",
      "blurb": "Toronto and the GTA: North York, Scarborough and Etobicoke names, dense downtown map results, multilingual pages and Canadian ad rules."},
     {"slug": "mississauga-seo-agency", "city": "Mississauga", "state": "ON", "region": "Canada",
