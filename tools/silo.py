@@ -40,7 +40,6 @@ SILOS = [
             "wikipedia-page-for-company",
             "llm-seo-roi",
             "saas-seo",
-            "google-in-1998",
             "buy-reddit-posts",
             "ai-visibility-for-fintech",
             "geo-agencies-for-startups",
@@ -225,7 +224,6 @@ SILOS = [
         ],
         "posts": [
             "top-industrial-marketing-agencies",
-            "erank-review",
             "best-seo-companies-in-dubai",
             "synup-alternatives",
             "dental-marketing-funnel",
