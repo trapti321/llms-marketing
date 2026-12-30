@@ -44,6 +44,7 @@ SILOS = [
             "buy-reddit-posts",
             "ai-visibility-for-fintech",
             "geo-agencies-for-startups",
+            "optimize-website-for-ai-agents",
             "chatgpt-vs-claude-vs-gemini-vs-perplexity",
             "what-is-a-content-brief",
             "reddit-marketing",
