@@ -5,6 +5,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        blogPost208: resolve(__dirname, 'blog/allbound-marketing-agencies-denmark/index.html'),
         blogPost207: resolve(__dirname, 'blog/optimize-website-for-ai-agents/index.html'),
         city_austin_seo_agency: resolve(__dirname, 'seo-by-city/austin-seo-agency/index.html'),
         ServicesFintechSeo: resolve(__dirname, 'services/fintech-seo/index.html'),

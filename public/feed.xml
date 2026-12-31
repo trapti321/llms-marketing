@@ -6,12 +6,22 @@
     <atom:link href="https://llmsmarketing.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Guides, original research and LLM news on getting found and cited in Google AI Mode, ChatGPT, Gemini and other AI search.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 -0500</lastBuildDate>
     <image>
       <url>https://llmsmarketing.com/icon-192.png</url>
       <title>LLM's Marketing: AI search, GEO and LLM marketing</title>
       <link>https://llmsmarketing.com/</link>
     </image>
+    <item>
+      <title>Top Allbound Marketing Agencies in Denmark for 2027: 8 B2B Firms Matched to the Job</title>
+      <link>https://llmsmarketing.com/blog/allbound-marketing-agencies-denmark/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/blog/allbound-marketing-agencies-denmark/</guid>
+      <description>Eight Danish allbound and B2B marketing agencies compared by focus, office and company number, with published DKK and euro prices, email rules and red flags.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/allbound-marketing-agencies-denmark.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/allbound-marketing-agencies-denmark.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>How to Optimize Your Website for AI Agents (2027 Guide)</title>
       <link>https://llmsmarketing.com/blog/optimize-website-for-ai-agents/</link>
@@ -501,16 +511,6 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
       <media:content url="https://llmsmarketing.com/assets/images/blog/sites-cited-by-chatgpt.jpg" medium="image" width="1600" height="900"/>
       <enclosure url="https://llmsmarketing.com/assets/images/blog/sites-cited-by-chatgpt.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Mobile App Development Companies in USA for 2027: 10 Compared by Price, Fit and Contract Terms</title>
-      <link>https://llmsmarketing.com/blog/mobile-app-development-companies-in-usa/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/mobile-app-development-companies-in-usa/</guid>
-      <description>Mobile app development companies in USA compared: 10 firms by location, focus and published price, plus app store fees, code ownership and questions to ask.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/mobile-app-development-companies-in-usa.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/mobile-app-development-companies-in-usa.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
