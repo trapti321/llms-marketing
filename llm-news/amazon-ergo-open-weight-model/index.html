@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8FEJCYBHWX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-8FEJCYBHWX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Ergo: Amazon&#x27;s First Open-Weight LLM Explained</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0C1322">
+  <link rel="canonical" href="https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/">
+  <link rel="alternate" type="application/rss+xml" title="LLM's Marketing: articles" href="https://llmsmarketing.com/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="LLM's Marketing: LLM News" href="https://llmsmarketing.com/llm-news/feed.xml">
+  <meta name="description" content="Amazon Ergo is a 1.1T-parameter open-weight LLM for coding and agents. Its price ($1/$3 per 1M tokens), license, benchmarks and what it means for businesses.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Mohd Adil Kazmi">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LLM's Marketing">
+  <meta property="og:url" content="https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/">
+  <meta property="og:title" content="Amazon Ergo: What Amazon&#x27;s First Open-Weight LLM Means for Businesses">
+  <meta property="og:description" content="Amazon Ergo is a 1.1T-parameter open-weight LLM for coding and agents. Its price ($1/$3 per 1M tokens), license, benchmarks and what it means for businesses.">
+  <meta property="og:image" content="https://llmsmarketing.com/assets/images/blog/amazon-ergo-open-weight-model.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Abstract navy illustration of a mixture-of-experts network: a gold-ringed core connected to dozens of small expert tiles, with seven tiles lit gold to show the active experts">
+  <meta property="article:published_time" content="2026-12-31">
+  <meta property="article:modified_time" content="2026-12-31">
+  <meta property="article:section" content="LLM News">
+  <meta property="article:author" content="https://llmsmarketing.com/author/mohd-adil-kazmi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Amazon Ergo: Amazon&#x27;s First Open-Weight LLM Explained">
+  <meta name="twitter:description" content="Amazon Ergo is a 1.1T-parameter open-weight LLM for coding and agents. Its price ($1/$3 per 1M tokens), license, benchmarks and what it means for businesses.">
+  <meta name="twitter:image" content="https://llmsmarketing.com/assets/images/blog/amazon-ergo-open-weight-model.jpg">
+  <meta name="twitter:image:alt" content="Abstract navy illustration of a mixture-of-experts network: a gold-ringed core connected to dozens of small expert tiles, with seven tiles lit gold to show the active experts">
+  <link rel="preload" as="image" href="/assets/images/blog/amazon-ergo-open-weight-model.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261225a">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NewsArticle",
+      "@id": "https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/#article",
+      "headline": "Amazon Ergo: What Amazon's First Open-Weight LLM Means for Businesses",
+      "description": "Amazon Ergo is a 1.1T-parameter open-weight LLM for coding and agents. Its price ($1/$3 per 1M tokens), license, benchmarks and what it means for businesses.",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/amazon-ergo-open-weight-model.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/amazon-ergo-open-weight-model-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/assets/images/blog/amazon-ergo-open-weight-model-1x1.jpg",
+          "width": 900,
+          "height": 900
+        }
+      ],
+      "datePublished": "2026-12-31",
+      "dateModified": "2026-12-31",
+      "wordCount": 2175,
+      "inLanguage": "en-US",
+      "articleSection": "LLM News",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/"
+      },
+      "isBasedOn": [
+        "https://www.aboutamazon.com/news/aws/amazon-ergo",
+        "https://huggingface.co/Amazon-FMR/Ergo",
+        "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+        "https://aws.amazon.com/products/ergo/",
+        "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/",
+        "https://api-docs.deepseek.com/updates/"
+      ],
+      "keywords": [
+        "amazon ergo",
+        "ergo llm",
+        "amazon ergo llm",
+        "amazon llm model",
+        "amazon open weight model",
+        "open-weight LLM"
+      ],
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Amazon Ergo",
+          "applicationCategory": "Large language model",
+          "url": "https://aws.amazon.com/products/ergo/",
+          "creator": {
+            "@type": "Organization",
+            "name": "Amazon"
+          }
+        },
+        {
+          "@type": "Thing",
+          "name": "Large language model",
+          "sameAs": "https://en.wikipedia.org/wiki/Large_language_model"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Organization",
+          "name": "Amazon",
+          "sameAs": "https://en.wikipedia.org/wiki/Amazon_(company)"
+        },
+        {
+          "@type": "Organization",
+          "name": "Amazon Web Services",
+          "sameAs": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+        },
+        {
+          "@type": "Organization",
+          "name": "Hugging Face"
+        },
+        {
+          "@type": "Organization",
+          "name": "Moonshot AI"
+        },
+        {
+          "@type": "Organization",
+          "name": "DeepSeek"
+        },
+        {
+          "@type": "Organization",
+          "name": "Meta"
+        },
+        {
+          "@type": "Organization",
+          "name": "Artificial Analysis"
+        }
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://llmsmarketing.com/author/mohd-adil-kazmi/#person",
+        "name": "Mohd Adil Kazmi",
+        "url": "https://llmsmarketing.com/author/mohd-adil-kazmi/",
+        "jobTitle": "SEO Consultant and Founder",
+        "image": "https://llmsmarketing.com/assets/images/mohd-adil-kazmi.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/best-seo-provider/"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://llmsmarketing.com/#organization",
+        "name": "LLM's Marketing",
+        "url": "https://llmsmarketing.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://llmsmarketing.com/icon-512.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Amazon Ergo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Amazon Ergo is Amazon's first open-weight large language model, released on December 1, 2026. It is a 1.1-trillion-parameter mixture-of-experts model with 55 billion active parameters per token and a 1-million-token context window, designed for coding and long-running AI agent tasks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Amazon Ergo free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The weights are free to download from Hugging Face under the Amazon Ergo Open-Weights License, which allows commercial use, fine-tuning and redistribution under an acceptable use policy. Companies that sell hosted access to AI models and have more than US$20 million in revenue in a 12-month period need a separate agreement with Amazon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Amazon Ergo cost on Amazon Bedrock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Amazon lists Ergo on Bedrock at $1 per million input tokens, $0.03 per million cached input tokens and $3 per million output tokens. The faster Turbo mode is in limited preview, and Amazon has not announced its price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run Amazon Ergo on my own hardware?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with SGLang or vLLM, which supported Ergo from launch, but you need large-scale hardware. The smallest version, in 4-bit MXFP4 precision, is a 626 GB download; the 8-bit version is 1.17 TB and the 16-bit version is 2.22 TB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Amazon Ergo better than Kimi K3.1 Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not overall. On Artificial Analysis's Intelligence Index v5.0.2, Ergo scored 38 against 47 for Kimi K3.1 Pro, ranking second among open-weight models, but it finished tasks in about a fifth of the time at less than half the cost per task. Ergo leads all U.S.-made open-weight models on that index."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Amazon Ergo mean for marketers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cheaper and more private AI agents. Marketing teams can run high-volume agent tasks at low token prices, fine-tune an open model on their own content, and keep data in-house. It also means more AI agents reading websites, so brands should publish clear facts, prices and specs in plain HTML."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json" data-silo="breadcrumb">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://llmsmarketing.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "LLM News",
+      "item": "https://llmsmarketing.com/llm-news/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Amazon Ergo: What Amazon's First Open-Weight LLM Means for Businesses",
+      "item": "https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+      <nav class="nav-container" aria-label="Main">
+        <ul class="nav-menu">
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/our-services/" class="nav-link">Services</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-services" aria-label="Show Services menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-services"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Core SEO</p><a href="/services/seo/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Services</strong></a><a href="/services/local-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Local SEO</strong></a><a href="/services/technical-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Technical SEO</strong></a><a href="/services/seo-audit/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Audit</strong></a><a href="/services/link-building/" class="nav-dd-link nav-dd-link--compact"><strong>Link Building</strong></a><a href="/services/website-migration-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Website Migration SEO</strong></a><a href="/services/seo-consulting/" class="nav-dd-link nav-dd-link--compact"><strong>SEO Consulting</strong></a><a href="/services/white-label-seo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label SEO</strong></a><a href="/services/white-label-aeo/" class="nav-dd-link nav-dd-link--compact"><strong>White Label AEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">SEO by Business</p><a href="/services/ecommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Ecommerce SEO</strong></a><a href="/services/shopify-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify SEO</strong></a><a href="/services/bigcommerce-seo/" class="nav-dd-link nav-dd-link--compact"><strong>BigCommerce SEO</strong></a><a href="/services/saas-seo/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO</strong></a><a href="/services/saas-seo-consultant/" class="nav-dd-link nav-dd-link--compact"><strong>SaaS SEO Consultant</strong></a><a href="/services/b2b-seo/" class="nav-dd-link nav-dd-link--compact"><strong>B2B SEO</strong></a><a href="/services/enterprise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Enterprise SEO</strong></a><a href="/services/national-seo/" class="nav-dd-link nav-dd-link--compact"><strong>National SEO</strong></a><a href="/services/international-seo/" class="nav-dd-link nav-dd-link--compact"><strong>International SEO</strong></a><a href="/services/franchise-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Franchise SEO</strong></a><a href="/services/youtube-seo/" class="nav-dd-link nav-dd-link--compact"><strong>YouTube SEO</strong></a><a href="/services/shopify-plus-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Shopify Plus Agency</strong></a><a href="/services/fintech-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Fintech SEO</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">AI Search &amp; GEO</p><a href="/services/ai-marketing-agency/" class="nav-dd-link nav-dd-link--compact"><strong>AI Marketing Agency</strong></a><a href="/services/ai-search-visibility/" class="nav-dd-link nav-dd-link--compact"><strong>AI Search Visibility</strong></a><a href="/services/chatgpt-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>ChatGPT SEO Agency</strong></a><a href="/services/generative-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Generative Engine Optimization</strong></a><a href="/services/answer-engine-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Answer Engine Optimization</strong></a><a href="/services/google-ai-mode-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Google AI Mode Optimization</strong></a><a href="/services/entity-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Entity Optimization</strong></a><a href="/services/ai-visibility-tracking/" class="nav-dd-link nav-dd-link--compact"><strong>AI Visibility Tracking</strong></a><a href="/services/ai-seo/" class="nav-dd-link nav-dd-link--compact"><strong>AI SEO &amp; Content</strong></a><a href="/services/ai-lead-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Lead Agents</strong></a><a href="/services/ai-voice-agents/" class="nav-dd-link nav-dd-link--compact"><strong>AI Voice Agents</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Paid Media</p><a href="/services/google-ads-management/" class="nav-dd-link nav-dd-link--compact"><strong>Google Ads Management</strong></a><a href="/services/ppc-management/" class="nav-dd-link nav-dd-link--compact"><strong>PPC Management</strong></a><a href="/services/google-shopping-ads/" class="nav-dd-link nav-dd-link--compact"><strong>Google Shopping Ads</strong></a><a href="/services/linkedin-ads/" class="nav-dd-link nav-dd-link--compact"><strong>LinkedIn Ads</strong></a><a href="/services/programmatic-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>Programmatic Advertising</strong></a><a href="/services/ctv-advertising/" class="nav-dd-link nav-dd-link--compact"><strong>CTV Advertising</strong></a><a href="/services/geofencing-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Geofencing Marketing</strong></a><a href="/services/chatgpt-ads-agency/" class="nav-dd-link nav-dd-link--compact"><strong>ChatGPT Ads Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Content &amp; Brand</p><a href="/services/content-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Content Marketing</strong></a><a href="/services/content-creation/" class="nav-dd-link nav-dd-link--compact"><strong>Content Creation</strong></a><a href="/services/copywriting/" class="nav-dd-link nav-dd-link--compact"><strong>Copywriting</strong></a><a href="/services/digital-pr/" class="nav-dd-link nav-dd-link--compact"><strong>Digital PR</strong></a><a href="/services/social-media-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Social Media Marketing</strong></a><a href="/services/website-design/" class="nav-dd-link nav-dd-link--compact"><strong>Website Design</strong></a><a href="/services/landing-page-design/" class="nav-dd-link nav-dd-link--compact"><strong>Landing Page Design</strong></a><a href="/services/conversion-rate-optimization/" class="nav-dd-link nav-dd-link--compact"><strong>Conversion Rate Optimization</strong></a><a href="/services/online-reputation-management/" class="nav-dd-link nav-dd-link--compact"><strong>Reputation Management</strong></a><a href="/services/reddit-marketing-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Reddit Marketing Agency</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Growth &amp; Automation</p><a href="/services/lead-generation/" class="nav-dd-link nav-dd-link--compact"><strong>Lead Generation</strong></a><a href="/services/inbound-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Inbound Marketing</strong></a><a href="/services/account-based-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Account-Based Marketing</strong></a><a href="/services/email-marketing/" class="nav-dd-link nav-dd-link--compact"><strong>Email Marketing</strong></a><a href="/services/marketing-automation/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Automation</strong></a><a href="/services/marketing-ops-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Marketing Ops Agency</strong></a><a href="/services/fractional-cmo/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional CMO</strong></a><a href="/services/fractional-marketing-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Fractional Marketing Agency</strong></a><a href="/services/growth-marketing-consultant/" class="nav-dd-link nav-dd-link--compact"><strong>Growth Marketing Consultant</strong></a></div><a href="/our-services/" class="nav-dd-all">See all services →</a></div></div></li>
+          <li class="nav-item has-dropdown nav-item--mega"><a href="/industries/" class="nav-link">Industries</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-industries" aria-label="Show Industries menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown nav-dropdown--mega" id="dd-industries"><div class="nav-dropdown-inner"><div class="nav-dd-col"><p class="nav-dd-group-label">Industries</p><a href="/seo-for-healthcare/" class="nav-dd-link nav-dd-link--compact"><strong>Healthcare</strong></a><a href="/personal-injury-seo/" class="nav-dd-link nav-dd-link--compact"><strong>Personal Injury Law Firms</strong></a><a href="/dental-seo-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Dental Practices</strong></a><a href="/seo-for-investment-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Investment Firms</strong></a><a href="/seo-for-electricians/" class="nav-dd-link nav-dd-link--compact"><strong>Electricians</strong></a><a href="/seo-for-orthodontists/" class="nav-dd-link nav-dd-link--compact"><strong>Orthodontists</strong></a><a href="/seo-for-hvac/" class="nav-dd-link nav-dd-link--compact"><strong>HVAC Companies</strong></a><a href="/seo-for-real-estate/" class="nav-dd-link nav-dd-link--compact"><strong>Real Estate</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-roofers/" class="nav-dd-link nav-dd-link--compact"><strong>Roofing Contractors</strong></a><a href="/seo-for-contractors/" class="nav-dd-link nav-dd-link--compact"><strong>Contractors</strong></a><a href="/seo-for-plastic-surgeons/" class="nav-dd-link nav-dd-link--compact"><strong>Plastic Surgeons</strong></a><a href="/seo-for-restaurants/" class="nav-dd-link nav-dd-link--compact"><strong>Restaurants</strong></a><a href="/seo-for-veterinarians/" class="nav-dd-link nav-dd-link--compact"><strong>Veterinarians</strong></a><a href="/seo-for-manufacturers/" class="nav-dd-link nav-dd-link--compact"><strong>Manufacturers</strong></a><a href="/seo-for-educational-institutions/" class="nav-dd-link nav-dd-link--compact"><strong>Education</strong></a><a href="/seo-for-msps/" class="nav-dd-link nav-dd-link--compact"><strong>MSPs and IT Companies</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label"> </p><a href="/seo-for-banks/" class="nav-dd-link nav-dd-link--compact"><strong>Banks and Credit Unions</strong></a><a href="/seo-for-car-dealerships/" class="nav-dd-link nav-dd-link--compact"><strong>Car Dealerships</strong></a><a href="/seo-for-hotels/" class="nav-dd-link nav-dd-link--compact"><strong>Hotels and Resorts</strong></a><a href="/seo-for-nonprofits/" class="nav-dd-link nav-dd-link--compact"><strong>Nonprofits</strong></a><a href="/seo-for-architecture-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Architecture Firms</strong></a><a href="/seo-for-cosmetic-dentists/" class="nav-dd-link nav-dd-link--compact"><strong>Cosmetic Dentists</strong></a><a href="/seo-for-logistics-companies/" class="nav-dd-link nav-dd-link--compact"><strong>Logistics Companies</strong></a><a href="/geo-for-family-law-firms/" class="nav-dd-link nav-dd-link--compact"><strong>Family Law Firms</strong></a></div><div class="nav-dd-col"><p class="nav-dd-group-label">Locations</p><a href="/seo-by-city/" class="nav-dd-link nav-dd-link--compact"><strong>SEO by City</strong></a><a href="/seo-by-city/seattle-seo-agency/" class="nav-dd-link nav-dd-link--compact"><strong>Seattle, WA</strong></a><a href="/seo-company-cypress-tx/" class="nav-dd-link nav-dd-link--compact"><strong>Cypress, TX</strong></a></div><a href="/industries/" class="nav-dd-all">All industries and locations →</a></div></div></li>
+          <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+          <li class="nav-item has-dropdown"><a href="/blog/" class="nav-link active">Resources</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-blog" aria-label="Show Resources menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-blog"><div class="nav-dropdown-inner"><a href="/blog/category/ai-search-geo/" class="nav-dd-link"><strong>AI Search &amp; GEO</strong><span>Get cited and recommended by AI</span></a><a href="/blog/category/ai-marketing/" class="nav-dd-link"><strong>AI Marketing &amp; Automation</strong><span>LLMs, AI agents and AI ads</span></a><a href="/blog/category/local-industry-seo/" class="nav-dd-link"><strong>Local &amp; Industry SEO</strong><span>Guides for local businesses by industry</span></a><a href="/llm-news/" class="nav-dd-link"><strong>LLM News</strong><span>LLM news, events and new AI features</span></a><a href="/report/" class="nav-dd-link"><strong>Reports &amp; Insights</strong><span>Original research and trend reports</span></a><a href="/free-tools/" class="nav-dd-link"><strong>Free SEO Tools</strong><span>AI crawler checker, schema and llms.txt generators</span></a><a href="/blog/" class="nav-dd-all">All articles →</a></div></div></li>
+          <li class="nav-item has-dropdown"><a href="/about-us/" class="nav-link">About</a><button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="dd-about" aria-label="Show About menu"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dropdown" id="dd-about"><div class="nav-dropdown-inner"><a href="/about-us/" class="nav-dd-link"><strong>About Us</strong><span>Who we are and how we work</span></a><a href="/our-approach/" class="nav-dd-link"><strong>Our Approach</strong><span>Our testing-led SEO process</span></a><a href="/author/mohd-adil-kazmi/" class="nav-dd-link"><strong>Our Founder</strong><span>Mohd Adil Kazmi, 8+ years in SEO</span></a></div></div></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+          <li><a href="/book-a-call/" class="btn btn-nav-cta">Book a free call <span class="btn-nav-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+  <main class="post-detail-container">
+    <header class="post-header reveal-fade-up">
+      <nav class="crumbs post-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/llm-news/">LLM News</a></nav>
+      <div class="post-meta"><a href="/llm-news/">LLM News</a></div>
+      <h1>Amazon Ergo: What Amazon&#x27;s First Open-Weight LLM Means for Businesses</h1>
+      <p class="post-dates"><span class="pd-item"><b>Published</b> <time datetime="2026-12-31">December 31, 2026</time></span> <span class="pd-item"><b>Last update:</b> <time datetime="2026-12-31">December 31, 2026</time></span></p>
+      <div class="post-byline">
+        <a class="byline-author" href="/author/mohd-adil-kazmi/" rel="author">
+          <span class="author-avatar author-avatar--sm" aria-hidden="true"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"></span>
+          <span>By <span class="byline-name">Mohd Adil Kazmi</span></span>
+        </a>
+        <span class="byline-detail">SEO Consultant &amp; Founder</span>
+        <span class="byline-detail">9 min read</span>
+      </div>
+      <div class="share-bar">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Famazon-ergo-open-weight-model%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Famazon-ergo-open-weight-model%2F&amp;text=Amazon%20Ergo%3A%20Amazon%27s%20First%20Open-Weight%20LLM%20Explained" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Famazon-ergo-open-weight-model%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Amazon%20Ergo%3A%20Amazon%27s%20First%20Open-Weight%20LLM%20Explained&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Famazon-ergo-open-weight-model%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+      <div class="post-tldr" role="note" aria-label="Key takeaways">
+        <p class="post-tldr-title">TL;DR: Amazon Ergo</p>
+        <ul><li>Amazon Ergo, announced December 1, 2026, is Amazon's first open-weight LLM.</li><li>1.1 trillion parameters (55 billion active per token), 1M-token context, built for coding and AI agents.</li><li>Free weights on Hugging Face under Amazon's own license; firms selling hosted model access with over $20M revenue need a separate deal.</li><li>On Amazon Bedrock: $1 per 1M input tokens and $3 per 1M output tokens.</li><li>Independent index: second among open-weight models behind Kimi K3.1 Pro, first among U.S.-made ones.</li></ul>
+      </div>
+      <div class="featured-image-wrap" style="margin-top: 32px;">
+        <picture><source srcset="/assets/images/blog/amazon-ergo-open-weight-model.webp" type="image/webp"><img src="/assets/images/blog/amazon-ergo-open-weight-model.jpg" alt="Abstract navy illustration of a mixture-of-experts network: a gold-ringed core connected to dozens of small expert tiles, with seven tiles lit gold to show the active experts" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
+      </div>
+    </header>
+
+    <article class="post-body reveal-fade-up stagger-1">
+      <nav class="post-toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">Table of Contents</summary>
+          <ol>
+          <li><a href="#what-is-ergo">What Is Amazon Ergo?</a></li>
+          <li><a href="#key-facts">Amazon Ergo Key Facts</a></li>
+          <li><a href="#why-amazon">Why Did Amazon Release an Open-Weight Model?</a></li>
+          <li><a href="#license">Is Amazon Ergo Free and Open Source?</a></li>
+          <li><a href="#benchmarks">How Good Is Amazon Ergo? Benchmarks and Independent Tests</a></li>
+          <li><a href="#comparison">How Does Ergo Compare With Other Open-Weight Models?</a></li>
+          <li><a href="#businesses">What Does Amazon Ergo Mean for Businesses and Marketers?</a></li>
+          <li><a href="#limits">Limitations and Open Questions</a></li>
+          <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+          <li><a href="#sources">Sources</a></li>
+          </ol>
+        </details>
+      </nav>
+
+      <aside class="post-rail" aria-label="Free AI visibility check and more articles">
+        <div class="post-rail-inner">
+          <div class="rail-card rail-cta">
+            <span class="rail-eyebrow">Free AI visibility check</span>
+            <p class="rail-title">Will AI agents get your brand facts right?</p>
+            <p class="rail-text">We will check how ChatGPT, Gemini, Google AI Mode and Perplexity describe your brand and products today, and which gaps matter most.</p>
+            <a href="/book-a-call/" class="btn btn-primary rail-btn">Book a free call</a>
+            <a href="#lead-title-post" class="rail-link">Or get a written check <span aria-hidden="true">&darr;</span></a>
+          </div>
+          <div class="rail-card">
+            <p class="rail-heading">Keep reading</p>
+            <ul class="rail-list">
+            <li><a href="/llm-news/enterprise-ai-agents-2027/">Enterprise AI Agent Adoption: 2026 Data and the 2027 Outlook</a></li>
+            <li><a href="/llm-news/prompt-engineering-for-content/">Prompt Engineering for Content: What a 2023 Guide Got Right and What Changed</a></li>
+            <li><a href="/llm-news/llm-release-timeline-2026/">Every Major LLM Release of 2026: The Complete Timeline</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+
+<h2 id="what-is-ergo">What Is Amazon Ergo?</h2>
+<p class="define-answer">Amazon Ergo is Amazon's first open-weight large language model, announced on December 1, 2026. It is a 1.1-trillion-parameter mixture-of-experts model that uses 55 billion parameters for each token, with a 1-million-token context window, built for software engineering and long-running AI agent tasks. Anyone can download the weights from Hugging Face under the free Amazon Ergo Open-Weights License, or use it on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens (<a href="https://www.aboutamazon.com/news/aws/amazon-ergo" target="_blank" rel="noopener">Amazon, December 1, 2026</a>).</p>
+<p>Ergo matters for two reasons. It is the largest open-weight model from a U.S. company so far, and it gives businesses a frontier-class option they can run on their own hardware, so prompts and company data never have to leave their control. Search interest followed: in the Google Trends data for LLM topics we reviewed on December 31, 2026, "amazon ergo" was among the fastest-rising related searches of the month.</p>
+
+<aside class="post-note"><p><strong>How we built this story.</strong> We read Amazon's announcement, the Hugging Face model card and the full license text on December 31, 2026. Every specification and price below comes from those pages. Benchmark results are Amazon's own runs unless we say otherwise; for an independent view we cite Artificial Analysis's index as reported by DeepLearning.AI's The Batch, and TechCrunch's launch report for Amazon's stated reasons for the release.</p></aside>
+
+<h2 id="key-facts">Amazon Ergo Key Facts</h2>
+<div class="post-table-wrap">
+<table>
+<caption>Amazon Ergo at a glance (sources: Amazon announcement and Hugging Face model card)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Amazon Ergo</th></tr></thead>
+<tbody>
+<tr><th scope="row">Developer</th><td>Amazon Frontier Model Research (FMR)</td></tr>
+<tr><th scope="row">Announced</th><td>December 1, 2026</td></tr>
+<tr><th scope="row">Architecture</th><td>Mixture-of-experts transformer</td></tr>
+<tr><th scope="row">Parameters</th><td>1.1 trillion total, 55 billion active per token</td></tr>
+<tr><th scope="row">Context window</th><td>1,048,576 tokens (1M)</td></tr>
+<tr><th scope="row">Maximum output</th><td>131,072 tokens (128K)</td></tr>
+<tr><th scope="row">Built for</th><td>Software engineering and long-horizon agentic work</td></tr>
+<tr><th scope="row">Price on Amazon Bedrock</th><td>$1 per 1M input tokens, $0.03 per 1M cached input tokens, $3 per 1M output tokens</td></tr>
+<tr><th scope="row">Speed on Bedrock</th><td>Over 400 output tokens per second on AWS Trainium3 (Amazon's figure)</td></tr>
+<tr><th scope="row">Turbo mode</th><td>Up to 2,200 output tokens per second on Trainium3SR; limited preview, price not yet announced</td></tr>
+<tr><th scope="row">Weights</th><td>Hugging Face: MXFP4 (626 GB), MXFP8 (1.17 TB), BF16 (2.22 TB)</td></tr>
+<tr><th scope="row">Self-hosting</th><td>SGLang and vLLM supported from launch; fine-tuning and hosting on Amazon SageMaker AI</td></tr>
+<tr><th scope="row">License</th><td>Amazon Ergo Open-Weights License (free, commercial use allowed, with conditions)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Amazon says Ergo also works inside coding tools such as Claude Code, Codex, OpenCode and Amazon's own Kiro (<a href="https://www.aboutamazon.com/news/aws/amazon-ergo" target="_blank" rel="noopener">Amazon</a>; <a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener">Hugging Face model card</a>).</p>
+
+<h2 id="why-amazon">Why Did Amazon Release an Open-Weight Model?</h2>
+<p>Amazon's stated reason is control. "Customers have told us that open-weights put them in control of their AI, whether they want to run a model on their own hardware or customize it with their own data," the company wrote in its announcement (<a href="https://www.aboutamazon.com/news/aws/amazon-ergo" target="_blank" rel="noopener">Amazon</a>).</p>
+<p>TechCrunch framed the launch around what it called enterprise "context exhaust": the prompts and data companies send to AI models, which some fear model makers could reuse. TechCrunch reported that Amazon designed Ergo as a U.S.-made model that lets enterprises keep that data to themselves, and noted that it is good marketing for a cloud provider that sells its own AI services (<a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" target="_blank" rel="noopener">TechCrunch, December 1, 2026</a>). On Bedrock, Amazon says Ergo runs with zero data retention: it does not store prompts or outputs and never uses them to train models.</p>
+<p>There is also a commercial logic. The weights are free, but the fastest way to run Ergo, Turbo mode, exists only on Amazon's own chips. The Batch summed it up: Amazon seems to bet that free weights will bring developers to the model and that some will pay for the fastest way to run it (<a href="https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/" target="_blank" rel="noopener">The Batch</a>).</p>
+
+<h2 id="license">Is Amazon Ergo Free and Open Source?</h2>
+<p>Ergo is free and open-weight, but it is not open source in the strict sense, because it ships under Amazon's own license rather than a standard one such as Apache 2.0 or MIT. The <a href="https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md" target="_blank" rel="noopener">Amazon Ergo Open-Weights License</a> lets anyone use, run, copy, fine-tune, modify, redistribute and sell copies of the model, with these conditions:</p>
+<ul>
+<li><strong>Acceptable use policy.</strong> Use must follow the attached policy, which bans illegal activity, disinformation, harassment, security attacks and unsolicited mass email or other spam.</li>
+<li><strong>Large model-hosting businesses need a deal.</strong> A company that sells others API or hosted access to AI models, and whose group revenue exceeds US$20,000,000 in any 12-month period, must sign a separate written agreement with Amazon before offering Ergo that way. Internal use, research and using Ergo to power features of your own product are exempt.</li>
+<li><strong>No training-data reconstruction.</strong> You may not use Ergo to try to reverse engineer the data it was trained on.</li>
+<li><strong>Responsibility stays with you.</strong> The model comes "as is," it is not intended for people under 18, and anyone using it for consequential decisions, such as hiring, lending or medical advice, must add human oversight and testing.</li>
+</ul>
+<p>For most businesses that want to run Ergo internally or build it into a product, none of these terms gets in the way. For comparison, The Batch notes that Meta's license for Muse Spark Open permits commercial use up to $20 million in revenue but requires products to say they were "Built with Muse Spark Open" (<a href="https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/" target="_blank" rel="noopener">The Batch</a>).</p>
+
+<h2 id="benchmarks">How Good Is Amazon Ergo? Benchmarks and Independent Tests</h2>
+<p>Amazon says Ergo ranks first among U.S. open-weight models on all seven coding benchmarks it reports, and first or second among all the open-weight models it compared. Most of those numbers are Amazon's own runs, so read them as the vendor's claims.</p>
+<div class="post-table-wrap">
+<table>
+<caption>Selected coding benchmarks, Amazon Ergo vs Kimi K3.1 Pro (Amazon's reported scores; higher is better)</caption>
+<thead><tr><th scope="col">Benchmark</th><th scope="col">Ergo</th><th scope="col">Kimi K3.1 Pro</th><th scope="col">Note</th></tr></thead>
+<tbody>
+<tr><th scope="row">FMR-Bench AI SWE (pass@1)</th><td>65.4</td><td>58.6</td><td>Amazon's internal benchmark of real engineering tasks</td></tr>
+<tr><th scope="row">DeepSWE (pass@1)</th><td>74.2</td><td>77.9</td><td>Public benchmark</td></tr>
+<tr><th scope="row">FrontierSWE v2</th><td>31.5</td><td>29.3</td><td>Public benchmark</td></tr>
+<tr><th scope="row">Terminal-Bench 4.0 (pass@1)</th><td>46.2</td><td>63.3</td><td>Public benchmark</td></tr>
+</tbody>
+</table>
+</div>
+<p>Source: <a href="https://www.aboutamazon.com/news/aws/amazon-ergo" target="_blank" rel="noopener">Amazon's benchmark table</a> and the <a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener">Hugging Face model card</a>. Amazon also reports that on its AI SWE tasks Ergo averaged 14.3 minutes and $1.41 per task, against 21.7 minutes and $1.58 for Kimi K3.1 Pro.</p>
+<p>The independent picture is similar but less flattering. On Artificial Analysis's Intelligence Index v5.0.2, Ergo scored 38, second among open-weight models behind Moonshot AI's Kimi K3.1 Pro at 47 and slightly ahead of Tencent Hy4 at 35, while finishing the index's tasks in about a fifth of Kimi's time at less than half the cost per task. Artificial Analysis measured Ergo at 338 output tokens per second, below Amazon's 400-plus figure (<a href="https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/" target="_blank" rel="noopener">The Batch, reporting Artificial Analysis</a>; The Batch discloses that Andrew Ng serves on Amazon's board).</p>
+<p>The short version: Ergo is the strongest U.S.-made open-weight model on these measures, but not the strongest open-weight model overall, and its clearest advantage is speed and cost per task rather than raw accuracy.</p>
+
+<h2 id="comparison">How Does Ergo Compare With Other Open-Weight Models?</h2>
+<p>Ergo joins a crowded field. Of the 78 major 2026 releases in our <a href="/llm-news/llm-release-timeline-2026/">LLM release timeline</a>, 22 were open-weight and 14 of those came from Chinese developers. Ergo was announced after that table was compiled, so it is not yet listed there.</p>
+<div class="post-table-wrap">
+<table>
+<caption>Large open-weight models released in 2026</caption>
+<thead><tr><th scope="col">Model</th><th scope="col">Developer</th><th scope="col">Released</th><th scope="col">Size (total parameters)</th><th scope="col">License</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ergo</th><td>Amazon (U.S.)</td><td>Dec 1</td><td>1.1T (55B active)</td><td>Amazon Ergo Open-Weights License</td></tr>
+<tr><th scope="row">Kimi K3.1 Pro</th><td>Moonshot AI (China)</td><td>Oct 24</td><td>2.8T</td><td>Custom</td></tr>
+<tr><th scope="row">DeepSeek-V4-Pro</th><td>DeepSeek (China)</td><td>Apr 24</td><td>1.6T</td><td>MIT</td></tr>
+<tr><th scope="row">Muse Spark Open</th><td>Meta (U.S.)</td><td>October</td><td>816B</td><td>Meta license, attribution required</td></tr>
+<tr><th scope="row">Inkling 2 Small</th><td>Thinking Machines (U.S.)</td><td>November</td><td>594B</td><td>Apache 2.0</td></tr>
+<tr><th scope="row">Beam</th><td>Reflection (U.S.)</td><td>October</td><td>501B</td><td>Not checked</td></tr>
+</tbody>
+</table>
+</div>
+<p>Sources: Ergo from Amazon; Kimi K3.1 Pro, Muse Spark Open, Inkling 2 Small and Beam sizes and licenses from <a href="https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/" target="_blank" rel="noopener">The Batch</a>; DeepSeek-V4-Pro and Kimi K3.1 Pro dates from our timeline. On price, DeepSeek lists V4-Pro at $1.32 per million input tokens and $3.96 per million output tokens at peak times, so Ergo's $1 and $3 on Bedrock is in the same range as the leading Chinese option (<a href="https://api-docs.deepseek.com/updates/" target="_blank" rel="noopener">DeepSeek</a>).</p>
+
+<h2 id="businesses">What Does Amazon Ergo Mean for Businesses and Marketers?</h2>
+<h3 id="cheaper-agents">Agent workloads get cheaper</h3>
+<p>Agents read a lot and write a lot, so token prices add up. At Bedrock's list price, a task that reads 1 million tokens and writes 200,000 costs $1.60 with Ergo ($1.00 input plus $0.60 output), and cached input falls to $0.03 per million. That makes high-volume jobs such as content audits, product feed checks or support triage cheaper to run than on most frontier closed models. Our guide to <a href="/blog/ai-agents-for-marketing/">AI agents for marketing</a> covers workflows where that matters.</p>
+<h3 id="data-control">More control over your data</h3>
+<p>Companies with strict privacy or data-residency rules can now run a frontier-class U.S. model on their own servers. The catch is size: even the smallest 4-bit download is 626 GB, so self-hosting means serious GPU or Trainium capacity. Most marketing teams will use Ergo through Bedrock or a vendor rather than host it. If you are choosing between model families, start with our <a href="/blog/best-llm-for-business-and-marketing/">guide to the best LLM for business and marketing</a>.</p>
+<h3 id="brand-voice">Fine-tuning on your own content</h3>
+<p>Open weights mean you can adapt Ergo to your brand voice, product catalog or support history, either on SageMaker AI or your own hardware. Methods such as LoRA keep that affordable; see our explainer on <a href="/blog/peft-parameter-efficient-fine-tuning/">parameter-efficient fine-tuning</a>. Keep the license in mind: its acceptable use policy bans using Ergo for unsolicited mass email or other spam, which rules out some outbound use cases.</p>
+<h3 id="ai-visibility">More agents will read your website</h3>
+<p>Every new low-cost agent model means more software browsing the web for buyers. Amazon says Ergo "explores the problem, verifies its work, and stops once the task is complete," so the agents built on it will compare products, read pricing pages and check facts. Put prices, specs and proof points in plain HTML that these tools can read; our guide to <a href="/blog/optimize-website-for-ai-agents/">optimizing your website for AI agents</a> explains how, and our <a href="/services/ai-search-visibility/">AI search visibility</a> service checks how AI tools describe your brand today.</p>
+
+<h2 id="limits">Limitations and Open Questions</h2>
+<ul>
+<li><strong>Vendor benchmarks.</strong> Ergo wins most of the tests Amazon ran itself; on public benchmarks such as DeepSWE and Terminal-Bench 4.0 it trails Kimi K3.1 Pro.</li>
+<li><strong>Tied to Amazon hardware for top speed.</strong> TechCrunch noted that Ergo is optimized for Amazon's own chips and that it is "a little unclear" how easy self-hosting will be at first (<a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" target="_blank" rel="noopener">TechCrunch</a>).</li>
+<li><strong>Turbo pricing unknown.</strong> Amazon has not published a price for Turbo mode.</li>
+<li><strong>Few training details.</strong> Amazon described its infrastructure, built in 11 months, but disclosed little about training data. Its safety report under the Frontier Model Safety Framework is listed as forthcoming on the model card.</li>
+<li><strong>Language.</strong> The Hugging Face model card lists English as the model's language, so test carefully before using it for other languages.</li>
+</ul>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="faq-1">What is Amazon Ergo?</h3>
+<p>Amazon Ergo is Amazon's first open-weight large language model, released on December 1, 2026. It is a 1.1-trillion-parameter mixture-of-experts model with 55 billion active parameters per token and a 1-million-token context window, designed for coding and long-running AI agent tasks.</p>
+<h3 id="faq-2">Is Amazon Ergo free to use?</h3>
+<p>Yes. The weights are free to download from Hugging Face under the Amazon Ergo Open-Weights License, which allows commercial use, fine-tuning and redistribution under an acceptable use policy. Companies that sell hosted access to AI models and have more than US$20 million in revenue in a 12-month period need a separate agreement with Amazon.</p>
+<h3 id="faq-3">How much does Amazon Ergo cost on Amazon Bedrock?</h3>
+<p>Amazon lists Ergo on Bedrock at $1 per million input tokens, $0.03 per million cached input tokens and $3 per million output tokens. The faster Turbo mode is in limited preview, and Amazon has not announced its price.</p>
+<h3 id="faq-4">Can I run Amazon Ergo on my own hardware?</h3>
+<p>Yes, with SGLang or vLLM, which supported Ergo from launch, but you need large-scale hardware. The smallest version, in 4-bit MXFP4 precision, is a 626 GB download; the 8-bit version is 1.17 TB and the 16-bit version is 2.22 TB.</p>
+<h3 id="faq-5">Is Amazon Ergo better than Kimi K3.1 Pro?</h3>
+<p>Not overall. On Artificial Analysis's Intelligence Index v5.0.2, Ergo scored 38 against 47 for Kimi K3.1 Pro, ranking second among open-weight models, but it finished tasks in about a fifth of the time at less than half the cost per task. Ergo leads all U.S.-made open-weight models on that index.</p>
+<h3 id="faq-6">What does Amazon Ergo mean for marketers?</h3>
+<p>Cheaper and more private AI agents. Marketing teams can run high-volume agent tasks at low token prices, fine-tune an open model on their own content, and keep data in-house. It also means more AI agents reading websites, so brands should publish clear facts, prices and specs in plain HTML.</p>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.aboutamazon.com/news/aws/amazon-ergo" target="_blank" rel="noopener">Amazon: Introducing Amazon Ergo</a> (December 1, 2026)</li>
+<li><a href="https://huggingface.co/Amazon-FMR/Ergo" target="_blank" rel="noopener">Hugging Face: Amazon-FMR/Ergo model card</a> and <a href="https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md" target="_blank" rel="noopener">Amazon Ergo Open-Weights License</a> (acceptable use policy dated December 1, 2026)</li>
+<li><a href="https://aws.amazon.com/products/ergo/" target="_blank" rel="noopener">AWS: Amazon Ergo product page</a></li>
+<li><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" target="_blank" rel="noopener">TechCrunch: Amazon releases its first open-weight model, Ergo, to protect enterprise "exhaust"</a> (December 1, 2026)</li>
+<li><a href="https://www.deeplearning.ai/the-batch/ergo-turbocharges-u-s-open-models/" target="_blank" rel="noopener">DeepLearning.AI, The Batch: Ergo Turbocharges U.S. Open Models</a>, reporting Artificial Analysis results</li>
+<li><a href="https://api-docs.deepseek.com/updates/" target="_blank" rel="noopener">DeepSeek API updates</a> (V4-Pro pricing)</li>
+</ul>
+<p><strong>Corrections:</strong> email <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a> with a link to an official source and we will update the page.</p>
+<p>More stories are in our <a href="/llm-news/">LLM News</a> section.</p>
+
+      <!-- news:start -->
+      <aside class="silo-nav" aria-labelledby="news-nav-title">
+        <p class="silo-eyebrow">LLM News</p>
+        <h2 id="news-nav-title">More <a href="/llm-news/">LLM news</a></h2>
+        <ul class="silo-list">
+          <li><a href="/llm-news/enterprise-ai-agents-2027/">Enterprise AI Agent Adoption: 2026 Data and the 2027 Outlook</a></li>
+          <li><a href="/llm-news/prompt-engineering-for-content/">Prompt Engineering for Content: What a 2023 Guide Got Right and What Changed</a></li>
+          <li><a href="/llm-news/llm-release-timeline-2026/">Every Major LLM Release of 2026: The Complete Timeline</a></li>
+          <li><a href="/llm-news/future-of-large-language-models/">The Future of Large Language Models: 7 Trends, Current Prices and What Marketers Should Do</a></li>
+          <li><a href="/llm-news/pratham-llm-indian-army/">PRATHAM LLM: Indian Army Gets a Military AI Model That Runs Offline</a></li>
+          <li><a href="/llm-news/n1n-llm-api-gateway-launch/">n1n Launches an LLM API Gateway With One Key for 500+ Models: What to Check First</a></li>
+        </ul>
+        <p class="silo-links"><span>Related:</span> <a href="/services/generative-engine-optimization/">Generative Engine Optimization</a> · <a href="/services/ai-search-visibility/">AI Search Visibility</a> · <a href="/llm-news/" class="silo-all">All LLM news →</a></p>
+      </aside>
+      <!-- news:end -->
+
+      <section class="lead-box" aria-labelledby="lead-title-post">
+        <span class="lead-eyebrow">Free AI visibility check</span>
+        <h2 id="lead-title-post" class="lead-title">Want to know how AI assistants describe your brand?</h2>
+        <p class="lead-text">Send your website and the questions your buyers ask. I'll check how ChatGPT, Gemini, Google AI Mode and Perplexity answer them, and reply personally with what I would fix first.</p>
+        <form class="lead-form" method="post" action="mailto:adil@llmsmarketing.com" enctype="text/plain" data-fs="1" data-form-name="llm-news-amazon-ergo-open-weight-model">
+          <input type="hidden" name="_subject" value="New LLM News lead: Amazon Ergo">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://llmsmarketing.com/thank-you/">
+          <input type="hidden" name="source_page" value="https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="lead-fields">
+            <div class="form-group">
+              <label for="lead-name-post" class="form-label">Name</label>
+              <input type="text" id="lead-name-post" class="form-control" name="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label for="lead-email-post" class="form-label">Work email</label>
+              <input type="email" id="lead-email-post" class="form-control" name="email" placeholder="you@company.com" autocomplete="email" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-website-post" class="form-label">Website</label>
+              <input type="text" id="lead-website-post" class="form-control" name="website" placeholder="yourcompany.com" autocomplete="url" required>
+            </div>
+            <div class="form-group lead-full">
+              <label for="lead-message-post" class="form-label">Who are your buyers? <span class="lead-optional">(optional)</span></label>
+              <textarea id="lead-message-post" class="form-control" name="message" rows="3" placeholder="e.g. US software buyers comparing vendors in ChatGPT and Google"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary lead-submit">Get My Free Check</button>
+          <p class="lead-note">No spam. Your details come straight to me and are never shared.</p>
+        </form>
+      </section>
+
+      <div class="share-bar share-bar--end">
+        <span class="share-label">Share</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Famazon-ergo-open-weight-model%2F" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></a>
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Famazon-ergo-open-weight-model%2F&amp;text=Amazon%20Ergo%3A%20Amazon%27s%20First%20Open-Weight%20LLM%20Explained" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.2 2.3h3.4l-7.4 8.4 8.7 11.5h-6.8l-5.3-7-6.1 7H1.3l7.9-9L.8 2.3h7l4.8 6.4 5.6-6.4Zm-1.2 17.9h1.9L6.9 4.2H4.9l12.1 16Z"/></svg></a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Famazon-ergo-open-weight-model%2F" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.2v3.2H10V22h3.4Z"/></svg></a>
+        <a href="mailto:?subject=Amazon%20Ergo%3A%20Amazon%27s%20First%20Open-Weight%20LLM%20Explained&amp;body=https%3A%2F%2Fllmsmarketing.com%2Fllm-news%2Famazon-ergo-open-weight-model%2F" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5h20v14H2V5Zm2 2v.5l8 5 8-5V7H4Zm16 2.8-8 5-8-5V17h16V9.8Z"/></svg></a>
+        <button type="button" class="share-copy" data-url="https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a4 4 0 0 0 5.7 0l3.5-3.5a4 4 0 0 0-5.7-5.7l-1.2 1.2 1.4 1.4 1.2-1.2a2 2 0 0 1 2.9 2.9l-3.5 3.5a2 2 0 0 1-2.9 0l-1.4 1.4Zm2.8-2.8a4 4 0 0 0-5.7 0l-3.5 3.5a4 4 0 0 0 5.7 5.7l1.2-1.2-1.4-1.4-1.2 1.2a2 2 0 0 1-2.9-2.9l3.5-3.5a2 2 0 0 1 2.9 0l1.4-1.4Z"/></svg></button>
+      </div>
+
+
+
+      <aside class="author-box" aria-label="About the author">
+        <a href="/author/mohd-adil-kazmi/" class="author-avatar author-avatar--md" aria-hidden="true" tabindex="-1"><img src="/assets/images/mohd-adil-kazmi.jpg" alt="" width="64" height="64" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="author-box-label">Written by</span>
+          <a href="/author/mohd-adil-kazmi/" class="author-box-name" rel="author">Mohd Adil Kazmi</a>
+          <span class="author-box-role">SEO Consultant &amp; Founder, LLM's Marketing</span>
+          <p>Mohd Adil Kazmi is an SEO consultant and the founder of LLM's Marketing, with more than eight years of hands-on experience in search. The work centers on SEO experiments: testing how changes to content, site structure, internal links and structured data affect rankings, and how brands show up in AI answers from ChatGPT, Perplexity and Gemini.</p>
+          <div class="author-box-links">
+            <a href="/author/mohd-adil-kazmi/">More articles</a>
+            <a href="https://www.linkedin.com/in/best-seo-provider/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg> LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+
+  <footer class="footer footer--v2">
+    <div class="container">
+      <div class="footer-grid footer-grid--v2">
+        <div class="footer-brand">
+          <a href="/" class="logo">LLM’s Marketing<span class="logo-dot"></span></a>
+          <p>LLM marketing agency helping brands get found on Google and recommended by ChatGPT, Google AI Mode, Perplexity, Gemini and Claude.</p>
+          <a href="/book-a-call/" class="btn btn-primary footer-cta">Book a free call</a>
+          <div class="footer-contact">
+            <p>Email: <a href="mailto:adil@llmsmarketing.com">adil@llmsmarketing.com</a></p>
+            <p>Address: 165 Madison Avenue, New York, NY</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="/services/seo/">SEO Services</a></li>
+            <li><a href="/services/local-seo/">Local SEO</a></li>
+            <li><a href="/services/technical-seo/">Technical SEO</a></li>
+            <li><a href="/services/seo-audit/">SEO Audit</a></li>
+            <li><a href="/services/ecommerce-seo/">Ecommerce SEO</a></li>
+            <li><a href="/services/google-ads-management/">Google Ads</a></li>
+            <li><a href="/services/content-marketing/">Content Marketing</a></li>
+            <li><a href="/our-services/">All services →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">AI Search</h4>
+          <ul class="footer-links">
+            <li><a href="/services/ai-search-visibility/">AI Search Visibility</a></li>
+            <li><a href="/services/generative-engine-optimization/">Generative Engine Optimization</a></li>
+            <li><a href="/services/answer-engine-optimization/">Answer Engine Optimization</a></li>
+            <li><a href="/services/ai-seo/">AI SEO &amp; Content</a></li>
+            <li><a href="/services/ai-lead-agents/">AI Lead Agents</a></li>
+            <li><a href="/services/ai-voice-agents/">AI Voice Agents</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Industries</h4>
+          <ul class="footer-links">
+            <li><a href="/seo-for-healthcare/">Healthcare</a></li>
+            <li><a href="/personal-injury-seo/">Law Firms</a></li>
+            <li><a href="/seo-for-real-estate/">Real Estate</a></li>
+            <li><a href="/seo-for-hvac/">Home Services</a></li>
+            <li><a href="/seo-for-restaurants/">Restaurants</a></li>
+            <li><a href="/seo-by-city/">SEO by City</a></li>
+            <li><a href="/industries/">All industries →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/llm-news/">LLM News</a></li>
+            <li><a href="/report/">Research Reports</a></li>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            <li><a href="/free-tools/">Free SEO Tools</a></li>
+            <li><a href="/blog/free-backlink-checker/">Free Backlink Checker</a></li>
+            <li><a href="/blog/how-much-does-seo-cost/">SEO Pricing Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="/our-approach/">Our Approach</a></li>
+            <li><a href="/author/mohd-adil-kazmi/">Our Founder</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/book-a-call/">Book a Call</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-profiles">
+        <span class="footer-profiles-label">Find us on</span>
+        <ul class="profile-badges"><li><a href="https://www.linkedin.com/company/llms-marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on LinkedIn (opens in a new tab)"><span class="profile-badge-icon" style="background:#0a66c2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.7 3.4A2.3 2.3 0 1 1 0 3.4a2.3 2.3 0 0 1 4.7 0ZM.3 8h4.4v14H.3V8Zm7.1 0h4.2v1.9h.1c.6-1.1 2-2.3 4.2-2.3 4.5 0 5.3 2.9 5.3 6.7V22h-4.4v-6.8c0-1.6 0-3.7-2.3-3.7s-2.7 1.8-2.7 3.6V22H7.4V8Z"/></svg></span>LinkedIn</a></li><li><a href="https://x.com/llmsmarketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on X (opens in a new tab)"><span class="profile-badge-icon" style="background:#000000"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></span>X</a></li><li><a href="https://clutch.co/profile/llms-marketing" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Clutch (opens in a new tab)"><span class="profile-badge-icon" style="background:#17313b"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.6 16.2A7 7 0 1 1 17.6 7.8" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="#ff3d2e"/></svg></span>Clutch</a></li><li><a href="https://www.trustpilot.com/review/llmsmarketing.com" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Trustpilot (opens in a new tab)"><span class="profile-badge-icon" style="background:#00b67a"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="m12 1.8 2.75 7.05 7.55.42-5.86 4.78 1.94 7.31L12 17.25l-6.38 4.11 1.94-7.31L1.7 9.27l7.55-.42L12 1.8Z"/></svg></span>Trustpilot</a></li><li><a href="https://www.instagram.com/llms_marketing/" class="profile-badge" target="_blank" rel="noopener" aria-label="LLM's Marketing on Instagram (opens in a new tab)"><span class="profile-badge-icon" style="background:#d62976"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.1" cy="6.9" r="1.35"/></svg></span>Instagram</a></li></ul>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 LLM's Marketing. All Rights Reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="/privacy-policy/">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+          <a href="/contact/">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

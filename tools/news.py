@@ -22,6 +22,7 @@ SITE = "https://llmsmarketing.com"
 
 # Newest first.
 NEWS = [
+    "amazon-ergo-open-weight-model",
     "enterprise-ai-agents-2027",
     "prompt-engineering-for-content",
     "llm-release-timeline-2026",

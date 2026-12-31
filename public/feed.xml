@@ -13,6 +13,16 @@
       <link>https://llmsmarketing.com/</link>
     </image>
     <item>
+      <title>Amazon Ergo: What Amazon's First Open-Weight LLM Means for Businesses</title>
+      <link>https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/</link>
+      <guid isPermaLink="true">https://llmsmarketing.com/llm-news/amazon-ergo-open-weight-model/</guid>
+      <description>Amazon Ergo is a 1.1T-parameter open-weight LLM for coding and agents. Its price ($1/$3 per 1M tokens), license, benchmarks and what it means for businesses.</description>
+      <dc:creator>Mohd Adil Kazmi</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 -0500</pubDate>
+      <media:content url="https://llmsmarketing.com/assets/images/blog/amazon-ergo-open-weight-model.jpg" medium="image" width="1600" height="900"/>
+      <enclosure url="https://llmsmarketing.com/assets/images/blog/amazon-ergo-open-weight-model.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Top Allbound Marketing Agencies in Denmark for 2027: 8 B2B Firms Matched to the Job</title>
       <link>https://llmsmarketing.com/blog/allbound-marketing-agencies-denmark/</link>
       <guid isPermaLink="true">https://llmsmarketing.com/blog/allbound-marketing-agencies-denmark/</guid>
@@ -501,16 +511,6 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
       <media:content url="https://llmsmarketing.com/assets/images/blog/synup-alternatives.jpg" medium="image" width="1600" height="900"/>
       <enclosure url="https://llmsmarketing.com/assets/images/blog/synup-alternatives.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Top Sites Cited by ChatGPT: What 5 Studies Show and How to Earn Mentions</title>
-      <link>https://llmsmarketing.com/blog/sites-cited-by-chatgpt/</link>
-      <guid isPermaLink="true">https://llmsmarketing.com/blog/sites-cited-by-chatgpt/</guid>
-      <description>The top sites cited by ChatGPT in 5 studies: Wikipedia, Reddit, retail, news, review and .gov sites, why they win, and how to earn mentions honestly.</description>
-      <dc:creator>Mohd Adil Kazmi</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
-      <media:content url="https://llmsmarketing.com/assets/images/blog/sites-cited-by-chatgpt.jpg" medium="image" width="1600" height="900"/>
-      <enclosure url="https://llmsmarketing.com/assets/images/blog/sites-cited-by-chatgpt.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
