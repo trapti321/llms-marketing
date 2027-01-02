@@ -150,6 +150,8 @@ SILOS = [
             "auto-clicker-for-chromebook",
             "top-digital-marketing-agencies-nyc",
             "allbound-marketing-agencies-denmark",
+            "top-digital-marketing-agencies-phoenix",
+            "top-digital-marketing-agencies-san-antonio",
             "top-digital-marketing-agencies-uk",
             "top-digital-marketing-agencies-canada",
             "top-digital-marketing-agencies-australia",
